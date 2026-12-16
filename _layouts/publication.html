@@ -1,11 +1,14 @@
 ---
 layout: default
 ---
+{% capture publication_back %}
+  <a class="publication-back" data-paper-id="paper-{{ page.publication_url | split: '/' | last }}" href="{% if page.lang == 'zh' %}{{ '/zh/publications/' | relative_url }}{% else %}{{ '/publications/' | relative_url }}{% endif %}"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> <span>{% if page.lang == 'zh' %}全部成果{% else %}All publications{% endif %}</span></a>
+{% endcapture %}
 <main id="main" tabindex="-1" class="group-main">
   <article class="group-page page__content group-page--inner">
     <aside class="group-page-heading">
       <p class="group-eyebrow">UTSI · {% if page.lang == 'zh' %}论文成果{% else %}Publications{% endif %}</p>
-      <a class="publication-back" href="{% if page.lang == 'zh' %}{{ '/zh/publications/' | relative_url }}{% else %}{{ '/publications/' | relative_url }}{% endif %}"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> {% if page.lang == 'zh' %}全部成果{% else %}All publications{% endif %}</a>
+      {{ publication_back }}
     </aside>
     <div class="group-page-body publication-page">
       <header>
@@ -44,6 +47,8 @@ layout: default
           {% include figure-viewer.html %}
         {% endif %}
       </section>
+      {% if page.summary_reviewed or page.visual_reviewed %}{{ publication_back }}{% endif %}
     </div>
   </article>
 </main>
+<script src="{{ '/assets/js/publications.js' | relative_url }}?v=3" defer></script>

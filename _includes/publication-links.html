@@ -1,4 +1,7 @@
 <div class="publication-links">
+  {% if include.detail_url and include.paper.summary_reviewed %}
+  <a class="publication-read" data-paper-link href="{{ include.detail_url | relative_url }}">{% if page.lang == 'zh' %}研究解读{% else %}Study overview{% endif %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+  {% endif %}
   {% if include.paper.doi %}
   <a href="https://doi.org/{{ include.paper.doi }}"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> {% if page.lang == 'zh' %}论文原文{% else %}Publisher{% endif %}</a>
   {% elsif include.paper.source_url %}

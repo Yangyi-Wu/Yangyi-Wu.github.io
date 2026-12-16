@@ -30,9 +30,9 @@ en:
   member_names_note: Members are listed using their preferred public names.
   pi_name: Yangyi Wu
   pi_role: Associate Professor, Department of Urban Planning
-  pi_bio: Yangyi Wu works in urban and economic geography, with a focus on urban spatial change, amenities and unequal access to resources. He joined Wuhan University in 2022 after postdoctoral research at the University of Utah.
+  pi_bio: Yangyi Wu studies how the location of firms, housing and public amenities shapes access to jobs and services. His work combines spatial econometrics and network analysis with surveys and interviews.
+  appointments: He joined the School of Urban Design at Wuhan University in 2022 after postdoctoral research at the University of Utah. He is now an associate professor in the Department of Urban Planning.
   education_title: Education
-  education: ['PhD, Geography, University of Utah, 2020', 'MS, Geospatial Information Sciences, University of Texas at Dallas, 2015', 'Bachelor’s degree, Surveying and Mapping Engineering, Wuhan University, 2013']
   faculty: Faculty profile
   cv: Full CV
   project_intro: Projects led by the group and those we contribute to.
@@ -76,9 +76,9 @@ zh:
   member_names_note: 成员姓名按本人公开偏好显示。
   pi_name: 伍杨屹
   pi_role: 副教授 · 城市规划系
-  pi_bio: 伍杨屹从事城市与经济地理研究，关注城市空间变化、城市设施与资源获取的不平等。曾在美国犹他大学从事博士后研究，2022 年加入武汉大学城市设计学院。
+  pi_bio: 伍杨屹从事城市与经济地理研究，关注企业、住房与公共设施的空间分布如何影响居民的就业机会与服务获取。研究结合空间计量、网络分析、问卷调查与访谈。
+  appointments: 曾在美国犹他大学从事博士后研究，2022 年加入武汉大学城市设计学院，现任城市规划系副教授。
   education_title: 教育经历
-  education: ['2020 年，犹他大学，地理学博士', '2015 年，德克萨斯大学达拉斯分校，地理空间信息科学硕士', '2013 年，武汉大学，测绘工程学士']
   faculty: 学院个人主页
   cv: 完整简历
   project_intro: 以下为课题组主持与参与的科研项目。
@@ -98,6 +98,16 @@ zh:
   exchange: >-
     欢迎访问学生、访问学者来组交流，也欢迎有意开展合作研究的同行邮件联系。
   news_intro: 伍杨屹及合作者的论文发表与学术活动。
+education:
+  - year: 2020
+    zh: 犹他大学，地理学博士
+    en: PhD in Geography, University of Utah
+  - year: 2015
+    zh: 德克萨斯大学达拉斯分校，地理空间信息科学硕士
+    en: MS in Geospatial Information Sciences, University of Texas at Dallas
+  - year: 2013
+    zh: 武汉大学，测绘工程学士
+    en: Bachelor’s degree in Surveying and Mapping Engineering, Wuhan University
 student_research:
   - student: z
     title_zh: 城市蔓延与设施空间
@@ -182,12 +192,12 @@ news:
     date_en: Jul 2026
     title_zh: 担任第 20 届 IACP 年会分会场主持人
     title_en: Served as session chair at the 20th IACP Annual Conference
-    url: /talks/
+    url: /talks/#event-2026-07-10
   - date: '2026.05'
     date_en: May 2026
     title_zh: 共同召集城市与区域管理年会“数智化下的都市圈空间治理”分会场
     title_en: Co-convened a session on metropolitan spatial governance in the era of digital and intelligent technologies
-    url: /talks/
+    url: /talks/#event-2026-05-22
   - date: '2026'
     title_zh: “城市蔓延”词条发表于 The Encyclopedia of Human Geography
     title_en: Urban Sprawl entry published in The Encyclopedia of Human Geography
@@ -196,17 +206,17 @@ news:
     date_en: Oct 2025
     title_zh: 共同主持经济地理年会“新兴技术对经济地理学的挑战”分会场
     title_en: Co-chaired the conference session on emerging technologies and economic geography
-    url: /talks/
+    url: /talks/#event-2025-10-17
   - date: '2025.07'
     date_en: Jul 2025
     title_zh: 共同主持城市地理年会“大数据驱动的城市空间转型”分会场
     title_en: Co-chaired the conference session on big data-driven urban spatial transformation
-    url: /talks/
+    url: /talks/#event-2025-07-25
   - date: '2025.04'
     date_en: Apr 2025
     title_zh: 共同主持地理建模与 GIS 分析年会“城市感知与计算”分会场
     title_en: Co-chaired the conference session on urban sensing and computing
-    url: /talks/
+    url: /talks/#event-2025-04-28
   - date: '2025'
     title_zh: 公园使用公平研究发表于 Landscape and Urban Planning
     title_en: Park-use equity study published in Landscape and Urban Planning

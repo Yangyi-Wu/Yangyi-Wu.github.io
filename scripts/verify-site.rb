@@ -183,6 +183,12 @@ end
   cards.each do |entry|
     check(!entry["data-publication-themes"].to_s.empty?, "Missing publication themes")
     record = publications.fetch(entry.at_css(".publication-title a")["href"].delete_prefix("/zh"))
+    target = entry.at_css(".publication-title a[data-paper-link]")["href"]
+    read = entry.at_css("a.publication-read[data-paper-link]")
+    check(record["summary_reviewed"] ? read && read["href"] == target : read.nil?, "Incorrect study link: #{target}")
+    back_links = html(root, target).css(".publication-back")
+    expected_count = record["summary_reviewed"] || record["visual_reviewed"] ? 2 : 1
+    check(back_links.length == expected_count && back_links.all? { |link| link["data-paper-id"] == entry["id"] && link["href"] == path }, "Wrong return anchor: #{target}")
     check(entry.at_css(".publication-authors").text == record.fetch("authors"), "Author emphasis changed the author list: #{path}")
     check(entry.css(".publication-authors strong").map(&:text) == ["Wu, Y."], "PI must be emphasized without highlighting other authors")
     role = entry.at_css(".publication-role")
@@ -259,7 +265,7 @@ role_labels = {
   check(page.at_css("#home-pi img[fetchpriority='high']"), "The PI portrait must be the primary homepage image")
   check(root.join("assets/webfonts/utsi/utsi-sans.woff2").size < 1_500_000, "Site font exceeds budget")
   check(page.css(".home-highlights-grid .home-highlight").length == 2, "Missing editorial highlights layout")
-  check(page.css(".home-highlight img").length == homepage.fetch("highlights").length, "Missing homepage visuals")
+  check(page.css(".home-highlight img:not([alt=''])").length == homepage.fetch("highlights").length, "Missing homepage visuals")
   projects = html(root, "#{prefix}/projects/")
   check(projects.css(".group-project").length == 4, "Missing verified projects")
   check(html(root, "#{prefix}/people/").at_css(".group-person img"), "Missing PI profile")
@@ -320,12 +326,13 @@ role_labels = {
   check(join_page.css(".join-value h3").map(&:text) == %w[Understand Think Study Inspire], "Incorrect UTSI research and growth principles")
   check(join_page.css(".join-value-label").map(&:text) == values.map { |value| value.fetch("label_#{language}") }, "Incorrect translated principle labels")
   check(join_page.css(".join-value-description").map(&:text) == values.map { |value| value.fetch("description_#{language}") }, "Incorrect translated principle descriptions")
-  join_order = join_page.css(".group-page-body > .group-intro, .group-page-body > .group-admissions, .group-page-body > .group-section, .group-page-body > .join-values").map { |element| element["class"].split.first }
-  check(join_order == %w[group-intro group-admissions group-section group-section join-values group-section], "Join page sections out of order")
+  join_order = join_page.css(".group-page-body > .group-intro, .join-overview > section, .group-page-body > .join-values").map { |element| element["class"].split.first }
+  check(join_order == %w[group-intro join-admissions join-contact group-section group-section join-values], "Join page sections out of order")
+  check(join_page.at_css(".join-contact a[href='mailto:yangyi.wu@whu.edu.cn']"), "Contact must be next to admissions")
   join_copy = YAML.safe_load_file("_data/group.yml").fetch(language)
   check(join_page.css(".group-section p").any? { |p| p.text == join_copy.fetch("assistant") }, "Missing research assistant note")
   check(join_page.css(".group-section p").any? { |p| p.text == join_copy.fetch("exchange") }, "Missing academic exchange note")
-  check(join_page.css(".group-page-body > p").any? { |p| p.text == join_copy.fetch("recruitment_note") }, "Missing university admissions qualification")
+  check(join_page.at_css(".join-admissions .join-note").text == join_copy.fetch("recruitment_note"), "Missing university admissions qualification")
   check(html(root, "#{prefix}/join/").css(".group-admissions dt").map(&:text) == expected_cohorts, "Admissions page differs from shared data")
   check(page.css(".profile-lead span").map(&:text) == homepage.fetch(language).fetch("lead"), "Wrong homepage introduction: #{language}")
   check(page.css(".home-introduction").empty?, "Legacy introduction block must not return")
@@ -376,6 +383,12 @@ role_labels = {
     end
     check(news_container.css(".group-news time").map(&:text) == expected_dates, "News dates must respect language and known precision: #{language}")
     check(news_container.css(".group-news a").map(&:text) == expected_news.map { |item| item.fetch("title_#{language}") }, "News titles differ from shared bilingual data")
+    news_container.css(".group-news a").zip(expected_news).each do |link, item|
+      check(link["href"] == prefix + item.fetch("url"), "Wrong news destination: #{link['href']}")
+      next unless item["url"].start_with?("/talks/")
+      dest, anchor = link["href"].split("#")
+      check(anchor && html(root, dest).at_css(".service-list ##{anchor}"), "Missing event target: #{link['href']}")
+    end
   end
   if language == "zh"
     check(page.at_css(".home-admissions").text == "2027 级硕士研究生招生，专业方向：设计学、城乡规划学。", "Repeated or broken Chinese admissions wording")
@@ -423,6 +436,21 @@ role_labels = {
     check(entry.at_css("span").text.start_with?(student.fetch("name_#{language}")), "About must respect preferred member names")
   end
   cv_page = html(root, "#{prefix}/cv/")
+  check(cv_page.css("h1").length == 1 && cv_page.at_css(".cv-print"), "Expected one CV heading and print control")
+  check(cv_page.css(".cv-education li span").map(&:text) == group.fetch("education").map { |d| d.fetch(language) }, "Missing degrees: #{language}")
+  check(cv_page.css(".cv-projects li").length == group.fetch("projects").length, "Missing CV project: #{language}")
+  check(cv_page.css(".cv-bibliography li").length == publications.size, "Incomplete printable CV: #{language}")
+  check(cv_page.css(".cv-selection li").length.between?(2, 5), "Check the selected CV papers: #{language}")
+  events = Dir.glob("_talks/*.md").map do |source|
+    YAML.safe_load(File.read(source, encoding: "UTF-8").split(/^---\s*$\n?/)[1], permitted_classes: [Date])
+  end.sort_by { |event| event.fetch("date") }.reverse
+  [cv_page, html(root, "#{prefix}/talks/")].each do |document|
+    items = document.css(".service-list li")
+    check(items.map { |li| li.at_css("time")["datetime"] } == events.map { |event| event.fetch("date").to_s }, "Wrong events in #{language}")
+    items.zip(events).each do |item, event|
+      check(item.text.include?(event.fetch("event_#{language}")), "Missing translated service: #{event.fetch('date')}")
+    end
+  end
   check(cv_page.at_css("#main").text.include?(admissions.fetch(language)), "CV admissions must use the shared current information")
   check(cv_page.at_css(".group-page--inner") && cv_page.css(".sidebar").empty?, "CV must share the site page layout")
   research.each_with_index do |theme, index|
@@ -446,6 +474,10 @@ role_labels = {
     check(detail.at_css(".research-question").text == theme.fetch("question_#{language}"), "Missing research question: #{language}")
     check(detail.css(".research-focus li").map(&:text) == theme.fetch("focus_#{language}"), "Detailed topics must remain in Research")
     check(detail.css(".research-discussion p").map(&:text) == theme.fetch("paragraphs_#{language}"), "Missing research discussion: #{language}")
+    detail.css(".research-discussion").each_with_index do |row, idx|
+      expected = theme.fetch("papers").select { |reading| reading.fetch("paragraph") == idx + 1 }
+      check(!expected.empty? && row.css(".research-papers a").map(&:text) == expected.map { |reading| reading.fetch("title_#{language}") }, "Mismatched papers for #{theme['id']}, paragraph #{idx + 1}")
+    end
     check(detail.css(".research-discussion p").all? { |paragraph| paragraph.text.length < (language == 'zh' ? 200 : 600) }, "Research paragraphs too long for mobile reading: #{language}")
     links = detail.css(".research-papers a").map { |a| a["href"] }
     check(links == theme.fetch("papers").map { |reading| "#{prefix}#{reading.fetch('path')}" }, "Incorrect theme publications: #{language}")
@@ -467,6 +499,8 @@ role_labels = {
     check(entry.at_css("h3 a")["href"] == "#{prefix}#{highlight.fetch('paper')}", "Wrong homepage publication link: #{language}")
     check(entry.at_css("p:not(.home-highlight-source)").text == highlight.fetch("summary_#{language}"), "Missing homepage contribution: #{language}")
     figure = entry.at_css(".home-research-figure")
+    check(figure.css(".home-plate-labels span").map(&:text) == highlight.fetch("labels_#{language}"), "Untranslated figure labels")
+    check(figure.css("img").length == (highlight.fetch("plate") == "parks" ? 2 : 1), "Wrong number of figure details")
     check(figure.at_css("figcaption span").text == highlight.fetch("figure_caption_#{language}"), "Missing highlight figure caption: #{language}")
     check(figure.at_css("a")["href"] == "#{prefix}#{highlight.fetch('paper')}", "Highlight figure must link to localized research")
     image = figure.at_css("img")

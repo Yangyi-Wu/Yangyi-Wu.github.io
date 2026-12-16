@@ -40,13 +40,18 @@
 </nav>
 {% when 'people' %}
 <nav class="people-sections" aria-label="{% if page.lang == 'zh' %}成员分组{% else %}People sections{% endif %}"><a href="#principal-investigator">{{ g.pi_title }}</a><a href="#current-members">{% if page.lang == 'zh' %}在组成员{% else %}Current members{% endif %}</a><a href="#alumni-members">{% if page.lang == 'zh' %}已离组成员{% else %}Alumni{% endif %}</a></nav>
-<h2 id="principal-investigator">{{ g.pi_title }}</h2>
-<section class="group-person">
-  {% include pi-portrait.html %}
-  <div><h3>{{ g.pi_name }}</h3><p class="group-meta">{{ g.pi_role }}<br>{{ g.affiliation }}</p><p>{{ g.pi_bio }}</p>
-  <p class="group-links"><a href="{{ prefix | append: '/cv/' | relative_url }}">{{ g.cv }}</a><a href="{{ site.data.group.source }}">{{ g.faculty }}</a><a href="mailto:yangyi.wu@whu.edu.cn">yangyi.wu@whu.edu.cn</a></p>
-  <details class="people-education"><summary>{{ g.education_title }} <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><ul>{% for degree in g.education %}<li>{{ degree }}</li>{% endfor %}</ul></details>
+<section class="group-person" id="principal-investigator" aria-labelledby="people-pi">
+  {% include pi-portrait.html sizes="(max-width: 767px) 100px, 128px" %}
+  <div>
+    <p class="group-eyebrow">{{ g.pi_title }}</p>
+    <h2 id="people-pi">{{ g.pi_name }}</h2>
+    <p class="group-meta">{{ g.pi_role }}<br>{{ g.affiliation }}</p>
   </div>
+  <nav class="group-links" aria-label="{{ g.pi_name }}">
+    <a href="{{ prefix | append: '/cv/' | relative_url }}">{{ g.cv }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    <a href="{{ site.data.group.source }}">{{ g.faculty }} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  </nav>
 </section>
 <section class="group-section people-members" id="student-collaborators-title" aria-label="{% if page.lang == 'zh' %}学生与研究合作{% else %}Students and Research Collaborators{% endif %}">
   <p class="group-meta people-names-note">{{ g.member_names_note }}</p>
@@ -96,11 +101,22 @@
 {% include group-news.html %}
 {% when 'join' %}
 <p class="group-intro">{{ g.join_intro }}</p>
-<h2>{{ g.recruitment_title }}</h2>
-<dl class="group-admissions">{% for admission in site.data.group.admissions %}<dt>{{ admission.year }}</dt><dd>{{ admission[page.lang] }}</dd>{% endfor %}</dl>
-<p>{{ g.recruitment_note }}</p>
-<section class="group-section"><h2>{{ g.assistant_title }}</h2><p>{{ g.assistant }}</p></section>
-<section class="group-section"><h2>{{ g.exchange_title }}</h2><p>{{ g.exchange }}</p></section>
+<div class="join-overview">
+  <section class="join-admissions">
+    <h2>{{ g.recruitment_title }}</h2>
+    <dl class="group-admissions">
+      {% for admission in site.data.group.admissions %}<dt>{{ admission.year }}</dt><dd>{{ admission[page.lang] }}</dd>{% endfor %}
+    </dl>
+    <p class="join-note">{{ g.recruitment_note }}</p>
+  </section>
+  <section class="join-contact">
+    <h2>{{ g.contact_title }}</h2>
+    <a class="text-link" href="mailto:{{ site.author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i> {{ site.author.email }}</a>
+    <p>{{ g.contact }}</p>
+  </section>
+  <section class="group-section"><h2>{{ g.assistant_title }}</h2><p>{{ g.assistant }}</p></section>
+  <section class="group-section"><h2>{{ g.exchange_title }}</h2><p>{{ g.exchange }}</p></section>
+</div>
 <section class="join-values group-section" aria-labelledby="join-values-title">
   <h2 id="join-values-title">{{ g.growth_title }}</h2>
   {% assign value_label_key = 'label_' | append: page.lang %}
@@ -115,5 +131,4 @@
     {% endfor %}
   </ul>
 </section>
-<section class="group-section"><h2>{{ g.contact_title }}</h2><p>{{ g.contact }}</p><p><a href="mailto:yangyi.wu@whu.edu.cn">yangyi.wu@whu.edu.cn</a></p></section>
 {% endcase %}

@@ -40,6 +40,7 @@ $site-asset-version: "{{ site.time | date: '%s' }}";
     "layout/json_cv",
     "layout/research-site",
     "layout/research-site-refinements",
+    "layout/academic-cv",
 
     "vendor/font-awesome/fontawesome",
     "vendor/font-awesome/solid",

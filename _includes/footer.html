@@ -32,6 +32,6 @@
 
 <div class="page__footer-copyright">
   <span>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</span>
+  <span class="footer-colophon">{% if page.lang == 'zh' %}基于{% else %}Built with{% endif %} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> · <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a> · <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a></span>
   <span>{{ last_updated_label }} <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: '%Y-%m-%d' }}</time></span>
 </div>
-<p class="footer-colophon">{% if page.lang == 'zh' %}基于{% else %}Built with{% endif %} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> · <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a> · <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a></p>

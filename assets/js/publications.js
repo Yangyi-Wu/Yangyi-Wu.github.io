@@ -1,5 +1,23 @@
 (function () {
   "use strict";
+  // Round-trip only the two public filters. The return destination always
+  // comes from the localized template, never from a supplied URL.
+  var backLinks = document.querySelectorAll("[data-paper-id]");
+  if (backLinks.length) {
+    var source = new URLSearchParams(window.location.search);
+    var target = new URL(backLinks[0].href);
+    ["q", "theme"].forEach(function (key) {
+      if (source.get(key)) target.searchParams.set(key, source.get(key));
+    });
+    if (target.search) {
+      target.hash = backLinks[0].dataset.paperId;
+      backLinks.forEach(function (link) {
+        link.href = target.href;
+        link.querySelector("span").textContent = document.documentElement.lang === "zh" ? "返回检索结果" : "Back to results";
+      });
+    }
+    return;
+  }
   var search = document.querySelector("[data-publication-search]");
   if (!search) return;
   search.hidden = false;
@@ -9,6 +27,7 @@
   var years = Array.from(document.querySelectorAll("[data-publication-year-group]"));
   var yearNav = document.querySelector("[data-publication-years]");
   var reset = search.querySelector("[data-publication-reset]");
+  var paperLinks = Array.from(document.querySelectorAll("[data-paper-link]"));
   function normalize(value) {
     return value.normalize("NFKC").toLocaleLowerCase().trim();
   }
@@ -48,12 +67,21 @@
     document.querySelector("[data-publication-empty]").hidden = matches !== 0;
     document.querySelector("[data-publication-count]").textContent = document.documentElement.lang === "zh" ? matches + " 项成果" : matches + (matches === 1 ? " publication" : " publications");
     if (reset) reset.disabled = input.value === "" && theme.value === "";
+    var filters = new URLSearchParams();
+    if (input.value.trim()) filters.set("q", input.value.trim());
+    if (theme.value) filters.set("theme", theme.value);
+    paperLinks.forEach(function (link) {
+      var paper = new URL(link.href);
+      paper.search = filters.toString();
+      link.href = paper.href;
+    });
     if (updateUrl !== false) {
       var url = new URL(window.location.href);
-      if (input.value.trim()) url.searchParams.set("q", input.value.trim());
-      else url.searchParams.delete("q");
-      if (theme.value) url.searchParams.set("theme", theme.value);
-      else url.searchParams.delete("theme");
+      ["q", "theme"].forEach(function (key) {
+        if (filters.has(key)) url.searchParams.set(key, filters.get(key));
+        else url.searchParams.delete(key);
+      });
+      if (url.hash.startsWith("#paper-")) url.hash = "";
       try { history.replaceState(history.state, "", url.pathname + url.search + url.hash); } catch (error) { /* Filtering also works without history access. */ }
       document.dispatchEvent(new Event("site:locationchange"));
     }

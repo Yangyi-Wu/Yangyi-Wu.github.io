@@ -6,29 +6,36 @@
 {% assign focus_key = 'focus_' | append: page.lang %}
 {% assign paragraphs_key = 'paragraphs_' | append: page.lang %}
 <nav class="section-links research-sections" aria-label="{% if page.lang == 'zh' %}研究页目录{% else %}Research sections{% endif %}">
-  {% for theme in site.data.research %}<a href="#{{ theme.id }}">{{ theme[title_key] }}</a>{% endfor %}
-  <a href="#research-methods">{{ g.methods_title }}</a>
-  <a href="#research-projects">{% if page.lang == 'zh' %}科研项目{% else %}Projects{% endif %}</a>
+  <div>{% for theme in site.data.research %}<a href="#{{ theme.id }}">{{ theme[title_key] }}</a>{% endfor %}</div>
+  <div>
+    <a href="#research-methods">{{ g.methods_title }}</a>
+    <a href="#research-projects">{% if page.lang == 'zh' %}科研项目{% else %}Projects{% endif %}</a>
+  </div>
 </nav>
 <p>{{ site.data.homepage[page.lang].research_intro }}</p>
 {% for theme in site.data.research %}
 <section class="research-theme" id="{{ theme.id }}">
   <span id="{{ theme.legacy_id }}" aria-hidden="true"></span>
   <h2 data-step="0{{ forloop.index }}">{{ theme[title_key] }}</h2>
-  <p class="research-question">{% if page.lang == 'zh' %}{{ theme.question_zh }}{% else %}{{ theme.question_en }}{% endif %}</p>
-  <ul class="research-focus">{% for topic in theme[focus_key] %}<li>{{ topic }}</li>{% endfor %}</ul>
-  <div class="research-theme-body">
-  <div class="research-discussion">{% for paragraph in theme[paragraphs_key] %}<p>{{ paragraph }}</p>{% endfor %}</div>
-  <aside class="research-related" aria-labelledby="{{ theme.id }}-papers-title">
-  <h3 id="{{ theme.id }}-papers-title">{% if page.lang == 'zh' %}相关成果{% else %}Related publications{% endif %}</h3>
-  <ul class="research-papers">
-  {% for reading in theme.papers %}
-    {% assign paper = site.publications | where: 'publication_url', reading.path | first %}
-    <li><a href="{% if page.lang == 'zh' %}{{ paper.alternate_url | relative_url }}{% else %}{{ paper.url | relative_url }}{% endif %}">{{ reading[title_key] }}</a><span class="research-paper-source"><i>{{ paper.venue }}</i> · {{ paper.date | date: '%Y' }}</span></li>
-  {% endfor %}
-  </ul>
-  </aside>
+  <div class="research-theme-body research-lead">
+    <p class="research-question">{% if page.lang == 'zh' %}{{ theme.question_zh }}{% else %}{{ theme.question_en }}{% endif %}</p>
+    <h3 id="{{ theme.id }}-papers-title">{% if page.lang == 'zh' %}相关成果{% else %}Related publications{% endif %}</h3>
   </div>
+  {% for paragraph in theme[paragraphs_key] %}
+  {% assign studies = theme.papers | where: 'paragraph', forloop.index %}
+  <div class="research-theme-body research-discussion">
+    <p>{{ paragraph }}</p>
+    <aside class="research-related" aria-labelledby="{{ theme.id }}-papers-title">
+      <ul class="research-papers">
+        {% for reading in studies %}
+        {% assign paper = site.publications | where: 'publication_url', reading.path | first %}
+        <li><a href="{% if page.lang == 'zh' %}{{ paper.alternate_url | relative_url }}{% else %}{{ paper.url | relative_url }}{% endif %}">{{ reading[title_key] }}<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><span class="research-paper-source"><i>{{ paper.venue }}</i> · {{ paper.date | date: '%Y' }}</span></li>
+        {% endfor %}
+      </ul>
+    </aside>
+  </div>
+  {% endfor %}
+  <ul class="research-focus">{% for topic in theme[focus_key] %}<li>{{ topic }}</li>{% endfor %}</ul>
 </section>
 {% endfor %}
 <section class="research-methods" id="research-methods">

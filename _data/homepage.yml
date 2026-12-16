@@ -6,9 +6,9 @@ zh:
   pi_statement: >-
     课题组从地理空间视角研究城市转型，关注企业迁移、住房市场分化和公共设施布局如何改变不同群体的就业机会与居住选择。
   pi_approach: >-
-    研究结合定量与定性方法，用空间分析识别地区差异，用问卷和访谈了解居民的住房选择、日常出行和公共设施使用体验。
+    结合定量与定性方法，用空间分析识别地区差异，用问卷与访谈理解居民的日常选择。
   pi_data: >-
-    遥感影像记录城市群的用地变化。到了街区尺度，课题组将企业登记、住房交易和设施兴趣点（POI）数据与居民出行记录相互对照。
+    从城市群到街区，对照遥感影像、企业登记、住房交易、设施兴趣点（POI）与出行记录。
   methods: >-
     课题组将定量分析与定性研究结合起来。空间计量模型用于识别企业、住房与设施之间的空间关联，网络分析用于追踪城市中心之间的日常联系。
   data_analysis: >-
@@ -25,9 +25,9 @@ en:
   pi_statement: >-
     We study the geography of urban transformation, tracing how firms relocate, housing markets diverge and public facilities are distributed. These changes shape where different groups can live and work.
   pi_approach: >-
-    We combine quantitative and qualitative methods. Spatial analysis reveals differences across places, while surveys and interviews tell us how residents choose homes, travel and use public facilities.
+    Spatial analysis reveals differences across places. Surveys and interviews help explain residents’ everyday choices.
   pi_data: >-
-    Satellite images trace land use change across city regions. Within neighborhoods, we compare firm registrations, housing transactions and points of interest (POIs) with travel records.
+    From city regions to neighborhoods, we draw on satellite images, firm registrations, housing sales, points of interest (POIs) and travel records.
   methods: >-
     We combine quantitative and qualitative research. Spatial econometrics helps identify relationships among firms, housing and amenities. Network analysis traces everyday connections between urban centers.
   data_analysis: >-
@@ -45,16 +45,22 @@ selection:
     - Land Use Policy
 highlights:
   - paper: /publication/2026-urban-form-politico-economic-transition-greater-bay-area
+    plate: network
+    labels_zh: [斑块连通性更高, 斑块密度也更高]
+    labels_en: [Greater connectivity, More patches per unit area]
     figure_caption_zh: 粤港澳大湾区 · Wang 等（2026）
     figure_caption_en: Greater Bay Area · Wang et al. (2026)
     title_zh: 城市用地连通性更高，未必更紧凑
     title_en: Better connected urban land need not be more compact
-    summary_zh: 粤港澳大湾区 11 座城市的数据显示，跨城协作越密切，用地斑块之间的连通性越高，单位面积内的斑块也越多。地方政府在区域层面加强协作的同时，仍在通过土地开发争取增长。
-    summary_en: Across 11 cities in the Guangdong–Hong Kong–Macao Greater Bay Area, closer cooperation was associated with both better connectivity between urban land patches and more patches per unit area. Local governments still competed for growth through land development.
+    summary_zh: 粤港澳大湾区 11 座城市的研究发现，跨城协作越密切，城市用地的连通性和斑块密度往往同时升高。地方政府在区域层面加强协作，仍会通过土地开发争取增长。
+    summary_en: Across 11 cities in the Greater Bay Area, closer cooperation went hand in hand with greater connectivity and higher patch density. Even as local governments worked together, they still competed for growth through land development.
   - paper: /publication/2025-park-use-covid-peri-urban
+    plate: parks
+    labels_zh: [南部近郊：居民评价更乐观, 西部近郊：改善需求更高]
+    labels_en: ['South: ratings exceed what access measures suggest', 'West: greater need for improvements']
     figure_caption_zh: 盐湖城近郊 · Wu 等（2025）
     figure_caption_en: Salt Lake City · Wu et al. (2025)
     title_zh: 公园可达性相近，居民的需求却不同
     title_en: Similar access to parks can mask different needs
-    summary_zh: 盐湖城西部近郊与中心城区的公园可达性相近，西部居民却更希望改善园内设施。南部近郊的公园较难到达，居民的评价反而比空间指标显示的更乐观。只看可达性，容易低估一些社区的需求。
-    summary_en: Park access was similar in central and western Salt Lake City, but residents on the western fringe reported a greater need for improvements. In the south, residents rated access more favorably than spatial measures suggested. Access alone can understate what communities need.
+    summary_zh: 盐湖城西部近郊与中心城区的公园可达性相近，西部居民却更希望改善园内设施。南部近郊的公园较难到达，居民的评价却比空间指标所反映的更乐观。
+    summary_en: Residents on Salt Lake City’s western fringe had similar access to parks as those in the center but wanted more improvements. In the south, residents rated access more favorably than spatial measures suggested.

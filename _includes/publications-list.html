@@ -5,7 +5,7 @@
       <label for="publication-search">{% if page.lang == 'zh' %}检索成果{% else %}Search publications{% endif %}</label>
       <div class="publication-search-field">
         <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-        <input id="publication-search" type="search" autocomplete="off" spellcheck="false">
+        <input id="publication-search" type="search" placeholder="{% if page.lang == 'zh' %}检索成果{% else %}Search publications{% endif %}" autocomplete="off" spellcheck="false">
       </div>
     </div>
     <div class="publication-theme">
@@ -40,4 +40,4 @@
 </div>
 {% endfor %}
 <p data-publication-empty hidden role="status">{% if page.lang == 'zh' %}没有匹配的成果。{% else %}No matching publications.{% endif %}</p>
-<script src="{{ '/assets/js/publications.js' | relative_url }}?v=2" defer></script>
+<script src="{{ '/assets/js/publications.js' | relative_url }}?v=3" defer></script>

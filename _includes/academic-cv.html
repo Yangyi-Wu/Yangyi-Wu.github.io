@@ -1,0 +1,82 @@
+{% assign g = site.data.group[page.lang] %}
+{% assign prefix = '' %}{% if page.lang == 'zh' %}{% assign prefix = '/zh' %}{% endif %}
+{% assign title_key = 'title_' | append: page.lang %}
+{% assign funder_key = 'funder_' | append: page.lang %}
+{% assign role_key = 'role_' | append: page.lang %}
+{% assign publications = site.publications | sort: 'date' | reverse %}
+<div class="academic-cv">
+  <section class="cv-row cv-profile">
+    <div>
+      <h2>{{ g.pi_name }}</h2>
+      <span lang="{% if page.lang == 'zh' %}en{% else %}zh{% endif %}">{% if page.lang == 'zh' %}{{ site.data.group.en.pi_name }}{% else %}{{ site.data.group.zh.pi_name }}{% endif %}</span>
+    </div>
+    <div>
+      <p><strong>{{ g.pi_role }}</strong><br>{{ g.affiliation }}</p>
+      <p>{{ g.pi_bio }}</p>
+      <nav class="section-links" aria-label="{% if page.lang == 'zh' %}研究方向{% else %}Research interests{% endif %}">
+        {% for theme in site.data.research %}<a href="{{ prefix | append: '/research/' | relative_url }}#{{ theme.id }}">{{ theme[title_key] }}</a>{% endfor %}
+      </nav>
+      <div class="group-links">
+        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+        <a href="{{ site.author.googlescholar | escape }}">Google Scholar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+  <section class="cv-row">
+    <h2>{{ g.education_title }}</h2>
+    <ul class="cv-education">
+      {% for degree in site.data.group.education %}<li><time datetime="{{ degree.year }}">{{ degree.year }}</time><span>{{ degree[page.lang] }}</span></li>{% endfor %}
+    </ul>
+  </section>
+  <section class="cv-row">
+    <h2>{% if page.lang == 'zh' %}工作经历{% else %}Appointments{% endif %}</h2>
+    <p>{{ g.appointments }}</p>
+  </section>
+  <section class="cv-row">
+    <h2>{{ site.data.group.pages.projects[page.lang] }}</h2>
+    <ul class="cv-projects">
+      {% for project in site.data.group.projects %}
+      <li><span class="group-meta">{{ project.period }} · {{ project[funder_key] }} · {{ project[role_key] }}</span>
+        <a href="{{ prefix | append: '/projects/' | relative_url }}#{{ project.id }}">{{ project[title_key] }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  <section class="cv-row cv-selection">
+    <h2>{% if page.lang == 'zh' %}代表性论文{% else %}Selected papers{% endif %}</h2>
+    <div>
+      <ul>
+        {% assign cv_papers = 0 %}
+        {% assign lead_roles = 'first,corresponding,co_corresponding' | split: ',' %}
+        {% for paper in publications %}
+        {% if lead_roles contains paper.wu_author_role and site.data.homepage.selection.allowed_venues contains paper.venue %}
+        <li><span class="group-meta"><cite lang="en">{{ paper.venue }}</cite> · {{ paper.date | date: '%Y' }} · {% include publication-role.html paper=paper %}</span>
+          <a lang="en" href="{{ prefix | append: paper.url | relative_url }}">{{ paper.title | escape }}</a></li>
+        {% assign cv_papers = cv_papers | plus: 1 %}{% if cv_papers == 3 %}{% break %}{% endif %}
+        {% endif %}
+        {% endfor %}
+      </ul>
+      <a class="text-link" href="{{ prefix | append: '/publications/' | relative_url }}">{% if page.lang == 'zh' %}全部成果{% else %}All publications{% endif %} ({{ publications.size }}) <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </section>
+  <section class="cv-row">
+    <h2>{% if page.lang == 'zh' %}学术活动与服务{% else %}Talks and service{% endif %}</h2>
+    <div>
+      {% include academic-service.html %}
+      <a class="text-link" href="{{ prefix | append: '/talks/' | relative_url }}">{% if page.lang == 'zh' %}活动详情{% else %}Event details{% endif %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </section>
+  <section class="cv-row cv-supervision">
+    <h2>{% if page.lang == 'zh' %}教学与指导{% else %}Supervision{% endif %}</h2>
+    <div>
+      <p>{% if page.lang == 'zh' %}指导方向包括城市空间公平、产业区位与空间数据分析。{% else %}Supervision focuses on spatial equity in cities, industrial location and spatial data analysis.{% endif %}</p>
+      {% for intake in site.data.group.admissions %}<p>{{ intake.year }}{% if page.lang == 'zh' %} 年：{% else %} entry: {% endif %}{{ intake[page.lang] }}</p>{% endfor %}
+      <p class="group-meta">{{ g.recruitment_note }}</p>
+      <a class="text-link" href="{{ prefix | append: '/join/' | relative_url }}">{{ site.data.group.pages.join[page.lang] }}<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </section>
+  <section class="cv-bibliography">
+    <h2>{% if page.lang == 'zh' %}发表成果{% else %}Publications{% endif %}</h2>
+    <ol>{% for paper in publications %}<li lang="en">{{ paper.citation | default: paper.title }}</li>{% endfor %}</ol>
+  </section>
+</div>

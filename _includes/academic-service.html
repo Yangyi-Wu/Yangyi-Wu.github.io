@@ -1,0 +1,17 @@
+{% assign event_key = 'event_' | append: page.lang %}
+<ul class="service-list">
+  {% for talk in site.talks reversed %}
+  <li id="event-{{ talk.date | date: '%Y-%m-%d' }}">
+    <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">
+      {% if page.group_section == 'cv' %}
+        {% if page.lang == 'zh' %}{{ talk.date | date: '%Y.%m' }}{% else %}{{ talk.date | date: '%b %Y' }}{% endif %}
+      {% elsif page.lang == 'zh' %}
+        {{ talk.date | date: '%Y.%m.%d' }}{% if talk.end_day %}–{{ talk.end_day }}{% endif %}
+      {% else %}
+        {{ talk.date | date: '%-d' }}{% if talk.end_day %}–{{ talk.end_day }}{% endif %} {{ talk.date | date: '%b %Y' }}
+      {% endif %}
+    </time>
+    <div>{{ talk[event_key] | default: talk.title | escape }}{% if page.group_section == 'talks' %} {% if talk.program %}<a href="{{ talk.program }}">{% if page.lang == 'zh' %}会议资料{% else %}Conference information{% endif %} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{% elsif page.lang == 'en' %}<a href="{{ talk.url | relative_url }}">Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>{% endif %}{% endif %}</div>
+  </li>
+  {% endfor %}
+</ul>

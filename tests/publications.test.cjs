@@ -22,6 +22,7 @@ function setup(lang = 'en', path = '/publications/') {
   const yearNav = { hidden: false, querySelectorAll: () => yearLinks };
   const empty = { hidden: true };
   const count = { textContent: '' };
+  const paperLinks = Array.from({ length: 2 }, () => ({ href: 'https://example.com/publication/park' }));
   const search = { hidden: true, querySelector: selector => ({ input, select, '[data-publication-reset]': reset })[selector] };
   vm.runInNewContext(code, { URL, URLSearchParams, Event,
     window: { location, addEventListener(event, fn) { windowHandlers[event] = fn; } },
@@ -29,12 +30,43 @@ function setup(lang = 'en', path = '/publications/') {
     document: {
     documentElement: { lang },
     querySelector: selector => ({ '[data-publication-search]': search, '[data-publication-empty]': empty, '[data-publication-count]': count, '[data-publication-years]': yearNav })[selector],
-    querySelectorAll: selector => selector === '.publication-group' ? groups : years,
+    querySelectorAll: selector => ({ '.publication-group': groups, '[data-paper-link]': paperLinks, '[data-publication-year-group]': years })[selector] || [],
     getElementById: id => years.find(year => year.id === id),
     dispatchEvent(event) { events.push(event.type); }
   } });
-  return { input, select, reset, entries, groups, years, yearLinks, yearNav, empty, count, search, location, windowHandlers, events };
+  return { input, select, reset, entries, groups, years, yearLinks, yearNav, empty, count, search, location, windowHandlers, events, paperLinks };
 }
+
+test('both paper links carry only the active filters, including on reset', () => {
+  const state = setup('zh', '/zh/publications/?q=公园&theme=inequality&ref=news#paper-park');
+  for (const link of state.paperLinks) {
+    const url = new URL(link.href);
+    assert.deepEqual(Object.fromEntries(url.searchParams), { q: '公园', theme: 'inequality' });
+  }
+  state.reset.handlers.click();
+  assert.equal(state.location.hash, '');
+  assert.ok(state.paperLinks.every(link => !new URL(link.href).search));
+});
+
+test('reading a filtered result returns to that entry in the active language; direct visits stay unfiltered', () => {
+  for (const lang of ['zh', 'en']) {
+    const list = 'https://example.com' + (lang === 'zh' ? '/zh' : '') + '/publications/';
+    const links = Array.from({ length: 2 }, () => ({
+      href: list, dataset: { paperId: 'paper-park' }, label: { textContent: 'All' }, querySelector() { return this.label; }
+    }));
+    function visit(search) {
+      vm.runInNewContext(code, { URL, URLSearchParams, window: { location: { search } },
+        document: { documentElement: { lang }, querySelectorAll: s => s === '[data-paper-id]' ? links : [] } });
+    }
+    visit('?ref=home');
+    assert.ok(links.every(link => link.href === list && link.label.textContent === 'All'));
+    visit('?q=park&theme=inequality&return=https://other.example');
+    for (const link of links) {
+      assert.equal(link.href, list + '?q=park&theme=inequality#paper-park');
+      assert.equal(link.label.textContent, lang === 'zh' ? '返回检索结果' : 'Back to results');
+    }
+  }
+});
 
 test('shows all publications initially and exposes controls', () => {
   const state = setup();
@@ -65,7 +97,7 @@ test('empty state and reset restore all categories', () => {
   assert.ok(state.groups.every(group => !group.hidden));
 });
 test('unrelated pages require no publication controls', () => {
-  assert.doesNotThrow(() => vm.runInNewContext(code, { document: { querySelector: () => null } }));
+  assert.doesNotThrow(() => vm.runInNewContext(code, { document: { querySelector: () => null, querySelectorAll: () => [] } }));
 });
 test('year navigation targets only visible journal years and restores after clearing search', () => {
   const state = setup();

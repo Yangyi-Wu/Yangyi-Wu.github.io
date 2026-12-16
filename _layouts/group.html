@@ -6,6 +6,14 @@ layout: default
     {% unless page.group_home %}
     <header class="group-page-heading">
       <h1 class="page__title">{{ page.title }}</h1>
+      {% if page.group_section == 'cv' %}
+      <button class="cv-print" type="button" hidden><i class="fa-solid fa-print" aria-hidden="true"></i> {% if page.lang == 'zh' %}打印简历{% else %}Print CV{% endif %}</button>
+      <script>
+        const printButton = document.querySelector('.cv-print');
+        printButton.hidden = false;
+        printButton.addEventListener('click', function () { window.print(); });
+      </script>
+      {% endif %}
     </header>
     {% endunless %}
     <div class="group-page-body">{{ content }}</div>

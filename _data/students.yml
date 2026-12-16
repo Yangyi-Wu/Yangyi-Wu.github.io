@@ -55,10 +55,8 @@
   quote_en: Professor Wu has a wonderful sense of humor, and the group has a relaxed, friendly atmosphere. During two years of undergraduate research under his guidance, I made good progress and received valuable advice about my future.
   details_zh:
     - 本科阶段即参与课题组研究。
-    - 论文发表于 Applied Geography（2025）。
   details_en:
     - Began working with the group as an undergraduate.
-    - Published a paper in Applied Geography (2025).
   paper: /publication/2025-urban-amenities-knowledge-intensive-industry-locations
   paper_label: Applied Geography · 2025
 - id: z
@@ -76,10 +74,8 @@
   dest_en: Pursuing a master's degree at the School of Urban Design, Wuhan University
   quote_zh: 本科阶段就参与科研训练，让我获益良多：科研素养与科研思维的养成、对研究生学习与工作节奏的提前适应，都为继续深造打下了扎实的基础。课题组氛围轻松，沟通顺畅，遇到问题时老师总能及时给出建议和帮助，让我在科研与写作上稳步提升。
   quote_en: Taking part in research as an undergraduate benefited me greatly. It shaped my research skills and way of thinking, helped me adapt early to the pace of graduate study, and laid a solid foundation for further training. The group has a relaxed atmosphere and smooth communication; whenever I ran into problems, my advisor offered timely advice and help, and I steadily improved in both research and writing.
-  details_zh:
-    - 合作论文发表于 Land（2023）。
-  details_en:
-    - Coauthored a paper published in Land (2023).
+  details_zh: []
+  details_en: []
   paper: /publication/2023-sprawl-development-urban-amenity-china
   paper_label: Land · 2023
 - id: y
@@ -115,10 +111,8 @@
   quote_en: I was fortunate to join Professor Wu's research group as an undergraduate. His rigorous approach and patient guidance helped us learn, and every conversation offered new ideas to think about. Outside research, he felt like a friend I could talk to about anything. His openness and sincerity showed me how much there is to life beyond academia. I wish the group continued growth, successful research and good fortune!
   details_zh:
     - 研究兴趣：城市空间、建成环境与房价关系。
-    - 论文发表于 Applied Spatial Analysis and Policy（2025）。
   details_en:
     - Research interests include urban space, the built environment and their relationship with housing prices.
-    - Published a paper in Applied Spatial Analysis and Policy (2025).
   paper: /publication/2025-neighborhood-amenity-housing-prices-urban-china
   paper_label: Applied Spatial Analysis and Policy · 2025
 - id: l
