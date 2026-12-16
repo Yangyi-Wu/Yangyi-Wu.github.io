@@ -5,7 +5,7 @@
 {% when 'about' %}
 <p class="group-intro">{{ g.about }}</p>
 <p>{{ g.agenda }}</p>
-<section class="about-section">
+<section class="about-section about-evidence">
   <h2>{{ g.work_title }}</h2>
   <div>
     <p>{{ g.work_intro }}</p>
@@ -13,6 +13,10 @@
     {% assign funder_key = 'funder_' | append: page.lang %}
     <p class="about-project"><span class="group-meta">{{ lead_project[funder_key] }} · {{ lead_project.period }}</span><a href="{{ prefix | append: '/projects/' | relative_url }}#{{ lead_project.id }}">{{ lead_project[title_key] }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
   </div>
+  <figure class="about-place">
+    {% include site-photo.html photo=site.data.site_visual.about_photo sizes="(max-width: 767px) calc(100vw - 48px), 275px" lazy=true %}
+    <figcaption>{% include photo-credit.html photo=site.data.site_visual.about_photo %}</figcaption>
+  </figure>
 </section>
 <section class="about-section">
   <h2>{{ g.students_title }}</h2>
@@ -38,7 +42,7 @@
 <nav class="people-sections" aria-label="{% if page.lang == 'zh' %}成员分组{% else %}People sections{% endif %}"><a href="#principal-investigator">{{ g.pi_title }}</a><a href="#current-members">{% if page.lang == 'zh' %}在组成员{% else %}Current members{% endif %}</a><a href="#alumni-members">{% if page.lang == 'zh' %}已离组成员{% else %}Alumni{% endif %}</a></nav>
 <h2 id="principal-investigator">{{ g.pi_title }}</h2>
 <section class="group-person">
-  <img src="{{ '/images/yangyi-wu-portrait.png' | relative_url }}?v=20260928-2" width="180" height="225" alt="{{ g.pi_name }}">
+  {% include pi-portrait.html %}
   <div><h3>{{ g.pi_name }}</h3><p class="group-meta">{{ g.pi_role }}<br>{{ g.affiliation }}</p><p>{{ g.pi_bio }}</p>
   <p class="group-links"><a href="{{ prefix | append: '/cv/' | relative_url }}">{{ g.cv }}</a><a href="{{ site.data.group.source }}">{{ g.faculty }}</a><a href="mailto:yangyi.wu@whu.edu.cn">yangyi.wu@whu.edu.cn</a></p>
   <details class="people-education"><summary>{{ g.education_title }} <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><ul>{% for degree in g.education %}<li>{{ degree }}</li>{% endfor %}</ul></details>

@@ -1,0 +1,4 @@
+<img src="{{ '/images/yangyi-wu-portrait-420.webp' | relative_url }}"
+     srcset="{{ '/images/yangyi-wu-portrait-240.webp' | relative_url }} 240w, {{ '/images/yangyi-wu-portrait-420.webp' | relative_url }} 420w, {{ '/images/yangyi-wu-portrait-640.webp' | relative_url }} 640w"
+     sizes="{{ include.sizes | default: '(max-width: 767px) 120px, 180px' }}"
+     width="180" height="225" alt="{{ g.pi_name }}" {% if include.priority %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">

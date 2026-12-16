@@ -1,53 +1,41 @@
 zh:
   hero_lines: ['城市转型', '与空间不平等']
-  lead: >-
-    关注城市转型中的空间重组与机会分配：产业与就业向何处集聚，住房市场如何分化，公共资源为谁所用。
-  pi: 伍杨屹副教授 · 武汉大学城市设计学院
+  lead:
+    - 产业与就业向何处集聚？
+    - 谁能就近安家，享有哪些公共服务？
   pi_statement: >-
-    课题组从地理空间视角研究城市转型，关注企业与就业、住房市场和公共资源的空间重组，以及不同地区和群体的发展机会如何随之变化。
+    课题组从地理空间视角研究城市转型，关注企业迁移、住房市场分化和公共设施布局如何改变不同群体的就业机会与居住选择。
   pi_approach: >-
-    研究结合定量与定性方法：用空间数据识别分布格局和关联，用问卷与访谈理解居民的行为、感知和需求，通过不同证据的相互对照解释空间差异的形成机制。
+    研究结合定量与定性方法，用空间分析识别地区差异，用问卷和访谈了解居民的住房选择、日常出行和公共设施使用体验。
   pi_data: >-
-    研究使用企业登记、住房交易、设施兴趣点（POI）、遥感影像与居民调查等数据，覆盖城市群、城市、社区及个体尺度。
-  perspective_title: 地理空间视角
-  introduction: >-
-    产业调整、人口流动与公共投资重塑城市空间，影响企业区位、住房市场和公共设施使用。我们从地理空间视角解释这些变化，以及发展机会如何在不同地区和人群之间分配。
-  approach: >-
-    课题组 PI：伍杨屹，副教授，武汉大学城市设计学院。
+    遥感影像记录城市群的用地变化。到了街区尺度，课题组将企业登记、住房交易和设施兴趣点（POI）数据与居民出行记录相互对照。
   methods: >-
-    课题组注重定性与定量相结合，将空间分析与问卷、访谈相互印证，解释城市空间格局及其形成机制，理解不同群体的日常经验。
+    课题组将定量分析与定性研究结合起来。空间计量模型用于识别企业、住房与设施之间的空间关联，网络分析用于追踪城市中心之间的日常联系。
   data_analysis: >-
-    研究使用企业登记、住房交易、设施兴趣点（POI）、遥感影像与居民调查等数据，覆盖城市群、城市、社区及个体尺度，结合空间计量、网络分析与定性分析开展研究。
+    遥感影像记录城市用地的长期变化，企业登记、住房交易和设施兴趣点（POI）描绘街区内的活动分布。问卷与访谈则记录居民如何选择住处、安排出行和使用公共设施。
   research_intro: >-
-    课题组连接城市变化的动力、空间组织与机会分配三个问题。制度和经济活动重塑城市，空间重构改变不同地方与人群的机会，既有的不平等又影响后续转型。
+    一家企业选择在哪里落脚，会改变当地的就业分布。新岗位能否成为居民实际可得的机会，还取决于住房、交通与公共服务。课题组沿着这条线索，研究城市转型如何通过空间重构缓解或加深不平等。
   invitation: >-
-    欢迎对城市与经济地理、城乡规划和空间分析感兴趣的学生与同行，来信交流研究、招生与合作。
-  conversation: 交流可以从一个具体的城市现象、一篇论文、一组数据观察，或者一个尚未成形的研究问题开始。研究训练、合作议题与招生安排，都欢迎来信讨论。
+    欢迎同学和同行来信。可以从一座熟悉的城市、一组数据，或一个希望共同研究的问题谈起。
 en:
   hero_lines: ['Urban Transformation', 'and Spatial Inequality']
-  lead: >-
-    Urban transformation reshapes opportunity: where do industries and jobs cluster, how do housing markets diverge, and whom do public resources serve?
-  pi: Led by Associate Professor Yangyi Wu · School of Urban Design
+  lead:
+    - Where do industries and jobs cluster?
+    - Who can live nearby, and what public services can they use?
   pi_statement: >-
-    The UTSI Research Group studies urban transformation from a geospatial perspective, focusing on the spatial reorganization of firms and employment, housing markets and public resources, and how these changes affect opportunities across places and social groups.
+    We study the geography of urban transformation, tracing how firms relocate, housing markets diverge and public facilities are distributed. These changes shape where different groups can live and work.
   pi_approach: >-
-    Our research combines quantitative and qualitative methods: spatial data identify patterns and relationships, while surveys and interviews reveal residents' behavior, perceptions and needs. Comparing these sources of evidence helps explain the mechanisms behind spatial differences.
+    We combine quantitative and qualitative methods. Spatial analysis reveals differences across places, while surveys and interviews tell us how residents choose homes, travel and use public facilities.
   pi_data: >-
-    Research uses firm registration records, housing transactions, amenity points of interest (POIs), remote sensing imagery and resident surveys, spanning city-region, city, neighborhood and individual scales.
-  perspective_title: A geospatial perspective
-  introduction: >-
-    Industrial restructuring, migration and public investment reshape firm locations, housing markets and the use of public facilities. A geospatial perspective explains these changes and how they redistribute development opportunities across places and social groups.
-  approach: >-
-    Principal Investigator: Yangyi Wu, Associate Professor, School of Urban Design, Wuhan University.
+    Satellite images trace land use change across city regions. Within neighborhoods, we compare firm registrations, housing transactions and points of interest (POIs) with travel records.
   methods: >-
-    We combine qualitative and quantitative methods, bringing spatial analysis into dialogue with surveys and interviews to explain urban spatial patterns and their underlying mechanisms, and to understand the everyday experiences of different social groups.
+    We combine quantitative and qualitative research. Spatial econometrics helps identify relationships among firms, housing and amenities. Network analysis traces everyday connections between urban centers.
   data_analysis: >-
-    Our research draws on firm registration and housing transaction records, amenity points of interest (POIs), remote sensing imagery and resident surveys. We work across city-region, city, neighborhood and individual scales, using spatial econometrics, network analysis and qualitative analysis.
+    Satellite imagery records long-term changes in urban land use. Firm registrations, housing transactions and points of interest (POIs) show how activities are distributed within neighborhoods. Surveys and interviews tell us how residents choose where to live, plan trips and use public facilities.
   research_intro: >-
-    Our research connects the drivers of urban change, spatial organization and the distribution of opportunities. Institutions and economic activities reshape cities; restructuring changes opportunities across places and groups, while existing inequalities influence subsequent transformation.
+    A firm's choice of location changes the local geography of employment. Whether residents can take up those jobs also depends on housing, transport and public services. We trace these connections to understand how urban transformation can narrow or widen spatial inequalities.
   invitation: >-
-    We welcome students and colleagues interested in urban and economic geography, planning and spatial analysis. Get in touch about research, admissions or collaboration.
-  conversation: A conversation can begin with an urban observation, a paper, a pattern in the data, or an emerging research question. Please get in touch to discuss research training, collaboration or admissions.
+    We welcome inquiries from students and colleagues. Tell us about a city you know well, a pattern in your data or a question you would like to explore together.
 selection:
   recent_years: 3
   allowed_venues:
@@ -56,17 +44,17 @@ selection:
     - Applied Geography
     - Land Use Policy
 highlights:
-  - paper: /publication/2025-park-use-covid-peri-urban
-    figure_caption_zh: 客观可达性与居民体验的两组对照。Wu 等（2025）。
-    figure_caption_en: Measured access and resident experience in two peri-urban contexts. Wu et al. (2025).
-    title_zh: 公园使用公平：可达性、需求与实际使用
-    title_en: Park equity through access, needs and use
-    summary_zh: 公园分布并不能完整反映使用公平。盐湖城研究将空间指标与居民感知、疫情期间的使用变化相互对照，发现南部近郊的感知可达性高于客观评价，西部社区则面临更突出的质量短板。公平评价需要同时回应居民的实际体验与改善需求。
-    summary_en: Park distribution alone does not capture equity. In Salt Lake City, southern peri-urban residents perceived better access than spatial measures suggested, while western communities faced greater quality deficits. Comparing spatial indicators, residents' perceptions and pandemic-era use connects equity assessment to lived experience and improvement needs.
   - paper: /publication/2026-urban-form-politico-economic-transition-greater-bay-area
-    figure_caption_zh: 区域化、权力与资本的尺度重组。Wang、Wu 与 Zhang（2026）。
-    figure_caption_en: Regionalization and the rescaling of power and capital. Wang, Wu & Zhang (2026).
-    title_zh: 城市转型：区域协作与土地驱动增长
-    title_en: Regional cooperation and the persistence of land-driven growth
-    summary_zh: 大湾区研究把区域化与分权化、市场化、全球化放在同一框架中，解释城市形态背后的权力与资本关系。区域协作与更高的斑块连通性、土地利用多样性及斑块密度相关，协作与竞争仍然并存；依靠土地推动增长的治理逻辑也未根本改变。
-    summary_en: The Greater Bay Area study connects regionalization with decentralization, marketization and globalization to explain the power and capital relations behind urban form. Cooperation is associated with greater patch connectivity, land-use diversity and patch density. It coexists with competition without fundamentally displacing land-driven local growth.
+    figure_caption_zh: 粤港澳大湾区 · Wang 等（2026）
+    figure_caption_en: Greater Bay Area · Wang et al. (2026)
+    title_zh: 城市用地连通性更高，未必更紧凑
+    title_en: Better connected urban land need not be more compact
+    summary_zh: 粤港澳大湾区 11 座城市的数据显示，跨城协作越密切，用地斑块之间的连通性越高，单位面积内的斑块也越多。地方政府在区域层面加强协作的同时，仍在通过土地开发争取增长。
+    summary_en: Across 11 cities in the Guangdong–Hong Kong–Macao Greater Bay Area, closer cooperation was associated with both better connectivity between urban land patches and more patches per unit area. Local governments still competed for growth through land development.
+  - paper: /publication/2025-park-use-covid-peri-urban
+    figure_caption_zh: 盐湖城近郊 · Wu 等（2025）
+    figure_caption_en: Salt Lake City · Wu et al. (2025)
+    title_zh: 公园可达性相近，居民的需求却不同
+    title_en: Similar access to parks can mask different needs
+    summary_zh: 盐湖城西部近郊与中心城区的公园可达性相近，西部居民却更希望改善园内设施。南部近郊的公园较难到达，居民的评价反而比空间指标显示的更乐观。只看可达性，容易低估一些社区的需求。
+    summary_en: Park access was similar in central and western Salt Lake City, but residents on the western fringe reported a greater need for improvements. In the south, residents rated access more favorably than spatial measures suggested. Access alone can understate what communities need.

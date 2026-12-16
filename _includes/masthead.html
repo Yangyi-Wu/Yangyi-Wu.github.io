@@ -19,7 +19,12 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav" aria-label="{% if page.lang == 'zh' %}主导航{% else %}Main navigation{% endif %}">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ home_path | relative_url }}" aria-label="{{ site_home_title }}{% if page.lang == 'zh' %}首页{% else %} home{% endif %}"><span class="group-brand-name" aria-hidden="true">UTSI</span><span class="group-brand-label" aria-hidden="true">{% if page.lang == 'zh' %}城市转型与空间不平等<br>武汉大学{% else %}Research Group<br>Wuhan University{% endif %}</span></a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg persist">
+            <a href="{{ home_path | relative_url }}" aria-label="{{ site_home_title }}{% if page.lang == 'zh' %}首页{% else %} home{% endif %}">
+              <span class="group-brand-name" aria-hidden="true">UTSI</span>
+              <span class="group-brand-label" aria-hidden="true"><span>{% if page.lang == 'zh' %}城市转型与空间不平等课题组{% else %}Research Group{% endif %}</span>{% if page.lang == 'zh' %}武汉大学{% else %}Wuhan University{% endif %}</span>
+            </a>
+          </li>
           {% for link in nav_links %}
           <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% elsif parent_path == link.url %} aria-current="location"{% endif %}>{{ link.title }}</a></li>
           {% endfor %}

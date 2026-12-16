@@ -11,12 +11,12 @@ en:
   type: UTSI Research Group
   affiliation: School of Urban Design, Wuhan University
   about: >-
-    The UTSI Research Group, led by Associate Professor Yangyi Wu at Wuhan University's School of Urban Design, conducts empirical research in urban and economic geography. Our work concerns the spatial organization of firm location, housing markets and public resources, and how these processes shape development opportunities across places and social groups.
+    The Urban Transformation and Spatial Inequality (UTSI) Research Group is based at Wuhan University’s School of Urban Design. Led by Associate Professor Yangyi Wu, the group conducts empirical research in urban and economic geography.
   agenda: >-
-    Urban change affects places and people differently. We connect economic transformation, spatial restructuring and the distribution of opportunities, moving between regions, cities, neighborhoods and individual experience. Our aim is to explain how these differences arise and the conditions under which they persist or change.
+    New jobs can draw firms to a district without making it easier for workers to live nearby. A park may be close to home but lack the facilities that residents need. We compare the geography of urban development with people’s daily experiences to understand how such gaps arise and why they persist.
   work_title: Questions and evidence
   work_intro: >-
-    Our NSFC Young Scientists Fund project in Wuhan asks how objective amenity conditions and personal perceptions relate to talent's choices of living space. Comparing spatial data with surveys and interviews helps explain why the same local environment can mean different things to different people.
+    Our NSFC Young Scientists Fund project asks how skilled workers choose where to live in Wuhan. We compare the location and range of nearby amenities with residents’ own accounts of what they value when choosing a neighborhood.
   students_title: Students in research
   students_intro: >-
     Student collaborations have produced publications on urban sprawl, industrial location and housing markets. These studies connect specific planning questions with spatial analysis. Members share their experiences of developing research questions, working with data and revising papers on the People page.
@@ -29,7 +29,7 @@ en:
   pi_title: Principal investigator
   member_names_note: Members are listed using their preferred public names.
   pi_name: Yangyi Wu
-  pi_role: Associate Professor · Department of Urban Planning
+  pi_role: Associate Professor, Department of Urban Planning
   pi_bio: Yangyi Wu works in urban and economic geography, with a focus on urban spatial change, amenities and unequal access to resources. He joined Wuhan University in 2022 after postdoctoral research at the University of Utah.
   education_title: Education
   education: ['PhD, Geography, University of Utah, 2020', 'MS, Geospatial Information Sciences, University of Texas at Dallas, 2015', 'Bachelor’s degree, Surveying and Mapping Engineering, Wuhan University, 2013']
@@ -57,12 +57,12 @@ zh:
   type: UTSI课题组
   affiliation: 武汉大学城市设计学院
   about: >-
-    课题组由武汉大学城市设计学院伍杨屹副教授牵头，从事城市与经济地理的实证研究，关注企业区位、住房市场和公共资源的空间组织，以及这些过程如何影响不同地方、不同人群的发展机会。
+    城市转型与空间不平等课题组（UTSI）依托武汉大学城市设计学院，由伍杨屹副教授牵头，主要从事城市与经济地理的实证研究。
   agenda: >-
-    城市变化对不同地方和人群的影响并不相同。我们把经济转型、空间重构和机会分配联系起来，在区域、城市、社区与个体经验之间寻找解释，理解这些差异如何形成，以及在什么条件下延续或改变。
+    一个片区集聚了企业和岗位，在这里工作的人却未必能在附近安家。家门口有公园，园内设施也未必合用。我们把城市发展在地图上留下的变化与居民的日常经历相互对照，研究这些落差从何而来、为何持续。
   work_title: 问题与证据
   work_intro: >-
-    课题组主持的国家自然科学基金青年项目以武汉为例，研究设施的客观条件与个人感知如何影响人才的生活空间选择。空间数据与问卷、访谈相互对照，帮助解释同样的地方环境为何对应不同的居住体验和选择。
+    在武汉，人才选择居住地时看重哪些条件？课题组主持的国家自然科学基金青年项目，将周边设施的分布和种类与问卷、访谈中的个人评价相互对照，分析居住偏好为何因人而异。
   students_title: 学生参与研究
   students_intro: >-
     与学生合作的研究已在城市蔓延、产业区位和住房市场等议题上形成论文成果。这些研究从具体的规划问题出发，结合空间分析寻找解释。成员在团队页面分享了选题、数据处理和论文修改过程中的收获。
@@ -173,6 +173,11 @@ admissions:
     zh: 预计开始招收博士研究生。
     en: PhD recruitment expected to begin.
 news:
+  - date: '2026.08'
+    date_en: Aug 2026
+    title_zh: 粤港澳大湾区城市形态研究在 Land Use Policy 在线发表
+    title_en: Study of urban form in the Greater Bay Area published online in Land Use Policy
+    url: /publication/2026-urban-form-politico-economic-transition-greater-bay-area
   - date: '2026.07'
     date_en: Jul 2026
     title_zh: 担任第 20 届 IACP 年会分会场主持人
@@ -183,10 +188,6 @@ news:
     title_zh: 共同召集城市与区域管理年会“数智化下的都市圈空间治理”分会场
     title_en: Co-convened a session on metropolitan spatial governance in the era of digital and intelligent technologies
     url: /talks/
-  - date: '2026'
-    title_zh: 政治经济转型与大湾区城市形态研究发表于 Land Use Policy
-    title_en: Study on Greater Bay Area urban form and politico-economic transition published in Land Use Policy
-    url: /publication/2026-urban-form-politico-economic-transition-greater-bay-area
   - date: '2026'
     title_zh: “城市蔓延”词条发表于 The Encyclopedia of Human Geography
     title_en: Urban Sprawl entry published in The Encyclopedia of Human Geography

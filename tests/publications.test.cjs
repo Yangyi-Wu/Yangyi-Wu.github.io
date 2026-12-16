@@ -4,27 +4,36 @@ const vm = require('node:vm');
 const fs = require('node:fs');
 const code = fs.readFileSync('assets/js/publications.js', 'utf8');
 
-function setup(lang = 'en') {
-  const control = () => ({ value: '', handlers: {}, addEventListener(event, fn) { this.handlers[event] = fn; } });
+function setup(lang = 'en', path = '/publications/') {
+  const control = () => ({ value: '', handlers: {}, focus() { this.focused = true; }, addEventListener(event, fn) { this.handlers[event] = fn; } });
   const input = control();
   const select = control();
+  select.options = ['', 'inequality', 'restructuring', 'transformation'].map(value => ({ value }));
+  const reset = control();
+  const location = new URL(path, 'https://example.com');
+  const windowHandlers = {};
+  const events = [];
   const entries = [
-    ['Park equity', 'inequality'], ['Housing Shanghai', 'restructuring inequality'], ['Industry Wuhan', 'transformation']
-  ].map(([textContent, topics]) => ({ textContent, hidden: false, getAttribute: () => topics }));
+    ['Park equity', 'inequality', '公园公平 伍杨屹'], ['Housing Shanghai', 'restructuring inequality', '住房 上海 伍杨屹'], ['Industry Wuhan', 'transformation', '产业 武汉 伍杨屹']
+  ].map(([textContent, topics, keywords]) => ({ textContent, hidden: false, getAttribute: name => name === 'data-publication-themes' ? topics : textContent + ' ' + keywords }));
   const groups = [entries.slice(0, 2), entries.slice(2)].map(items => ({ hidden: false, querySelectorAll: () => items }));
   const years = ['journal-2025', 'journal-2020', 'book-2025'].map((id, index) => ({ id, hidden: false, querySelectorAll: () => [entries[index]] }));
   const yearLinks = years.slice(0, 2).map(year => ({ hidden: false, getAttribute: () => '#' + year.id }));
   const yearNav = { hidden: false, querySelectorAll: () => yearLinks };
   const empty = { hidden: true };
   const count = { textContent: '' };
-  const search = { hidden: true, querySelector: selector => selector === 'input' ? input : select };
-  vm.runInNewContext(code, { document: {
+  const search = { hidden: true, querySelector: selector => ({ input, select, '[data-publication-reset]': reset })[selector] };
+  vm.runInNewContext(code, { URL, URLSearchParams, Event,
+    window: { location, addEventListener(event, fn) { windowHandlers[event] = fn; } },
+    history: { state: null, replaceState(a, b, path) { location.href = new URL(path, location.origin).href; } },
+    document: {
     documentElement: { lang },
     querySelector: selector => ({ '[data-publication-search]': search, '[data-publication-empty]': empty, '[data-publication-count]': count, '[data-publication-years]': yearNav })[selector],
     querySelectorAll: selector => selector === '.publication-group' ? groups : years,
-    getElementById: id => years.find(year => year.id === id)
+    getElementById: id => years.find(year => year.id === id),
+    dispatchEvent(event) { events.push(event.type); }
   } });
-  return { input, select, entries, groups, years, yearLinks, yearNav, empty, count, search };
+  return { input, select, reset, entries, groups, years, yearLinks, yearNav, empty, count, search, location, windowHandlers, events };
 }
 
 test('shows all publications initially and exposes controls', () => {
@@ -74,11 +83,58 @@ test('a non-journal match does not expose an empty journal year with the same da
   const state = setup();
   state.select.value = 'transformation';
   state.select.handlers.change();
-  assert.equal(state.count.textContent, '1 publications');
+  assert.equal(state.count.textContent, '1 publication');
   assert.equal(state.years[2].hidden, false);
   assert.equal(state.yearNav.hidden, true);
   assert.ok(state.yearLinks.every(link => link.hidden));
   state.select.value = '';
   state.select.handlers.change();
   assert.equal(state.yearNav.hidden, false);
+});
+
+test('Chinese terms, PI name and full-width English are searchable in either language', () => {
+  for (const lang of ['zh', 'en']) {
+    const state = setup(lang);
+    for (const [query, count] of [['公园', 1], ['住房 上海', 1], ['武汉', 1], ['伍杨屹', 3], ['ＰＡＲＫ', 1]]) {
+      state.input.value = query;
+      state.input.handlers.input();
+      assert.equal(state.entries.filter(entry => !entry.hidden).length, count, query);
+    }
+  }
+});
+
+test('restores shared filter URLs and keeps unrelated params and year anchors', () => {
+  const state = setup('en', '/publications/?q=住房&theme=inequality&ref=news#journal-2020');
+  assert.equal(state.entries.filter(entry => !entry.hidden).length, 1);
+  assert.equal(state.input.value, '住房');
+  state.input.value = '公园';
+  state.input.handlers.input();
+  assert.equal(state.location.searchParams.get('q'), '公园');
+  assert.equal(state.location.searchParams.get('theme'), 'inequality');
+  assert.equal(state.location.searchParams.get('ref'), 'news');
+  assert.equal(state.location.hash, '#journal-2020');
+  assert.equal(state.events.at(-1), 'site:locationchange');
+});
+
+test('clear filters restores results, clears only filter params and focuses search', () => {
+  const state = setup('zh', '/zh/publications/?q=公园&theme=inequality&ref=1');
+  assert.equal(state.reset.disabled, false);
+  state.reset.handlers.click();
+  assert.equal(state.count.textContent, '3 项成果');
+  assert.equal(state.location.search, '?ref=1');
+  assert.equal(state.reset.disabled, true);
+  assert.equal(state.input.focused, true);
+});
+
+test('history and page restoration reflect the URL; unknown themes cannot hide everything', () => {
+  const state = setup('en', '/publications/?theme=invalid');
+  assert.equal(state.select.value, '');
+  assert.equal(state.count.textContent, '3 publications');
+  state.location.search = '?q=武汉';
+  state.windowHandlers.popstate();
+  assert.equal(state.entries[2].hidden, false);
+  assert.equal(state.count.textContent, '1 publication');
+  state.location.search = '';
+  state.windowHandlers.pageshow();
+  assert.equal(state.count.textContent, '3 publications');
 });

@@ -4,12 +4,10 @@
   title_en: Urban Transformation
   overview_zh: 研究制度变迁、资本流动与企业区位如何塑造地方发展，解释不同城市的转型路径，以及区域协作与地方竞争之间的关系。
   overview_en: How institutional change, capital flows and firm location shape local development, producing different urban trajectories and relationships between regional cooperation and local competition.
-  home_question_zh: 城市如何适应经济与产业变化？
-  home_question_en: How do cities respond to economic and industrial change?
-  home_context_zh: >-
-    从上海的生产性服务业到武汉的汽车产业，设施的作用比通常设想的更有选择性：地方创意活动依赖知识溢出和面对面交流，受设施影响很大；一般的企业集聚，受设施的影响则弱得多。都市区格局决定板块的竞争力，街区层面的设施组合决定具体区位——这两层逻辑需要分开对待。
-  home_context_en: >-
-    From Shanghai's producer services to Wuhan's automotive industry, amenities prove more selective than usually assumed: they strongly shape local creativity, which depends on knowledge spillovers and face-to-face contact, while doing much less for general firm agglomeration. Metropolitan patterns decide a district's competitiveness; neighborhood amenity mixes decide specific sites. The two logics call for separate treatment.
+  home_context_zh: 武汉汽车企业的集聚既与都市区的资源分布有关，也与周边设施的多样性有关。相比消费设施，企业更看重基础设施和公共服务。
+  home_context_en: In Wuhan, automotive firms cluster where they can draw on metropolitan resources and a range of local amenities. Infrastructure and public services matter more to them than consumer amenities.
+  home_question_zh: 企业选址，看重哪些地方优势？
+  home_question_en: What draws firms to a location?
   focus_zh: ['区域化与制度变迁', '权力与资本的尺度重组', '企业区位与地方优势', '产业差异与城市发展路径']
   focus_en: ['Regionalization and institutional change', 'Rescaling power and capital', 'Firm location and place advantage', 'Sectoral differences and urban trajectories']
   question_zh: 制度与经济活动的变化，如何重塑地方发展的条件？
@@ -27,6 +25,7 @@
       title_zh: 区域化、权力与资本重组
       title_en: Regionalization, power and capital
     - path: /publication/2025-urban-amenities-knowledge-intensive-industry-locations
+      home_example: true
       title_zh: 产业区位的多尺度地方优势
       title_en: Place advantages across scales
     - path: /publication/2022-amenity-firm-agglomeration-local-creativity-producer-services-shanghai
@@ -41,12 +40,10 @@
   title_en: Spatial Restructuring
   overview_zh: 研究就业、居住与日常活动如何在城市内部重新分布。形态上的集聚、功能上的联系、居民实际的活动空间，是三层不同的结构。
   overview_en: How employment, housing and daily activities redistribute within cities. Morphological concentration, functional connection and residents' activity spaces are three distinct layers of structure.
-  home_question_zh: 城市变化如何重新组织空间？
-  home_question_en: How does urban change reorganize space?
-  home_context_zh: >-
-    多中心、住房子市场和居民出行，三条线索指向同一个提醒：地图上的中心数量，只是城市结构的一个侧面。人口、就业、房价和交通网络会识别出不同的中心；形态上分散的都市区，功能上可能仍由单一中心主导。
-  home_context_en: >-
-    Polycentricity, housing submarkets and travel behavior carry the same reminder: the number of centers on a map is only one facet of how a city works. Population, employment, housing prices and transport networks identify different centers; a morphologically dispersed region may still be functionally dominated by one downtown.
+  home_context_zh: 美国犹他州瓦萨奇山前地区有多个就业中心。居民一整天的出行记录却显示，日常活动仍围绕盐湖城市中心展开，其他中心之间的联系较弱。
+  home_context_en: Utah's Wasatch Front has several employment centers. Yet daily travel patterns show that downtown Salt Lake City still anchors activity across the region, with weaker links between other centers.
+  home_question_zh: 就业中心也是出行中心吗？
+  home_question_en: Do daily trips converge on job centers?
   focus_zh: ['都市空间结构', '多中心发展', '就业与居住空间关系', '城市功能重组']
   focus_en: ['Metropolitan spatial structure', 'Polycentric development', 'Jobs-housing relationships', 'Reorganization of urban functions']
   question_zh: 看似相近的空间格局，是否具有相同的功能联系与组织方式？
@@ -70,6 +67,7 @@
       title_zh: 住房子市场的空间识别
       title_en: Identifying housing submarkets
     - path: /publication/2021-trip-generation-trip-chains-polycentric-development-utah
+      home_example: true
       title_zh: 出行链与都市区日常联系
       title_en: Trip chains and metropolitan connections
 - id: inequality
@@ -78,12 +76,10 @@
   title_en: Spatial Inequality
   overview_zh: 研究不同地方、不同群体获取城市资源的差异。我们既关注资源在哪里，也关注谁能使用、如何使用、谁的需要被满足。
   overview_en: How access to urban resources differs across places and social groups. We ask both where resources are located and who can use them, how they are used, and whose needs are met.
-  home_question_zh: 城市发展的机会如何在空间中分布？
-  home_question_en: How are the opportunities created by urban development distributed across space?
-  home_context_zh: >-
-    公园、住房和区域差距的研究，关注资源条件如何转化为实际机会。客观可达性较差的近郊，居民感知可能更乐观；不平等指数下降的省份，核心与边缘的格局可能依然如故。
-  home_context_en: >-
-    Research on parks, housing and regional disparities asks how resource conditions translate into opportunities. Peri-urban residents may perceive access more optimistically despite poorer measured accessibility; a province with falling inequality indices may retain its core-periphery structure.
+  home_context_zh: 上海的住房交易数据显示，租房者更看重就业机会，购房者更看重周边服务设施。用同一套区位因素解释租金和售价，容易忽略两类家庭面临的不同约束。
+  home_context_en: In Shanghai, renters place more weight on access to jobs and buyers on nearby services. Using the same model for rents and sale prices can obscure the different constraints these households face.
+  home_question_zh: 租房和买房，看重的地段一样吗？
+  home_question_en: What do renters and buyers value?
   focus_zh: ['公共资源可达性', '城市设施公平', '住房市场分化', '社会空间差异']
   focus_en: ['Access to public resources', 'Equity in urban amenities', 'Housing market differentiation', 'Socio-spatial disparities']
   question_zh: 资源配置的改善，为什么未必使不同群体同等受益？
@@ -104,6 +100,7 @@
       title_zh: 公园供给与差异化需求
       title_en: Park provision and differentiated needs
     - path: /publication/2025-institutions-urban-space-residential-markets-shanghai
+      home_example: true
       title_zh: 住房租售与城市机会
       title_en: Housing tenure and urban opportunities
     - path: /publication/2020-regional-inequality-spatial-polarization-place-mobility-jiangsu

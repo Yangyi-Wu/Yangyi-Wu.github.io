@@ -19,10 +19,32 @@
     window.location.replace(url.href);
   }
 
+  function updateLink(link) {
+    var url = new URL(link.href, window.location.origin);
+    if (url.origin !== window.location.origin) return;
+    var current = new URLSearchParams(window.location.search);
+    current.delete("lang");
+    url.search = current.toString();
+    url.hash = window.location.hash;
+    link.href = url.href;
+  }
+
+  function updateLinks() {
+    document.querySelectorAll("[data-language-option]").forEach(updateLink);
+  }
+
   document.addEventListener("click", function (event) {
     var link = event.target.closest("[data-language-option]");
-    if (link) remember(link.dataset.languageOption);
+    if (link) {
+      remember(link.dataset.languageOption);
+      updateLink(link);
+    }
   });
+  document.addEventListener("site:locationchange", updateLinks);
+  window.addEventListener("hashchange", updateLinks);
+  window.addEventListener("popstate", updateLinks);
+  window.addEventListener("pageshow", updateLinks);
+  updateLinks();
 
   function browserLanguage() {
     var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ""];

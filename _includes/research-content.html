@@ -14,7 +14,7 @@
 {% for theme in site.data.research %}
 <section class="research-theme" id="{{ theme.id }}">
   <span id="{{ theme.legacy_id }}" aria-hidden="true"></span>
-  <h2>{% if page.lang == 'zh' %}{{ theme.title_zh }}{% else %}{{ theme.title_en }}{% endif %}</h2>
+  <h2 data-step="0{{ forloop.index }}">{{ theme[title_key] }}</h2>
   <p class="research-question">{% if page.lang == 'zh' %}{{ theme.question_zh }}{% else %}{{ theme.question_en }}{% endif %}</p>
   <ul class="research-focus">{% for topic in theme[focus_key] %}<li>{{ topic }}</li>{% endfor %}</ul>
   <div class="research-theme-body">

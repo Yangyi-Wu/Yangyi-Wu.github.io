@@ -13,11 +13,12 @@ The Yuejiazui photograph is used on the language-entry page.
 
 `wuhan-yezhihu-960.webp` and `wuhan-yezhihu-1920.webp` are resized WebP
 versions of **Yezhihu Lake in Wuhan**, photographed by **Arnie97** on
-12 May 2019, used on the Chinese and English home pages.
+12 May 2019, used alongside the Wuhan research project on the Chinese and
+English About pages.
 
 - Source: https://commons.wikimedia.org/wiki/File:Yezhihu_Lake_in_Wuhan.jpg
 - License: https://creativecommons.org/licenses/by-sa/4.0/
-- Changes: resized and encoded as WebP; responsive CSS cropping and a contrast overlay.
+- Changes: resized and encoded as WebP; responsive CSS cropping.
 - These image adaptations remain licensed under CC BY-SA 4.0.
 - No geographical features have been generated, removed or redrawn.
 
