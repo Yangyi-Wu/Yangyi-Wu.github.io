@@ -30,3 +30,14 @@ SIL Open Font License. The license is distributed beside the font at
 `assets/webfonts/utsi/OFL.txt`. Rebuild the assets using
 `scripts/prepare-site-assets.py` with the source photograph, the Noto Sans SC
 variable TTF and its OFL file. This requires Pillow, fonttools and brotli.
+
+## Homepage illustration
+
+`river-district-840.webp` and `river-district-1680.webp` are two renditions of
+an original AI-generated conceptual city drawing. It is decorative, not a
+map of Wuhan or empirical material from any of the papers.
+
+The Chinese page titles use a 700-weight subset of Noto Serif SC (Adobe,
+2017-2023, SIL OFL, see `assets/webfonts/utsi/OFL.txt`). The WOFF contains
+only the characters used in the group name and page headings. Other text
+uses the site's regular fonts.

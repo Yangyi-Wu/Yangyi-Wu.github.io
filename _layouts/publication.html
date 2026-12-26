@@ -28,9 +28,11 @@ layout: default
             {% assign contribution = page.contribution_en %}
             {% assign highlights = page.highlights_en %}
           {% endif %}
-          <h2>{% if page.lang == 'zh' %}研究贡献{% else %}Contribution{% endif %}</h2>
+          {% assign kind = page.summary_kind | default: 'study' %}
+          {% assign headings = site.data.group.publication_headings[kind][page.lang] %}
+          <h2>{{ headings.overview }}</h2>
           <p>{{ contribution }}</p>
-          <h2>{% if page.lang == 'zh' %}主要发现与方法{% else %}Findings and approach{% endif %}</h2>
+          <h2>{{ headings.detail }}</h2>
           <ul>{% for item in highlights %}<li>{{ item }}</li>{% endfor %}</ul>
         {% endif %}
         {% if page.visual_reviewed and page.visual %}

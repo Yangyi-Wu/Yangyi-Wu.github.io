@@ -1,0 +1,14 @@
+{% assign links = site.data.navigation.main %}
+{% assign prefix = '' %}
+{% if page.lang == 'zh' %}
+  {% assign links = site.data.navigation.zh %}
+  {% assign prefix = '/zh' %}
+{% endif %}
+<nav class="site-directory" aria-label="{{ page.title }}">
+  <a href="{{ '/' | append: page.lang | append: '/' | relative_url }}">{% if page.lang == 'zh' %}首页{% else %}Home{% endif %}</a>
+  {% for link in links %}<a href="{{ link.url | relative_url }}">{{ link.title }}</a>{% endfor %}
+  <a href="{{ prefix | append: '/projects/' | relative_url }}">{{ site.data.group.pages.projects[page.lang] }}</a>
+  <a href="{{ prefix | append: '/cv/' | relative_url }}">{{ site.data.group[page.lang].pi_name }} · {{ site.data.group[page.lang].cv }}</a>
+  <a href="{{ prefix | append: '/news/' | relative_url }}">{{ site.data.group.pages.news[page.lang] }}</a>
+  <a href="{{ prefix | append: '/talks/' | relative_url }}">{% if page.lang == 'zh' %}学术活动{% else %}Academic activities{% endif %}</a>
+</nav>

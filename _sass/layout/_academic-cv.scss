@@ -12,7 +12,7 @@
 .cv-profile { padding: 24px 0; margin-top: 0; border-block: 1px solid var(--global-border-color); }
 .cv-profile h2 { font-size: 28px; }
 .cv-profile h2 + span { color: var(--global-text-color-light); font-size: 17px; }
-.cv-profile .section-links a { font-weight: 500; color: var(--global-text-color); }
+.cv-profile .section-links a { font-weight: 500; color: var(--global-link-color); }
 .cv-profile .group-links { gap: 0 20px; }
 .cv-profile .group-links a { min-height: 38px; }
 .cv-profile .group-links i, .service-list i { font-size: 11px; }
@@ -20,7 +20,7 @@
 .cv-education li { margin-bottom: 8px; }
 .academic-cv time, .service-list time { color: var(--global-text-color-light); font-variant-numeric: tabular-nums; }
 .cv-projects .group-meta, .cv-selection .group-meta { display: block; font-size: 14px; margin-bottom: 2px; }
-.cv-selection li a, .cv-projects a { color: var(--global-text-color); font-weight: 500; line-height: 1.6; display: block; }
+.cv-selection li a, .cv-projects a { color: var(--heading-ink); font-weight: 500; line-height: 1.6; display: block; }
 .cv-selection li a { font-family: var(--latin-font); }
 .cv-selection li a:hover, .cv-projects a:hover { color: var(--global-link-color); }
 .group-page-body > .service-list li { grid-template-columns: 150px minmax(0, 1fr); padding: 18px 0; border-top: 1px solid var(--global-border-color); margin: 0; scroll-margin-top: 96px; }
@@ -43,6 +43,7 @@
 @media print {
   body:has(.academic-cv) {
     --global-text-color: #151515;
+    --heading-ink: #151515;
     --global-text-color-light: #404040;
     --global-link-color: #151515;
     color: #151515;

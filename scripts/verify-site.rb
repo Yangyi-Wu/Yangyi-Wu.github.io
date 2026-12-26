@@ -261,13 +261,40 @@ role_labels = {
   check(font_preload && font_preload["href"].match?(%r{/assets/webfonts/utsi/utsi-sans\.woff2\?v=\d+$}), "Missing font cache version")
   check(root.join("assets/css/main.css").read.include?(font_preload["href"].split("/").last), "Font preload and stylesheet versions differ")
   check(page.at_css(".home-hero .home-identity") && page.css(".urban-cover").empty?, "Homepage must use the institutional identity")
-  check(page.css(".home-hero img, .site-city-photo").empty?, "The homepage title must not load a panorama")
-  check(page.at_css("#home-pi img[fetchpriority='high']"), "The PI portrait must be the primary homepage image")
+  check(page.css(".site-city-photo").empty?, "The homepage title must not load a panorama")
+  illustration = page.at_css(".home-hero img.home-city-study[fetchpriority='high'][alt='']")
+  check(illustration && illustration["sizes"] && illustration["srcset"], "Missing responsive city drawing")
+  sources = illustration["srcset"].split(",").map { |src| src.split.first }
+  check(sources == %w[/images/site/river-district-840.webp /images/site/river-district-1680.webp], "Unexpected city drawing variants")
+  sources.zip([125_000, 450_000]).each do |src, budget|
+    check(root.join(src.delete_prefix("/")).size < budget, "City drawing exceeds byte budget: #{src}")
+  end
+  check(page.at_css("#home-pi img[loading='lazy']"), "Defer the portrait below the studies")
   check(root.join("assets/webfonts/utsi/utsi-sans.woff2").size < 1_500_000, "Site font exceeds budget")
+  check(root.join("assets/webfonts/utsi/utsi-titles.woff").size < 20_000, "Title subset exceeds budget")
   check(page.css(".home-highlights-grid .home-highlight").length == 2, "Missing editorial highlights layout")
-  check(page.css(".home-highlight img:not([alt=''])").length == homepage.fetch("highlights").length, "Missing homepage visuals")
+  check(page.css(".home-highlight img").empty?, "Load full graphical abstracts only on request")
+  directory_path = "#{prefix}/sitemap/"
+  directory = html(root, directory_path)
+  check(page.at_css("footer a[href='#{directory_path}']"), "Missing localized sitemap: #{language}")
+  check(directory.at_css("[data-language-option]")["href"] == (prefix.empty? ? "/zh/sitemap/" : "/sitemap/"), "Wrong sitemap language switch")
+  expected_urls = %w[about research people publications join projects cv news talks].map { |slug| "#{prefix}/#{slug}/" }
+  expected_urls << "/#{language}/"
+  check(directory.css(".site-directory a").map { |link| link["href"] }.sort == expected_urls.sort, "Unexpected sitemap entries: #{language}")
+  feed_path = "#{prefix}/feed.xml"
+  check(page.at_css("link[type='application/atom+xml'][href='#{feed_path}']") && page.at_css("footer a[href='#{feed_path}']"), "Missing publication feed: #{language}")
+  feed = Nokogiri::XML(root.join(feed_path.delete_prefix("/")).read) { |xml| xml.strict.nonet }
+  entries = feed.xpath("/a:feed/a:entry/a:link", "a" => "http://www.w3.org/2005/Atom")
+  check(entries.map { |link| URI(link["href"]).path }.sort == publications.keys.map { |path| "#{prefix}#{path}" }.sort, "Incorrect feed entries: #{language}")
+  %w[about join research people publications].each do |slug|
+    indexed = html(root, "#{prefix}/#{slug}/")
+    check(indexed.at_css("button.return-index[hidden][aria-label]"), "No mobile return control: #{slug}/#{language}")
+    anchors = indexed.css(".group-page--indexed .group-page-heading nav a")
+    check(anchors.any? && anchors.all? { |link| indexed.at_css(".group-page-body #{link["href"]}") }, "Section index links must resolve in #{slug} (#{language})")
+  end
   projects = html(root, "#{prefix}/projects/")
   check(projects.css(".group-project").length == 4, "Missing verified projects")
+  check(projects.css(".group-project h3 + p").length == 4, "Missing project descriptions: #{language}")
   check(html(root, "#{prefix}/people/").at_css(".group-person img"), "Missing PI profile")
   students = YAML.safe_load_file("_data/students.yml")
   people = html(root, "#{prefix}/people/")
@@ -347,7 +374,7 @@ role_labels = {
   expected_pi_topics = language == "zh" ? ["研究关注", "研究方法", "数据与尺度"] : ["Research focus", "Research methods", "Data and scales"]
   check(page.css(".home-about .home-pi-topic h3").map(&:text) == expected_pi_topics, "Group research topics must correspond across languages")
   home_anchors = page.css(".home-hero-actions a").map { |a| a["href"] }
-  check(home_anchors == %w[#home-pi #home-research-title #home-highlights-title] && home_anchors.all? { |id| page.at_css(id) }, "Missing homepage jump links: #{language}")
+  check(home_anchors == %w[#home-highlights-title #home-pi #home-research-title] && home_anchors.all? { |id| page.at_css(id) }, "Missing homepage jump links: #{language}")
   check(page.at_css("#home-about-title a")["href"] == "#{prefix}/about/", "Missing localized group overview")
   check(page.at_css(".group-home-title").text == group_data.fetch("name"), "Incorrect localized group name")
   [pi_profile, people.at_css(".group-person")].each do |profile|
@@ -359,7 +386,7 @@ role_labels = {
   end
   check(pi_profile.css(".home-pi-links a").map { |a| a["href"] } == ["#{prefix}/cv/", YAML.safe_load_file("_config.yml", aliases: true).fetch("author").fetch("googlescholar"), "mailto:yangyi.wu@whu.edu.cn"], "Incomplete homepage PI links")
   section_order = page.css(".home-content > section, .home-content > .home-bottom-grid").map { |section| section["class"].split.last }
-  check(section_order == %w[home-about home-research home-selected home-section], "Homepage must open with the group introduction and PI before research")
+  check(section_order == %w[home-selected home-about home-research home-section], "Research highlights lead into the group and PI, framework and news")
   check(page.at_css(".home-about .home-profile #home-pi") && page.css(".home-introduction #home-pi").empty?, "PI card must sit beside the group introduction")
   check(page.css(".home-values").length == 1 && page.at_css(".home-contact .home-values a")["href"] == "#{prefix}/join/#join-values-title", "Research values must sit with students and collaboration")
   check(page.at_css("#home-research-title").text == (language == "zh" ? "研究主线" : "Research framework"), "Wrong framework heading")
@@ -375,6 +402,9 @@ role_labels = {
   join_title = group.fetch("pages").fetch("join").fetch(language)
   check(page.at_css("#home-contact-title").text == join_title && join_page.at_css("h1").text == join_title, "Homepage and destination must use the same section label")
   news_page = html(root, "#{prefix}/news/")
+  home_path = language == "zh" ? "/zh/" : "/en/"
+  check(news_page.at_css(".section-back a")["href"] == "#{home_path}#home-news-title", "News must return to the homepage news section")
+  check(html(root, "#{prefix}/talks/").at_css(".section-back a")["href"] == "#{prefix}/news/", "Academic events must link to the news archive")
   [[page, 6], [news_page, group.fetch("news").length]].each do |news_container, limit|
     expected_news = group.fetch("news").first(limit)
     expected_dates = expected_news.map do |item|
@@ -498,18 +528,12 @@ role_labels = {
     check(entry && entry.at_css("h3 a").text == highlight.fetch("title_#{language}"), "Untranslated homepage highlight: #{language}")
     check(entry.at_css("h3 a")["href"] == "#{prefix}#{highlight.fetch('paper')}", "Wrong homepage publication link: #{language}")
     check(entry.at_css("p:not(.home-highlight-source)").text == highlight.fetch("summary_#{language}"), "Missing homepage contribution: #{language}")
-    figure = entry.at_css(".home-research-figure")
-    check(figure.css(".home-plate-labels span").map(&:text) == highlight.fetch("labels_#{language}"), "Untranslated figure labels")
-    check(figure.css("img").length == (highlight.fetch("plate") == "parks" ? 2 : 1), "Wrong number of figure details")
-    check(figure.at_css("figcaption span").text == highlight.fetch("figure_caption_#{language}"), "Missing highlight figure caption: #{language}")
-    check(figure.at_css("a")["href"] == "#{prefix}#{highlight.fetch('paper')}", "Highlight figure must link to localized research")
-    image = figure.at_css("img")
+    check(entry.at_css(".home-study-links .text-link")["href"] == entry.at_css("h3 a")["href"], "Highlight must open the localized study")
+    figure = entry.at_css(".home-study-links [data-figure-open]")
     image_info = publication_images.fetch(record.fetch("visual"))
-    expected_image = image_info.fetch("medium")
-    check(image["src"] == expected_image && image["srcset"] && image["width"].to_i == image_info.fetch("width") && image["height"].to_i == image_info.fetch("height"), "Invalid highlight figure asset or dimensions")
-    check(figure.at_css(".figure-zoom[data-figure-open]")["href"] == image_info.fetch("large"), "Highlight full-size link uses a different figure")
-    check(image["alt"] == record.fetch("visual_alt_#{language}"), "Untranslated highlight figure alternative text")
-    check(root.join(expected_image.delete_prefix("/")).size < 200_000, "Homepage figure exceeds image budget")
+    check(figure && figure["href"] == image_info.fetch("large"), "Unexpected graphical abstract")
+    check(figure["data-figure-alt"] == record.fetch("visual_alt_#{language}"), "Missing translated graphical abstract description")
+    check(root.join(figure["href"].delete_prefix("/")).file?, "Missing full-size graphical abstract")
     venue = entry.at_css(".home-highlight-source i").text
     check(selection.fetch("allowed_venues").include?(venue), "Unapproved homepage journal: #{venue}")
     check(entry.at_css(".home-highlight-source").text.strip == "#{venue} · #{year} · #{role_labels.fetch(role).fetch(language)}", "Incorrect homepage authorship label: #{language}")

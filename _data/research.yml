@@ -2,29 +2,29 @@
   legacy_id: innovation
   title_zh: 城市转型
   title_en: Urban Transformation
-  overview_zh: 研究制度变迁、资本流动与企业区位如何塑造地方发展，解释不同城市的转型路径，以及区域协作与地方竞争之间的关系。
-  overview_en: How institutional change, capital flows and firm location shape local development, producing different urban trajectories and relationships between regional cooperation and local competition.
-  home_context_zh: 武汉汽车企业的集聚既与都市区的资源分布有关，也与周边设施的多样性有关。相比消费设施，企业更看重基础设施和公共服务。
-  home_context_en: In Wuhan, automotive firms cluster where they can draw on metropolitan resources and a range of local amenities. Infrastructure and public services matter more to them than consumer amenities.
-  home_question_zh: 企业选址，看重哪些地方优势？
-  home_question_en: What draws firms to a location?
+  overview_zh: 从制度变迁、资本配置与企业区位选择三个方面分析城市经济转型的空间机制。
+  overview_en: We examine the spatial mechanisms of urban economic transformation through institutional change, capital allocation and firm location.
+  home_context_zh: 武汉汽车产业的区位优势既取决于都市区范围内的资源可达性，也与企业周边的设施多样性相关。与消费型设施相比，基础设施和公共服务的供给水平与产业集聚的关联更强。
+  home_context_en: In Wuhan’s automotive industry, locational advantages reflect both access to metropolitan resources and the diversity of local amenities. Firm clustering is more closely associated with infrastructure and public services than with consumer amenities.
+  home_question_zh: 产业区位的多尺度机制
+  home_question_en: Industrial location across spatial scales
   focus_zh: ['区域化与制度变迁', '权力与资本的尺度重组', '企业区位与地方优势', '产业差异与城市发展路径']
   focus_en: ['Regionalization and institutional change', 'Rescaling power and capital', 'Firm location and place advantage', 'Sectoral differences and urban trajectories']
-  question_zh: 制度与经济活动的变化，如何重塑地方发展的条件？
-  question_en: How do institutional and economic changes reshape the conditions for local development?
+  question_zh: 制度变迁、资本配置与产业区位选择
+  question_en: Institutional change, capital allocation and industrial location
   paragraphs_zh:
-    - 大湾区研究把区域化与分权化、市场化、全球化联系起来，解释权力和资本的尺度重组如何改变地方政府策略。区域协作与地方竞争仍然并存；更强的空间连通性，也可能伴随更高的斑块密度。
-    - 地方优势还取决于城市内部的设施条件。武汉汽车产业研究区分都市区的竞争优势与具体区位的吸引力，将区域资源获取与地方营造联系起来。中心城区和外围地区的设施需求不同，产业政策需要回应这种差异。
-    - 产业之间同样存在差别。上海生产性服务业研究发现，城市设施对地方创意活动的作用强于一般企业集聚；企业郊区化研究则显示，生产性服务业比制造业更敏感于社区特征。相似的空间变化，背后可能是不同的区位逻辑。
+    - 粤港澳大湾区的研究提出解释城市形态演变的“四重过程”框架。区域化与分权化、市场化和全球化相互作用，通过权力与资本的尺度重组改变地方政府配置土地和吸引投资的策略。这一框架解释了跨城协作与地方竞争并存的制度基础。
+    - 在都市区内部，区域资源的可达性构成不同片区的潜在竞争优势，地方营造则通过设施供给及其多样性影响具体区位的吸引力。武汉汽车产业的研究表明，设施条件与产业集聚的关联在中心城区和外围地区存在差异。
+    - 城市设施的区位效应因经济活动类型而异。上海生产性服务业研究显示，城市设施对地方创意活动的解释力高于对一般企业集聚的解释力。美国盐湖县的企业郊区化研究发现，相较于制造业，生产性服务业的空间分布与本街区及周边街区特征的关联更强。
   paragraphs_en:
-    - Research on the Greater Bay Area connects regionalization with decentralization, marketization and globalization to explain how rescaling power and capital changes local-government strategies. Regional cooperation coexists with local competition; greater spatial connectivity can also accompany higher patch density.
-    - Place advantages also depend on amenities within cities. Our study of Wuhan's automotive industry distinguishes metropolitan competitive advantage from site-level attractiveness, connecting access to regional resources with placemaking. Central and peripheral areas have different amenity needs, with implications for industrial policy.
-    - These relationships vary by sector. In Shanghai's producer services, amenities matter more for local creativity than for general firm agglomeration. Research on suburbanization also finds producer services more responsive to neighborhood characteristics than manufacturing. Similar spatial changes can reflect different location strategies.
+    - Our study of the Greater Bay Area extends the triple-process framework of decentralization, marketization and globalization by introducing regionalization as a fourth, interacting process. This quadruple-process framework explains changes in urban form through the rescaling of power and capital, which shapes how local governments allocate land, compete for investment and cooperate across cities.
+    - Within a metropolitan area, access to regional resources gives districts potential competitive advantages. Placemaking shapes the attractiveness of individual sites through the provision and diversity of local amenities. In Wuhan’s automotive industry, the association between amenities and firm clustering differs between central and peripheral districts.
+    - The role of amenities varies by economic activity. In Shanghai’s producer services, amenities explain more of the spatial variation in local creativity than in overall firm clustering. In Salt Lake County, Utah, the distribution of producer services is more closely associated with characteristics of the local and surrounding neighborhoods than that of manufacturing.
   papers:
     - path: /publication/2026-urban-form-politico-economic-transition-greater-bay-area
       paragraph: 1
-      title_zh: 区域化、权力与资本重组
-      title_en: Regionalization, power and capital
+      title_zh: 城市形态演变的“四重过程”框架
+      title_en: A quadruple-process framework for urban form
     - path: /publication/2025-urban-amenities-knowledge-intensive-industry-locations
       paragraph: 2
       home_example: true
@@ -42,24 +42,24 @@
   legacy_id: structure
   title_zh: 空间重构
   title_en: Spatial Restructuring
-  overview_zh: 研究就业、居住与日常活动如何在城市内部重新分布。形态上的集聚、功能上的联系、居民实际的活动空间，是三层不同的结构。
-  overview_en: How employment, housing and daily activities redistribute within cities. Morphological concentration, functional connection and residents' activity spaces are three distinct layers of structure.
-  home_context_zh: 美国犹他州瓦萨奇山前地区有多个就业中心。居民一整天的出行记录却显示，日常活动仍围绕盐湖城市中心展开，其他中心之间的联系较弱。
-  home_context_en: Utah's Wasatch Front has several employment centers. Yet daily travel patterns show that downtown Salt Lake City still anchors activity across the region, with weaker links between other centers.
-  home_question_zh: 就业中心也是出行中心吗？
-  home_question_en: Do daily trips converge on job centers?
+  overview_zh: 从人口与就业分布、居民出行网络和住房子市场识别都市区空间结构及其功能联系。
+  overview_en: We examine metropolitan structure through the distribution of residents and jobs, daily travel networks and housing submarkets.
+  home_context_zh: 美国犹他州瓦萨奇山前地区的就业分布呈多中心格局。居民出行链分析显示，盐湖城市中心仍是区域出行网络的主导核心，其他就业中心之间的功能联系相对较弱。
+  home_context_en: Employment in Utah’s Wasatch Front is distributed across multiple centers. Household trip chains reveal a dominant functional core in downtown Salt Lake City and relatively weak links among the other employment centers.
+  home_question_zh: 都市区的形态多中心性与功能多中心性
+  home_question_en: Morphological and functional polycentricity
   focus_zh: ['都市空间结构', '多中心发展', '就业与居住空间关系', '城市功能重组']
   focus_en: ['Metropolitan spatial structure', 'Polycentric development', 'Jobs-housing relationships', 'Reorganization of urban functions']
-  question_zh: 看似相近的空间格局，是否具有相同的功能联系与组织方式？
-  question_en: Do similar spatial patterns imply similar functional connections and forms of urban organization?
+  question_zh: 都市区的空间形态、功能联系与住房市场分区
+  question_en: Metropolitan form, functional linkages and housing submarkets
   paragraphs_zh:
-    - 多中心发展需要区分空间形态与功能联系。人口、就业和交通网络识别出的中心并不总是一致，中心数量也不能直接说明效率或公平。大湾区研究进一步显示，区域协作可以同时伴随连通性提升与空间破碎化。
-    - 出行数据能检验空间结构如何实际运转。犹他州瓦萨奇山前地区在形态上相当分散，但出行链仍以盐湖城市中心为功能核心；步行和骑行更多发生在中心内部，外围活动则更依赖汽车。
-    - 住房子市场呈现另一种空间组织。我们依据住宅属性、可替代性与空间连接性识别相互联系的地方市场，而非直接沿用行政边界。这样划分的子市场提高了房价模型的解释力。
+    - 形态多中心性描述人口或就业在多个中心的集聚程度，功能多中心性则反映中心之间的流动及联系结构。中国城市多中心发展研究综述表明，两类指标识别出的中心并不完全重合。在用地形态上，大湾区的研究也发现，较高的斑块连通性可与较高的斑块密度并存。
+    - 美国犹他州瓦萨奇山前地区的研究依据就业密度识别城市中心，利用 2012 年家庭出行调查重建居民出行链。尽管就业呈多中心分布，出行网络仍以盐湖城市中心为核心。其他中心多为较长出行链中的中途停留点，中心之间的直接联系相对较弱。
+    - 住房子市场的边界取决于住宅的可替代性及其空间联系。美国盐湖县的研究依据住宅属性相似性、可替代性与空间连接性，将约 24 万套独栋住宅划分为 43 个子市场。分市场估计提高了房价模型的预测精度。
   paragraphs_en:
-    - Polycentric development requires a distinction between spatial form and functional connections. Population, employment and transport networks do not always identify the same centers; counting centers alone says little about efficiency or equity. Greater Bay Area evidence further shows that cooperation can accompany both connectivity and fragmentation.
-    - Travel data reveal how these structures work in daily life. Utah's Wasatch Front is morphologically dispersed, yet trip chains remain functionally centered on downtown Salt Lake City. Walking and cycling are more common within centers, while activities outside them depend more on cars.
-    - Housing submarkets reveal another form of spatial organization. We identify connected local markets through housing attributes, substitutability and spatial connectivity rather than administrative boundaries. These submarkets improve the explanatory power of housing-price models.
+    - Morphological polycentricity describes the distribution of population or employment across centers. Functional polycentricity describes the pattern of flows among them. Our review of Chinese urban regions finds that the two approaches often identify different centers. In the Greater Bay Area, the distinction between dimensions of urban form is evident in the coexistence of high patch connectivity and high patch density.
+    - In Utah’s Wasatch Front, we identified centers from employment density and reconstructed trip chains from the 2012 household travel survey. Employment was distributed across multiple centers, but downtown Salt Lake City dominated the travel network. Other centers often served as intermediate stops on longer trip chains and had relatively weak direct links to one another.
+    - Housing submarkets reflect both the substitutability of properties and their spatial connections. In Salt Lake County, we classified about 240,000 single-family homes into 43 submarkets using attribute similarity, substitutability and spatial connectivity. Estimating separate price models by submarket improved predictive accuracy.
   papers:
     - path: /publication/2026-urban-form-politico-economic-transition-greater-bay-area
       paragraph: 1
@@ -82,38 +82,38 @@
   legacy_id: equity
   title_zh: 空间不平等
   title_en: Spatial Inequality
-  overview_zh: 研究不同地方、不同群体获取城市资源的差异。我们既关注资源在哪里，也关注谁能使用、如何使用、谁的需要被满足。
-  overview_en: How access to urban resources differs across places and social groups. We ask both where resources are located and who can use them, how they are used, and whose needs are met.
-  home_context_zh: 上海的住房交易数据显示，租房者更看重就业机会，购房者更看重周边服务设施。用同一套区位因素解释租金和售价，容易忽略两类家庭面临的不同约束。
-  home_context_en: In Shanghai, renters place more weight on access to jobs and buyers on nearby services. Using the same model for rents and sale prices can obscure the different constraints these households face.
-  home_question_zh: 租房和买房，看重的地段一样吗？
-  home_question_en: What do renters and buyers value?
+  overview_zh: 比较不同地区和社会群体在就业、居住和公共服务方面的机会差异，分析住房制度、设施供给与区域发展格局的作用。
+  overview_en: We examine how housing institutions, public amenities and regional development patterns shape inequalities in access to jobs, housing and services.
+  home_context_zh: 上海住房市场研究显示，租金与就业机会的关联更为密切，售价则与周边服务设施的关联更强。这种差异在就业机会和优质服务集中的中心城区尤为突出。
+  home_context_en: In Shanghai, rents are more closely associated with employment opportunities and sale prices with local service amenities. The differences are most pronounced in central districts, where jobs and high-quality services are concentrated.
+  home_question_zh: 住房租售价格的区位差异
+  home_question_en: Locational differences in rents and sale prices
   focus_zh: ['公共资源可达性', '城市设施公平', '住房市场分化', '社会空间差异']
   focus_en: ['Access to public resources', 'Equity in urban amenities', 'Housing market differentiation', 'Socio-spatial disparities']
-  question_zh: 资源配置的改善，为什么未必使不同群体同等受益？
-  question_en: Why do improvements in resource provision not necessarily benefit social groups equally?
+  question_zh: 公共服务可达性、住房占有方式与区域发展差距
+  question_en: Access to public services, housing tenure and regional disparities
   paragraphs_zh:
-    - 公园公平需要把资源条件与居民体验放在一起理解。盐湖城南部近郊客观可达性较差，居民评价却更乐观；西部近郊与中心城区可达性相近，设施改善需求仍有差异。武汉研究则结合公园质量与服务能力，分析供给能否回应不同人群的需求。
-    - 住房占有方式也是机会分化的一个维度。上海租售比较发现，买方相对更重视服务设施，租方相对更重视就业机会。两类人群面对不同的制度约束和区位选择，租金与售价因而不能沿用同一套市场解释。
-    - 区域尺度上，总体差距收窄也可能伴随地方等级的延续。江苏研究发现，不平等指数下降可以与空间极化、地方流动性不足并存。理解地区发展机会，需要同时分析差距大小和地方在区域结构中的位置。
+    - 公园公平研究区分资源配置与居民使用两个层面。武汉的研究综合公园质量、服务能力与可达性，结合人口年龄结构评估供需匹配程度，发现 28.25% 的社区需求等级高于供给等级。盐湖城的研究则从居民使用出发，发现同一项改善需求与公园到访行为的关系因区位而异，全市统一估计可能掩盖部分近郊社区的脆弱性。
+    - 住房占有方式影响居民获取公共服务的制度条件。上海的住房租售比较研究发现，租金与就业机会的关联相对较强，售价与服务设施的关联相对较强。优质就业机会与服务设施向中心城区集中，使租购群体之间的区位差异在中心城区尤为突出。
+    - 区域不平等的变化涉及两个维度：地区间发展差距的大小，以及各地区在发展水平排序中的相对位次。对江苏 1978 至 2014 年的分析表明，2004 年后总体差距趋于缩小，但苏南高值集聚区与苏北低值集聚区的空间格局仍较稳定。
   paragraphs_en:
-    - Park equity connects resource conditions with residents' experience. Southern peri-urban Salt Lake City residents report more optimistic perceptions despite poorer measured access. Western communities have access similar to the center but different infrastructure needs. Research in Wuhan combines park quality and service capacity to assess provision for different population groups.
-    - Housing tenure is another dimension of unequal opportunity. Shanghai's rent-sale comparison finds buyers placing relatively greater emphasis on service amenities and renters on employment. Different institutional constraints and location choices mean that rents and sale prices require distinct explanations.
-    - At the regional scale, narrowing disparities can coexist with persistent hierarchies. Research on Jiangsu finds falling inequality indices alongside spatial polarization and limited place mobility. Understanding development opportunities requires attention both to the size of disparities and to places' positions within the regional structure.
+    - Our research distinguishes equity in park provision from equity in park use. In Wuhan, we compared park quality, capacity and access with age-specific needs. Demand ranked above supply in 28.25% of neighborhoods. In Salt Lake City, the relationship between residents’ priorities for improvement and changes in park visits varied across areas. A single citywide estimate can obscure the vulnerability of particular peri-urban communities.
+    - Housing tenure shapes eligibility for public services. In Shanghai, rents were more closely associated with employment opportunities, while sale prices were more closely associated with service amenities. Spatial differences between the two markets were particularly pronounced in central districts, where high-quality jobs and services were concentrated.
+    - Regional inequality involves both the size of economic disparities and the persistence of places’ relative positions in a regional economy. Our study of Jiangsu from 1978 to 2014 finds that overall disparities narrowed after 2004. Clusters of more developed areas in the south and less developed areas in the north nevertheless persisted.
   papers:
-    - path: /publication/2025-park-use-covid-peri-urban
-      paragraph: 1
-      title_zh: 公园可达性与居民体验
-      title_en: Park access and residents' experience
     - path: /publication/2025-urban-park-equity-wuhan
       paragraph: 1
       title_zh: 公园供给与差异化需求
       title_en: Park provision and differentiated needs
+    - path: /publication/2025-park-use-covid-peri-urban
+      paragraph: 1
+      title_zh: 公园使用公平的多维比较框架
+      title_en: A multidimensional framework for equity in park use
     - path: /publication/2025-institutions-urban-space-residential-markets-shanghai
       paragraph: 2
       home_example: true
-      title_zh: 住房租售与城市机会
-      title_en: Housing tenure and urban opportunities
+      title_zh: 住房租售价格的区位差异
+      title_en: Location, rents and sale prices
     - path: /publication/2020-regional-inequality-spatial-polarization-place-mobility-jiangsu
       paragraph: 3
       title_zh: 区域差距与地方流动性

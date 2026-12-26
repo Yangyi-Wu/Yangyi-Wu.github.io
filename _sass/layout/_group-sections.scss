@@ -1,0 +1,197 @@
+/* Long pages have a common reading column. Indexes stay next to the text. */
+.group-page--inner > header .page__title { font-family: var(--display-font); font-size: 38px; font-weight: 700; }
+html[lang="en"] .group-page--inner > header .page__title { font-size: 39px; font-weight: 400; line-height: 1.16; }
+.group-page--indexed .group-page-heading { margin: 0; min-width: 0; }
+.group-page--indexed > .group-page-body { width: 100%; max-width: none; }
+.group-page--indexed .group-page-heading nav:not(.publication-years) {
+  display: flex; flex-wrap: wrap; gap: 0 18px; border: 0; margin: 20px 0 0; padding: 0; font-size: 15px;
+}
+.group-page--indexed .group-page-heading nav a {
+  display: inline-flex; align-items: center; min-height: 44px; text-decoration: none;
+}
+.group-page-heading nav a:hover, .group-page-heading nav a:focus-visible { text-decoration: underline; }
+.group-page-heading nav a[aria-current] { color: var(--global-link-color); font-weight: 600; }
+.group-page-heading .publication-years a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.group-page-heading .research-sections > div { gap: 0 18px; }
+.group-page-heading .research-sections > div + div a:not(:hover):not([aria-current]) { color: var(--global-text-color-light); }
+.group-page--indexed section[id], .group-page--indexed h2[id] { scroll-margin-top: 106px; }
+.group-page--indexed .group-intro { font-size: 20px; line-height: 1.8; margin-bottom: 24px; }
+.group-page--indexed .group-page-body > :last-child { margin-bottom: 0; }
+.group-page--indexed .section-back { margin: 12px 0 0; }
+.site-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 0 36px; }
+.site-directory a { padding: 16px 0; border-top: 1px solid var(--global-border-color); font-size: 18px; text-decoration: none; }
+.site-directory a:hover { text-decoration: underline; }
+.group-page--news .group-news li { align-items: baseline; grid-template-columns: 80px minmax(0,1fr); }
+.group-page--news .group-news time { color: var(--global-link-color); font-size: 14px; }
+
+@media (min-width: 960px) {
+  #main.group-main:has(.group-page--indexed) { padding-top: 54px; }
+  .group-page--indexed { display: grid; grid-template-columns: minmax(216px, 20%) minmax(0, 1fr); gap: 5%; align-items: start; }
+  .group-page--indexed .group-page-heading { position: sticky; top: 108px; }
+  .group-page--indexed .group-page-heading nav:not(.publication-years),
+  .group-page-heading .research-sections > div { flex-direction: column; align-items: flex-start; }
+  .group-page-heading .research-sections > div + div { margin-top: 12px; }
+  .group-page--indexed .group-page-heading nav:not(.publication-years) a {
+    position: relative; width: fit-content; line-height: 1.4;
+  }
+  .group-page--indexed .group-page-heading nav:not(.publication-years) a[aria-current]::before {
+    content: ""; position: absolute; left: -21px; width: 12px; height: 2px; background: currentColor;
+  }
+  .group-page--join > header .page__title { font-size: 30px; }
+  .group-page--indexed .group-page-heading::before {
+    content: ""; display: block; width: 44px; height: 3px; margin-bottom: 18px; background: var(--accent);
+  }
+  .group-page--indexed .group-page-heading .publication-toolbar { margin: 14px 0 24px; gap: 22px; }
+  .publication-toolbar [data-publication-search] { grid-template-columns: minmax(0, 1fr) 44px; gap: 10px; }
+  .publication-theme { grid-column: 1 / -1; }
+  .publication-reset { grid-area: 1 / 2; }
+  .publication-years { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 0 6px; margin: 0; padding: 0; overflow: visible; }
+  .publication-years > span { grid-column: 1 / -1; margin: 0 0 4px; }
+  .publication-years a { justify-content: start; padding: 0; }
+  .publication-group:first-child > h2 { margin: 0; }
+  .publication-year { grid-template-columns: 74px minmax(0,1fr); gap: 16px; }
+  .publication-year .publication-year-title { position: sticky; align-self: start; top: 100px; color: var(--global-link-color); margin: 24px 0 0; font: 24px/1.35 Georgia, serif; }
+  .group-page--talks .group-page-body > .service-list li:first-child { padding-top: 6px; border: none; }
+}
+@media (min-width: 960px) and (max-height: 535px) {
+  .group-page--indexed .group-page-heading { position: static; }
+}
+.return-index { display: none; }
+@media screen and (max-width: 959px), screen and (max-height: 535px) {
+  .return-index {
+    position: fixed; z-index: 10; inset: auto 16px calc(16px + env(safe-area-inset-bottom)) auto;
+    display: grid; place-items: center; width: 44px; height: 44px;
+    background: var(--luojia-blue); color: white;
+    border: 1px solid var(--global-bg-color); border-radius: 50%; font-size: 17px; cursor: pointer;
+  }
+}
+@media (max-width: 959px) {
+  .group-page--indexed .group-page-heading { margin-bottom: 20px; }
+  .group-page--indexed .group-page-heading nav:not(.publication-years) { margin-top: 8px; }
+  .group-page-heading .research-sections > div { display: contents; }
+  .group-page-heading .research-sections { flex-direction: row; justify-content: flex-start; }
+  .group-page--publications .group-page-heading h1 { margin-bottom: 12px; }
+}
+@media (min-width: 768px) and (max-width: 959px) {
+  #main.group-main:not(.group-main--home), .page__footer footer { padding-inline: 28px; }
+}
+
+/* The case study belongs alongside the photograph, with its source attached. */
+.about-section { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.about-section h2, .join-overview h2 { font-size: 24px; }
+.about-evidence { grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); gap: 16px 36px; }
+.about-evidence > div { grid-area: 2 / 1; }
+.about-place { grid-area: 1 / 2 / span 2; }
+.about-place .site-city-photo { aspect-ratio: 1.62; object-position: 62% 50%; }
+.about-place .photo-credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+.about-student-research { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px 32px; }
+.about-student-research li { margin: 0; }
+.about-student-research a { font-weight: 500; }
+.about-section .group-meta { line-height: 1.6; }
+.group-page--about .group-page-body > .section-links { padding: 16px 0 0; border-top: 1px solid var(--global-border-color); }
+.research-discussion { margin-top: 20px; }
+.research-theme h2 { display: flex; align-items: baseline; margin-bottom: 14px; }
+.research-theme h2::before { color: var(--accent); font: 22px Georgia, serif; }
+.research-theme .research-question { color: var(--global-link-color); font-size: 19px; text-wrap: balance; }
+.research-focus { gap: 4px 18px; margin-top: 24px; }
+.research-related { padding-left: 16px; border-left: 2px solid var(--global-border-color); }
+.research-lead h3 { color: var(--global-text-color-light); font-weight: 500; }
+.research-theme-body { gap: 32px; }
+.research-related .research-paper-source i { font-size: 15px; color: var(--global-link-color); }
+.research-project-list li { padding-block: 16px; }
+.group-page .group-project h3 { margin: 8px 0 12px; font-size: 21px; }
+.group-page .group-project { padding: 22px 0; }
+
+/* Portraits and contact details align with an open, two-column directory. */
+.group-page--people .group-person { grid-template-columns: 160px minmax(0,1fr) minmax(215px,31%); gap: 24px; }
+.group-person .group-eyebrow { color: var(--global-link-color); font-size: 14px; }
+.group-person h2 { font-size: 29px; }
+.group-page--people .group-person .group-links { display: flex; flex-direction: column; align-content: flex-start; }
+.group-person .group-links a:last-child { flex-basis: auto; }
+.people-members .people-names-note { margin-bottom: 24px; }
+.group-page .group-subsection { margin-bottom: 10px; }
+.group-member-count { color: var(--accent); font: 18px Georgia, serif; }
+.group-student-grid { column-gap: 40px; align-items: stretch; }
+.group-student, .group-student-content { display: flex; flex-direction: column; }
+.group-student-content { flex: 1; }
+.group-student-heading { gap: 18px; }
+.group-student h3 { font-size: 21px; }
+.group-student .group-meta { color: var(--global-text-color); }
+.group-student .group-period time { color: var(--global-link-color); }
+.group-student .group-links { margin-bottom: 0; }
+.group-student ul:has(li:only-child) { list-style: none; padding-left: 0; }
+.group-student .group-reflection { margin: auto 0 0; }
+.group-reflection summary { width: auto; justify-content: space-between; }
+.group-reflection[open] .group-quote { border-color: var(--global-link-color); }
+.group-student--text .group-student-heading { margin-bottom: 10px; }
+
+/* Article typography also applies to the bibliography and paper detail. */
+.publication-toolbar input, .publication-toolbar select, .publication-reset { border-radius: 2px; font-size: 15px; border-color: var(--global-dark-border-color); }
+.publication-toolbar select { text-overflow: ellipsis; }
+.publication-group > h2 { font-size: 24px; }
+.publication-entry .publication-title { font: 400 23px/1.34 Georgia, "Times New Roman", serif; }
+.publication-entry .publication-authors { line-height: 1.65; }
+.publication-entry .publication-venue, .publication-page .publication-venue { color: var(--global-text-color-light); }
+.publication-venue i { color: var(--global-text-color); }
+.publication-role { color: var(--accent); }
+.publication-page .page__title { font: 400 38px/1.22 Georgia, "Times New Roman", serif; text-wrap: balance; }
+.publication-page .publication-authors { margin-bottom: 10px; }
+.publication-page .publication-venue { margin-bottom: 8px; }
+.publication-page header { border-bottom: 1px solid var(--global-border-color); }
+.group-page--inner:has(.publication-page) { max-width: 890px; margin-inline: auto; }
+.publication-page .page__content h2 { font-size: 23px; }
+.publication-page .page__content li { margin-bottom: 12px; }
+.publication-page .page__content li::marker { color: var(--accent); }
+.publication-page .publication-back { margin-top: 24px; }
+
+/* Admission dates and contact information lead. */
+.group-admissions dt { font: 26px/1.25 Georgia, serif; color: var(--global-link-color); }
+.join-contact .text-link { font-size: 18px; padding-top: 4px; }
+.join-overview { gap: 36px; }
+.join-overview > section { scroll-margin-top: 104px; }
+.join-values { margin-top: 48px; }
+.join-values h2 { font-size: 24px; }
+.join-values-list { gap: 24px; margin-top: 16px; }
+.join-values-list .join-value { padding-top: 16px; }
+.join-value h3 { font: 400 25px/1.3 Georgia, serif; }
+.join-value h3 span { color: var(--accent); }
+
+@media (min-width: 960px) and (max-width: 1139px) {
+  .group-page--indexed { gap: 4%; }
+  .group-page--indexed.group-page--about .page__title { font-size: 34px; }
+  html[lang="en"] .group-page--indexed > header .page__title { font-size: 36px; }
+  .join-values-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .group-page--people .group-person { grid-template-columns: 130px minmax(0,1fr) 190px; gap: 20px; }
+}
+@media (max-width: 767px) {
+  .group-page--inner > header .page__title, html[lang="en"] .group-page--inner > header .page__title { font-size: 32px; }
+  .group-page--indexed .group-page-heading nav:not(.publication-years) { font-size: 14px; line-height: 1.4; gap: 0 12px; }
+  .group-page--indexed .group-page-heading nav:not(.publication-years) a { min-height: 38px; }
+  .group-page--indexed .group-intro { font-size: 17px; }
+  .group-page--news .group-news li { grid-template-columns: 64px minmax(0,1fr); gap: 12px; padding: 16px 0; }
+  .group-page--news .group-news time { font-size: 13px; }
+  .about-evidence, .about-student-research { grid-template-columns: 1fr; }
+  .about-place, .about-evidence > div { grid-area: auto; }
+  .about-place .site-city-photo { aspect-ratio: 2; }
+  .about-section h2, .join-overview h2 { font-size: 21px; }
+  .research-theme-body { gap: 10px; }
+  .research-theme .research-question { font-size: 17px; }
+  .group-page--people .group-person { grid-template-columns: 108px minmax(0,1fr); gap: 10px 18px; }
+  .group-page--people .group-person .group-links { flex-direction: row; }
+  .group-person h2 { font-size: 25px; }
+  .publication-page .page__title { font-size: 28px; }
+  .publication-entry .publication-title { font-size: 20px; }
+  .publication-year .publication-year-title { color: var(--global-link-color); }
+  .publication-toolbar input, .publication-toolbar select { font-size: 16px; }
+  .publication-toolbar [data-publication-search] { grid-template-columns: minmax(0,1fr) 44px; }
+  .publication-query { grid-column: 1 / -1; }
+  .join-overview { gap: 26px; }
+  .join-values { margin-top: 32px; }
+  .join-values-list { gap: 20px; }
+  .join-value h3 { font-size: 22px; }
+}
+@media (max-width: 400px) {
+  #main.group-main:not(.group-main--home), .page__footer footer { padding-inline: 18px; }
+  .group-page--indexed .group-page-heading nav:not(.publication-years) { gap: 0 14px; font-size: 13px; }
+  .join-value h3 { font-size: 20px; }
+}

@@ -1,0 +1,28 @@
+<div class="publication-toolbar">
+  <p><span class="publication-result-count" data-publication-count role="status" aria-live="polite">{{ site.publications.size }} {% if page.lang == 'zh' %}项成果{% else %}publications{% endif %}</span> · <a href="{{ site.author.googlescholar }}">Google Scholar</a></p>
+  <div data-publication-search role="search" hidden>
+    <div class="publication-query">
+      <label class="visually-hidden" for="publication-search">{% if page.lang == 'zh' %}检索成果{% else %}Search publications{% endif %}</label>
+      <div class="publication-search-field">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="publication-search" type="search" placeholder="{% if page.lang == 'zh' %}检索成果{% else %}Search{% endif %}" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+    <div class="publication-theme">
+      <label class="visually-hidden" for="publication-theme">{% if page.lang == 'zh' %}研究主题{% else %}Research theme{% endif %}</label>
+      <select id="publication-theme">
+        <option value="">{% if page.lang == 'zh' %}全部主题{% else %}All themes{% endif %}</option>
+        {% for theme in site.data.research %}<option value="{{ theme.id }}">{% if page.lang == 'zh' %}{{ theme.title_zh }}{% else %}{{ theme.title_en }}{% endif %}</option>{% endfor %}
+        <option value="methods">{% if page.lang == 'zh' %}方法与交叉研究{% else %}Methods &amp; cross-field work{% endif %}</option>
+      </select>
+    </div>
+    <button class="publication-reset" type="button" data-publication-reset disabled title="{% if page.lang == 'zh' %}清除筛选{% else %}Clear filters{% endif %}" aria-label="{% if page.lang == 'zh' %}清除筛选{% else %}Clear filters{% endif %}"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i></button>
+  </div>
+</div>
+{% assign publications_by_date = site.publications | sort: 'date' | reverse %}
+{% assign journals = publications_by_date | where: 'category', 'journal-articles' %}
+{% assign journal_years = journals | group_by_exp: 'publication', "publication.date | date: '%Y'" %}
+<nav class="publication-years" data-publication-years aria-label="{% if page.lang == 'zh' %}按年份浏览期刊论文{% else %}Journal articles by year{% endif %}">
+  <span>{% if page.lang == 'zh' %}期刊年份{% else %}Journal years{% endif %}</span>
+  {% for year in journal_years %}<a href="#publications-journal-articles-{{ year.name }}">{{ year.name }}</a>{% endfor %}
+</nav>

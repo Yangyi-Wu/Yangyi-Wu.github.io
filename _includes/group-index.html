@@ -1,0 +1,28 @@
+{% assign g = site.data.group[page.lang] %}
+{% assign title_key = 'title_' | append: page.lang %}
+{% case include.section %}
+{% when 'research' %}
+<nav class="section-links research-sections" aria-label="{% if page.lang == 'zh' %}研究页目录{% else %}Research sections{% endif %}">
+  <div>{% for theme in site.data.research %}<a href="#{{ theme.id }}">{{ theme[title_key] }}</a>{% endfor %}</div>
+  <div>
+    <a href="#research-methods">{{ g.methods_title }}</a>
+    <a href="#research-projects">{% if page.lang == 'zh' %}科研项目{% else %}Projects{% endif %}</a>
+  </div>
+</nav>
+{% when 'people' %}
+<nav class="people-sections" aria-label="{% if page.lang == 'zh' %}成员分组{% else %}People sections{% endif %}"><a href="#principal-investigator">{{ g.pi_title }}</a><a href="#current-members">{% if page.lang == 'zh' %}在组成员{% else %}Current members{% endif %}</a><a href="#alumni-members">{% if page.lang == 'zh' %}已离组成员{% else %}Alumni{% endif %}</a></nav>
+{% when 'about' %}
+<nav class="about-sections" aria-label="{% if page.lang == 'zh' %}课题组简介目录{% else %}About the group{% endif %}">
+  <a href="#evidence">{{ g.work_title }}</a>
+  <a href="#students">{{ g.students_title }}</a>
+  <a href="#planning">{{ g.practice_title }}</a>
+</nav>
+{% when 'join' %}
+<nav class="section-links" aria-label="{% if page.lang == 'zh' %}交流与招生目录{% else %}Join us{% endif %}">
+  <a href="#admissions">{{ g.recruitment_title }}</a>
+  <a href="#contact">{{ g.contact_title }}</a>
+  <a href="#assistants">{{ g.assistant_title }}</a>
+  <a href="#exchange">{{ g.exchange_title }}</a>
+  <a href="#join-values-title">{{ g.growth_title }}</a>
+</nav>
+{% endcase %}

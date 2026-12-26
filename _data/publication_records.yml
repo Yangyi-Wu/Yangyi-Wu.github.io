@@ -5,16 +5,16 @@
   doi: 10.1016/j.landusepol.2019.04.004
   summary_reviewed: true
   summary_source: "Publisher PDF: abstract (p. 1), data and multi-level variables (pp. 4-5), rental/sale comparison (p. 11), conclusions (p. 12)."
-  contribution_zh: "租赁市场不能被看作购房市场的简单延伸。本文把就业机会、工资水平和流动人口，与邻里交通及服务设施放在同一框架中，解释上海不同城区的租金关联为何不同。研究将租房可负担性与就业可达性联系起来：租金较低的居住区，并不一定能让居民方便地获得高薪就业机会。"
-  contribution_en: "The rental market cannot be treated as a simple extension of the sales market. The study brings jobs, salaries and migrant population together with neighborhood transport and service amenities to explain spatially varying rent associations in Shanghai. It connects rental affordability with employment accessibility: less expensive places to live do not necessarily offer convenient access to high-paying jobs."
+  contribution_zh: "上海私人租赁市场的空间分化与劳动力市场和邻里设施分布密切相关。研究从区域、邻里和住宅三个层次分析租金差异，揭示了住房可负担性与就业可达性之间的空间权衡。"
+  contribution_en: "Shanghai’s private rental market reflects the geography of employment and neighborhood services. An analysis of regional, neighborhood and dwelling characteristics identifies a spatial trade-off between rental affordability and access to jobs."
   highlights_zh:
     - "整合 33,428 条住宅租赁挂牌记录、劳动力市场与设施数据，区分区域、邻里和住宅属性三个层面的条件。"
-    - "中心区的高薪就业与高租金相伴；郊区租金相对可负担，交通和购物设施可达性则与租金联系更紧。"
-    - "流动人口与租金的关联随圈层变化，不能用统一的方向解释。文中关于租金、通勤负担和制度限制的讨论，不等于对个体通勤路径或因果效应的测量。"
+    - "中心城区高薪岗位与高租金在空间上重合。郊区租金相对较低，与交通及购物设施可达性的关联更强。"
+    - "流动人口分布与住宅租金的关联方向因城市圈层而异。"
   highlights_en:
     - "The analysis integrates 33,428 rental listings with labor-market and amenity data, distinguishing regional, neighborhood and dwelling-level conditions."
-    - "High-paying jobs and high rents are concentrated in central areas; suburban rents are relatively affordable, with transport and shopping access particularly relevant to rental values."
-    - "Migrant-population associations vary across urban zones. The discussion of rent, commuting burdens and institutional restrictions does not constitute measured individual commuting trajectories or causal effects."
+    - "High-paying jobs and high rents cluster in central Shanghai. Suburban rents are lower and more closely associated with access to transport and shopping facilities."
+    - "The association between the distribution of migrants and rents varies in direction across urban zones."
   visual_reviewed: true
   visual: /images/publications/rental-employment-access-2019-v2-reviewed.png
   thumbnail: /images/publications/rental-employment-access-2019-v2-reviewed.png
@@ -30,16 +30,16 @@
   doi: 10.1016/j.cities.2018.11.016
   summary_reviewed: true
   summary_source: "Publisher PDF: abstract (p. 1), concentric-ring comparisons (pp. 11-12), Tables 6-7 and conclusions (p. 13)."
-  contribution_zh: "住宅属性、交通可达性和服务设施与房价的关系，需要放在都市空间结构中理解。本文把这些条件组合进同一分析框架，并比较上海内城、扩展内城与郊区，说明同一种区位属性在不同圈层中的关联并不相同。研究由此把住房价格分析从一套全市平均关系，推进到对空间情境差异的解释。"
-  contribution_en: "Associations between housing prices, dwelling attributes, transport access and service amenities need to be understood within metropolitan spatial structure. An integrated framework compares Shanghai's inner city, expanded inner city and suburbs, showing that the same locational attributes have different associations across urban zones. It moves the analysis beyond a single city-wide average relationship toward an explanation of spatial context."
+  contribution_zh: "上海住房挂牌价格对区位条件的响应存在圈层差异。研究分别估计内城、扩展内城和郊区的住房价格模型，比较住宅属性、轨道交通和服务设施在各圈层的相对作用。"
+  contribution_en: "The relationship between location and housing asking prices varies across Shanghai’s urban zones. Separate models for the inner city, expanded inner city and suburbs compare the relative importance of dwelling attributes, rail access and service amenities."
   highlights_zh:
     - "利用 47,790 条住宅挂牌记录与开放设施数据，结合空间回归和圈层比较，分析上海住房市场的单中心特征。"
-    - "内城的公共与私人服务设施关联突出，扩展内城兼具地铁与服务设施的关联，郊区则更凸显交通可达性的重要性。"
-    - "这些区别是相对关联，并不意味着郊区设施不重要或内城交通无关；挂牌数据与回归结果也不能直接证明因果效应。"
+    - "内城的住宅挂牌价格与公共及私人服务设施的关联较强。扩展内城的挂牌价格则同时与地铁可达性和服务设施密切相关。"
+    - "在郊区，交通可达性对住宅挂牌价格的解释力相对更强。"
   highlights_en:
     - "The study combines 47,790 housing listings with open amenity data, spatial regression and urban-zone comparisons to examine Shanghai's monocentric housing market."
-    - "Public and private service amenities feature prominently in the inner city; metro access and service amenities matter in the expanded inner city; transport accessibility is especially important in the suburbs."
-    - "These are relative associations, not evidence that suburban amenities or inner-city transport are irrelevant. Listing data and regression results do not establish causal effects."
+    - "In the inner city, asking prices are closely associated with public and private services. In the expanded inner city, both metro access and service amenities are prominent correlates of asking prices."
+    - "Transport accessibility accounts for more of the variation in suburban asking prices."
   visual_reviewed: true
   visual: /images/publications/housing-urban-context-2019-v2-reviewed.png
   thumbnail: /images/publications/housing-urban-context-2019-v2-reviewed.png
@@ -55,16 +55,16 @@
   doi: 10.1016/j.habitatint.2019.102025
   summary_reviewed: true
   summary_source: "Publisher PDF: abstract (p. 1), amenity measures (pp. 4-5), sectoral results and Tables 5-6 (pp. 9-10), theoretical interpretation and limitations (pp. 10-11)."
-  contribution_zh: "城市舒适性与人力资本理论并非适用于所有产业的统一区位解释。本文利用大众点评评论热度度量私人服务设施，在上海都市区内部比较生产性服务业与制造业就业。研究表明，理论的解释力取决于设施类别和产业类型，既拓展了城市内部的检验尺度，也说明了不能只靠设施吸引力解释就业集聚的边界。"
-  contribution_en: "Amenity-oriented and human-capital theories do not provide a uniform locational explanation for every industry. Using Dianping comment counts to measure private-service popularity, the study compares producer-service and manufacturing employment within Shanghai. It shows that explanatory relevance depends on amenity category and sector, extending the intra-urban test while identifying limits to an amenity-only account of employment agglomeration."
+  contribution_zh: "上海生产性服务业与制造业的就业区位对城市舒适性的响应存在行业差异。研究将舒适性理论与人力资本理论用于都市区内部的就业分布分析，比较私人服务设施、交通基础设施与人口规模的相对解释力。"
+  contribution_en: "The geography of producer-service and manufacturing employment in Shanghai differs in its relation to urban amenities. The study tests amenity and human capital theories within a metropolitan area by comparing the explanatory power of private services, transport infrastructure and population size."
   highlights_zh:
-    - "以街道尺度的就业数据与私人服务设施评论热度进行空间回归；评论热度是流行程度的代理，并非直接测量居民满意度。"
-    - "生产性服务业就业与私人服务设施的联系更紧，制造业就业则更关联交通基础设施和当地人口规模；两类产业并非只对应一种条件。"
-    - "人力资本理论只获得部分支持。研究没有直接观测人才作为中介的作用，也未确定设施与就业的因果先后。"
+    - "研究以大众点评的评论数量衡量私人服务设施的受欢迎程度，在街道尺度估计分行业就业的空间回归模型。"
+    - "生产性服务业就业与私人服务设施的关联较强，制造业就业与交通基础设施和当地人口规模的关联更为密切。"
+    - "人力资本理论对行业间就业分布差异的解释得到部分支持，人才集聚的中介作用仍有待检验。"
   highlights_en:
-    - "Spatial regressions relate subdistrict employment to private-service comment counts. Review popularity is a proxy, not a direct measure of residents' satisfaction."
-    - "Producer-service employment is relatively more closely associated with private-service amenities; manufacturing is more related to transport infrastructure and local population. Neither sector has an exclusive set of determinants."
-    - "Human-capital theory receives partial support. The study does not directly observe skilled workers as a mediator or establish the causal direction between amenities and jobs."
+    - "Spatial regressions relate sectoral employment at the subdistrict level to the popularity of private services, measured by review counts on Dianping."
+    - "Producer-service employment is more closely associated with private services, while manufacturing employment is more closely associated with transport infrastructure and local population size."
+    - "The results partially support the human capital explanation for sectoral differences. The mediating role of skilled workers remains an open empirical issue."
   visual_reviewed: true
   visual: /images/publications/amenity-employment-sectors-2019-v2-reviewed.png
   thumbnail: /images/publications/amenity-employment-sectors-2019-v2-reviewed.png
@@ -80,16 +80,16 @@
   doi: 10.3390/su11174770
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: analytical framework and capability definitions (pp. 5-6), network inequality (pp. 9-11), spatial-regime results and Tables 3-5 (pp. 14-16), conclusions (pp. 16-17)."
-  contribution_zh: "区域的知识联系数量，与其在知识流通中占据的桥梁位置，是两种不同的网络优势。本文区分科学知识网络与技术知识网络，以获取能力和控制能力连接网络位置、地方创新资源与创新表现。研究说明，地方优势不仅来自本地资源存量，也来自跨地区关系；这种关系的意义随知识类型、地区与时期而变，并非连接越多就必然创新越强。"
-  contribution_en: "The number of knowledge connections and a region's brokerage position are distinct network advantages. By separating scientific and technological knowledge networks, the study links acquisition and control capabilities to local innovation resources and performance. Place advantages arise from interregional relationships as well as local resources, but their relevance varies by knowledge type, region and period: more connections do not necessarily imply stronger innovation."
+  contribution_zh: "区域创新既与本地知识资源有关，也与地区在跨区域知识网络中的位置有关。研究区分知识获取与知识控制两种网络能力，比较两者在科学知识网络和技术知识网络中与区域创新表现的关系。"
+  contribution_en: "Regional innovation reflects both local knowledge resources and a region’s position in interregional networks. The study distinguishes knowledge acquisition from control over knowledge flows and compares their associations with innovation in scientific and technological networks."
   highlights_zh:
     - "利用 2000—2012 年生物技术领域的论文合著与专利共同申请关系，分别构建科学知识网络和技术知识网络。获取能力以度中心性度量，控制能力以中介中心性度量。"
     - "技术知识网络的规模小于科学知识网络；控制能力比分散的获取联系更加集中，反映出知识网络中的核心—边缘格局。"
-    - "网络能力与创新表现的关系具有地区和时期差异，部分模型的关联方向也不同。可持续发展的讨论是政策含义，不是另行验证的因果结果。"
+    - "网络能力与创新表现之间的关联强度随地区和时期而异，部分模型的估计系数方向也存在差异。"
   highlights_en:
     - "Co-authored papers and co-applied patents in biotechnology from 2000 to 2012 define scientific and technological knowledge networks. Degree centrality measures acquisition capability; betweenness centrality measures control capability."
     - "Technological knowledge networks are smaller than scientific networks. Control capability is more concentrated than acquisition capability, revealing a core-periphery structure."
-    - "Network-performance associations differ across regions and periods, including their direction in some models. Sustainable-development implications are not independently verified causal outcomes."
+    - "The strength of the association between network position and innovation varies across regions and periods, with some estimated coefficients also differing in sign."
   visual_reviewed: true
   visual: /images/publications/network-access-control-2019-v2-reviewed.png
   thumbnail: /images/publications/network-access-control-2019-v2-reviewed.png
@@ -118,31 +118,31 @@
   thumbnail_alt_zh: "借助空间连接性识别住房子市场。"
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: data and hybrid framework (pp. 7-8), connectivity and outlier processing (pp. 12-13), classification results (p. 18), conclusions (pp. 29-30)."
-  contribution_en: "Housing submarkets need not be defined by simple spatial continuity. This study combines similarity, substitutability and spatial connectivity in a hybrid classification method, linking the definition of local markets to the price processes that operate within them."
-  contribution_zh: "住房子市场并不能只按空间上的连续分布来划分。本文把相似性、可替代性与空间连接性结合起来，用一套混合分类方法界定子市场，让市场边界与内部的价格形成过程对应起来。方法的意义不在于把房价预测做得更准，而在于重新处理市场的边界与空间关系。"
+  contribution_en: "A hybrid classification method delineates housing submarkets in large datasets by combining attribute similarity, substitutability and spatial connectivity. Price model residuals proxy for substitutability, while distance and density capture spatial links between properties."
+  contribution_zh: "研究提出一种适用于大样本的住房子市场划分方法，综合住宅属性相似性、可替代性和空间连接性。该方法用房价模型残差表征可替代性，用距离和密度刻画空间连接性。"
   highlights_en:
     - "The Salt Lake County case uses a dataset of about 240,000 single-family houses and identifies 43 submarkets."
-    - "A hybrid spatial data-mining procedure balances attribute similarity, spatial relationships and computational feasibility."
-    - "Submarket-based models improve prediction and the interpretation of local housing markets relative to a non-submarket model."
+    - "Homes with similar attributes can fall into different submarkets because of differences in local price structures and spatial connectivity."
+    - "Separate submarket models predict housing prices more accurately than a single countywide model."
   highlights_zh:
     - "以盐湖县约 24 万套独栋住宅为研究对象，识别出 43 个住房子市场。"
-    - "混合空间数据挖掘方法同时兼顾属性相似性、空间关系和大规模数据处理的可行性。"
-    - "与不划分子市场的模型相比，分市场建模不仅改善了预测，对地方住房市场的解释也更贴近空间差异。"
+    - "属性相近的住宅可因局部价格结构和空间连接性的差异而分属不同子市场。"
+    - "与全县统一估计的房价模型相比，分市场建模提高了预测精度。"
 2020-03-01-firm-suburbanization-urban-sprawl:
   authors: "Wu, Y., Wei, Y. D., & Li, H."
   doi: 10.1080/00330124.2020.1750437
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: abstract (p. 2), variables and spatial scales (pp. 7-8), general and sectoral results (pp. 15-17; Tables 5-7), discussion and conclusions (p. 18)."
-  contribution_zh: "企业郊区化不等于城市中心衰退，也不是各类产业同步向外转移。本文在盐湖县比较制造业与生产性服务业，并区分本街区与周边邻里的条件。研究把中心及其周边增长、城市边缘增长和产业内部差异放在同一框架中，说明解释郊区化需要同时关注产业类型、邻里尺度与城市发展情境。"
-  contribution_en: "Firm suburbanization is neither equivalent to core decline nor a uniform outward shift across industries. Comparing manufacturing and producer services in Salt Lake County, the study distinguishes local block-group conditions from surrounding-neighborhood conditions. It brings central and nearby growth, edge growth and within-sector differences into one framework, showing why sector, neighborhood scale and urban context matter to explanations of suburbanization."
+  contribution_zh: "美国盐湖县的企业郊区化呈现明显的行业差异。研究分别分析本街区和周边街区的区位条件，区分制造业向郊区扩展与生产性服务业在中心和边缘地区同时增长的空间过程。"
+  contribution_en: "Firm suburbanization in Salt Lake County, Utah, varies by sector. The analysis distinguishes local from surrounding neighborhood conditions to explain contrasting patterns of suburban manufacturing growth and simultaneous central and peripheral growth in producer services."
   highlights_zh:
-    - "依据 2000—2010 年企业数据，制造业呈现郊区化增长，生产性服务业则兼有中心及周边增长和新开发边缘增长；郊区增长与中心增长可以并存。"
-    - "生产性服务业比制造业更敏感于社区特征，相关条件的关联也延伸到周边邻里。制造业在周边邻里尺度上主要表现为集聚关联，这不意味着本街区的社区条件无关。"
-    - "不同生产性服务业分支的区位关联并不一致。研究比较的是企业数量与空间条件，没有追踪单家企业搬迁，也不把回归关联当作已证明的因果机制。"
+    - "2000 至 2010 年，制造业企业数量的增长主要集中于郊区。生产性服务业的增长则分布于城市中心及其周边和新开发的边缘地区。"
+    - "生产性服务业与本街区及周边街区特征的关联较强。制造业与周边街区的联系主要体现为产业集聚。"
+    - "分行业模型显示，生产性服务业各分支的企业数量与邻里特征之间的关系也存在差异。"
   highlights_en:
-    - "Firm data for 2000–2010 show suburbanizing manufacturing growth, while producer services combine center and nearby growth with growth at newly developed edges. Peripheral and central growth can coexist."
-    - "Producer services are more sensitive to community characteristics, with associations extending into nearby areas. At the surrounding-neighborhood scale, manufacturing mainly shows agglomeration associations; local community conditions are not thereby irrelevant."
-    - "Locational associations differ among producer-service branches. The analysis relates establishment counts to spatial conditions; it does not track individual firm relocations or establish causal mechanisms."
+    - "From 2000 to 2010, growth in manufacturing establishments was concentrated in the suburbs. Producer services grew both in and around the urban core and at newly developed edges."
+    - "Producer services are closely associated with characteristics of both local and surrounding neighborhoods. For manufacturing, the main association at the surrounding-neighborhood scale is with industrial clustering."
+    - "Models for individual branches of producer services reveal further variation in the relationship between establishment counts and neighborhood characteristics."
   visual_reviewed: true
   visual: /images/publications/firm-sector-neighborhood-2020-v2-reviewed.png
   thumbnail: /images/publications/firm-sector-neighborhood-2020-v2-reviewed.png
@@ -158,16 +158,16 @@
   doi: 10.1016/j.apgeog.2020.102296
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: abstract and diagnostic distinctions (pp. 1-2), multiscale and spatial analyses, place-mobility and SOM results, synthesis and conclusions (pp. 13-15; Figs. 13-14)."
-  contribution_zh: "缩小地区间的经济差距，与改变核心—边缘空间格局，并不是同一回事。本文把不平等程度、空间极化与地方在发展等级中的流动分开分析，说明常规差距指标下降仍可能伴随高低发展地区的持续集群和较弱的向上流动。研究由此把区域发展的判断，从单一的收敛或分化，推进到对差距、空间结构与地方机会的多尺度解释。"
-  contribution_en: "A narrower economic gap is not the same as a changed spatial core-periphery structure. Separating inequality, polarization and mobility in places' development positions, the study shows how declining conventional inequality can coexist with persistent clusters of high and low development and limited upward mobility. It moves regional-development assessment beyond a single convergence-or-divergence verdict toward a multiscale account of gaps, spatial structure and place opportunities."
+  contribution_zh: "江苏区域经济差距的收窄与核心区、边缘区相对地位的延续同时存在。研究从地区间差距、经济活动的空间极化和地区发展位次变动三个维度，分析不同地理尺度上的区域不平等。"
+  contribution_en: "Economic disparities in Jiangsu narrowed while the relative positions of core and peripheral areas persisted. The study distinguishes three dimensions of regional inequality across spatial scales: disparities in development, spatial polarization and changes in places’ economic ranks."
   highlights_zh:
     - "比较江苏 1978—2014 年的发展轨迹，并结合差距分解、空间自相关、地方流动与自组织映射，区分不同尺度和不同空间划分的变化。"
     - "2004 年后常规不平等指标下降，但苏南及苏中南部的高—高集群、苏北的低—低集群仍较稳定；极化趋势也随指标和地区划分而异。"
-    - "部分地方的发展地位有所变化，整体核心—边缘等级却没有因此被打破。这里的地方流动指地区发展地位的变化，不是人口迁移，也不意味着所有落后地区都完全无法向上流动。"
+    - "部分地区的发展位次有所上升，但整体位次流动有限，核心区与边缘区的相对位置较为稳定。"
   highlights_en:
     - "The study compares Jiangsu's development from 1978 to 2014 using inequality decomposition, spatial autocorrelation, place-mobility analyses and self-organizing maps across scales and geographical divisions."
     - "Conventional inequality declines after 2004, while high-high clusters in southern Jiangsu and southern central Jiangsu and low-low clusters in northern Jiangsu remain persistent. Polarization trends depend on the measure and regional division."
-    - "Some places change development position without overturning the overall core-periphery hierarchy. Place mobility means changes in regions' development status, not population migration, and does not imply that every poorer region has zero upward mobility."
+    - "Some places moved up the development hierarchy, but overall rank mobility was limited and the relative positions of core and peripheral areas remained stable."
   visual_reviewed: true
   visual: /images/publications/regional-gap-structure-2020-v2-reviewed.png
   thumbnail: /images/publications/regional-gap-structure-2020-v2-reviewed.png
@@ -183,22 +183,22 @@
   doi: 10.1016/j.apgeog.2021.102488
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: abstract (p. 1), employment-center and household-survey methods (pp. 4-6), observed center connections (Fig. 4, p. 8), behavioral models and conclusions (pp. 9-10)."
-  contribution_zh: "拥有多个就业中心，并不意味着都市区的功能联系已经均衡。本文把就业分布的形态证据与居民出行链的功能证据相互对照，发现 Wasatch Front 虽有多个中心，日常活动联系仍以盐湖城市中心为主。研究将多中心判断从中心的数量与密度，推进到中心之间的联系及其承载日常活动的能力，而不是据此简单判定多中心规划失败。"
-  contribution_en: "Multiple employment centers do not necessarily imply balanced metropolitan functions. Comparing employment-based morphology with household trip-chain evidence, the study finds that the Wasatch Front has several centers but daily activity links remain dominated by downtown Salt Lake City. It moves the assessment of polycentricity beyond center counts and densities toward their connections and role in everyday activity, without treating limited functional balance as proof that polycentric planning has failed."
+  contribution_zh: "就业分布与居民出行链揭示了都市区多中心性的两个维度。在美国犹他州瓦萨奇山前地区，就业集聚形成了多个形态中心，居民日常出行网络仍由盐湖城市中心主导。出行链中各中心的联系强度与停留特征为测度功能多中心性提供了依据。"
+  contribution_en: "Employment concentrations and household trip chains capture distinct dimensions of metropolitan polycentricity. In Utah’s Wasatch Front, employment is distributed across several centers, yet downtown Salt Lake City dominates daily travel. Trip chains reveal the strength of intercenter links and the roles of individual centers in daily activities."
   highlights_zh:
     - "结合就业数据识别中心，并利用 2012 年家庭出行调查比较中心内外的出行链、出行方式与中心间联系。"
-    - "盐湖城市中心是主要功能核心，其他中心的联系较弱。城市中心更多是较长出行链中的停留点，完全在中心内部生成的链较少。"
-    - "中心内部步行相对更常见，但区域整体仍以汽车出行为主。就业、设施和公共交通是政策讨论的重要条件，调查与模型关联并不直接证明干预的因果效果。"
+    - "次级就业中心之间的联系相对较弱。居民多在较长的出行链中途到访这些中心，全部行程均在同一中心内完成的情形较少。"
+    - "中心内部的步行出行比例相对较高，整个区域的出行仍以汽车为主。"
   highlights_en:
     - "Employment data identify centers, while the 2012 household travel survey supports comparisons of trip chains, modes and connections within and outside those centers."
-    - "Downtown Salt Lake City is the main functional core, with weaker links among other centers. Centers are more often stops in longer activity chains than generators of chains contained entirely within them."
-    - "Walking is relatively more common within centers, but automobiles dominate region-wide. Jobs, amenities and transit inform the policy discussion; survey and model associations do not establish causal intervention effects."
+    - "Links among secondary employment centers are relatively weak. Residents typically visit these centers as stops on longer trip chains; relatively few chains remain entirely within one center."
+    - "Walking accounts for a higher share of trips within centers, while cars remain the dominant mode across the region."
   visual_reviewed: true
   visual: /images/publications/polycentricity-trip-chains-2021-v2-reviewed.png
   thumbnail: /images/publications/polycentricity-trip-chains-2021-v2-reviewed.png
   visual_source: "Conceptual synthesis of Wei, Xiao & Wu (2021), supplied PDF pp. 1, 4-6, 8-10 and Fig. 4. Built-in image-generation tool; nodes and links are an explanatory topology, not observed center locations, counts, trip volumes or household trajectories. No inconsistent sample or center totals are reproduced."
-  visual_caption_zh: "就业的形态多中心与日常活动的功能多中心并不一致。犹他 Wasatch Front 地区虽有多个就业中心，出行与活动联系仍由盐湖城市中心主导；出行链揭示了中心之间的实际功能关系（Wei 等，2021）。"
-  visual_caption_en: "Morphological and functional polycentricity differ. The Wasatch Front has several employment centers, yet daily activity links remain dominated by downtown Salt Lake City. Trip chains reveal the functional relationships between centers (Wei et al., 2021)."
+  visual_caption_zh: "瓦萨奇山前地区的就业中心与居民出行网络。就业分布呈多中心格局，日常出行联系仍集中于盐湖城市中心（Wei 等，2021）。"
+  visual_caption_en: "Employment centers and household travel in Utah’s Wasatch Front. Employment is polycentric, while daily travel remains concentrated in downtown Salt Lake City (Wei et al., 2021)."
   visual_alt_zh: "就业中心的分散形态与集中于盐湖城市中心的日常活动联系相对照，下方用假想活动序列说明出行链；步行在中心内相对更常见，汽车仍主导区域出行。"
   visual_alt_en: "Dispersed employment-center morphology is contrasted with activity links dominated by downtown Salt Lake City. A hypothetical activity sequence illustrates trip chains; walking is relatively more common within centers, while cars dominate region-wide."
   thumbnail_alt_zh: "多个就业中心不保证功能联系均衡。"
@@ -218,31 +218,31 @@
   thumbnail_alt_zh: "企业集聚与地方创意需要不同的空间解释。"
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: theoretical framework (p. 4), creative-firm definitions and spatial measures (pp. 5-7), comparative findings (pp. 12-15), conclusions and limitations (pp. 14-16)."
-  contribution_zh: "城市设施对一般企业集聚的吸引力，和对地方创意的吸引力并不相同。本文围绕这两个维度构建理论框架，并结合共址、可达性与高密度设施簇等空间关系，说明城市设施在上海都市区内部发挥的作用为何不同。研究也澄清了产业集聚理论与创意理论各自适用于什么研究对象、怎样的城市空间。"
-  contribution_en: "Attractiveness to firm agglomeration and attractiveness to local creativity are distinct dimensions of urban amenities. The study develops a framework connecting these dimensions to co-location, accessibility and high-density amenity clusters within Shanghai. It clarifies how the applicability of agglomeration and creativity theories differs across research objects and urban space."
+  contribution_zh: "城市设施对生产性服务业集聚和地方创意活动的解释力存在差异。上海的研究利用专利与著作权信息识别创意企业，比较设施共址、可达性与高密度设施集群对两类经济活动空间分布的解释力。"
+  contribution_en: "Urban amenities account for different patterns of producer-service clustering and local creativity in Shanghai. The study identifies creative firms using patents and copyrights and compares the roles of co-location, accessibility and high-density amenity clusters in the two spatial distributions."
   highlights_zh:
     - "在 1 公里尺度上，城市设施对地方创意的解释力，强于对一般生产性服务业集聚的解释力。"
-    - "共址、可达性与高密度设施簇等空间关系同时存在，无法用单一的距离指标涵盖。"
-    - "设施与企业集聚的关联随远离中央商务区而减弱，与地方创意的关联则一直延续到郊区。研究主要依据横截面数据，因此不把这些关联直接当作因果证据。"
+    - "设施共址反映企业与设施的共同集聚，可达性和高密度设施集群则分别描述邻近程度与设施集中程度。"
+    - "从中央商务区向外，城市设施与一般企业集聚的关联减弱，与地方创意活动的关联则延伸至郊区。"
   highlights_en:
     - "At the 1-km scale, urban amenities explain local creativity more strongly than general producer-service agglomeration."
-    - "Co-location, accessibility and high-density amenity clusters coexist as spatial relationships; a single distance measure cannot represent them all."
-    - "Amenity associations with firm agglomeration weaken farther from the CBD, while associations with creativity persist into suburban areas. The largely cross-sectional analysis does not establish causality."
+    - "Co-location captures the joint concentration of firms and amenities, while accessibility and high-density clusters characterize proximity and the concentration of amenities."
+    - "The association between amenities and overall firm clustering weakens with distance from the central business district, while the association with local creativity extends into the suburbs."
 2022-02-01-neighborhood-built-environment-resilience-transportation-covid:
   authors: "Xiao, W., Wei, Y. D., & Wu, Y."
   doi: 10.1016/j.trd.2022.103428
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: monthly station data (p. 4), BSTS relative-impact and resilience definitions (p. 5), regression-tree importance/Table 3 (p. 12), discussion and limits (pp. 11-14)."
-  contribution_zh: "公共交通的客流损失与恢复能力，不是同一个问题。本文先用贝叶斯结构时间序列估计无疫情情境下的客流基线，再比较各站点在前后两个时期的相对损失及其变化。盐湖县轻轨案例显示，损失模型和恢复模型最突出的邻里关联因素不同，因此交通韧性不能只由客流下降幅度判断，也不能只凭一种建成环境指标解释。"
-  contribution_en: "Ridership loss and recovery capacity are distinct questions. A Bayesian structural time-series model estimates a no-pandemic ridership baseline, against which station-level relative losses and their change across two periods are compared. The Salt Lake County light-rail case identifies different leading neighborhood correlates of loss and recovery. Transit resilience therefore cannot be inferred from the size of a ridership decline or explained by one built-environment indicator alone."
+  contribution_zh: "盐湖县轻轨站点的客流损失与恢复呈现不同的邻里关联特征。研究以贝叶斯结构时间序列估计无疫情情境下的客流基线，分别测度站点客流受冲击的程度及其后续恢复幅度。"
+  contribution_en: "Ridership loss and recovery at light rail stations in Salt Lake County have distinct neighborhood correlates. A Bayesian structural time series estimates ridership in the absence of the pandemic, providing a baseline for measuring both the initial disruption and subsequent recovery."
   highlights_zh:
-    - "利用 2017—2021 年轻轨站点月度客流，以实际客流相对模型基线的偏差衡量冲击，以后期和前期相对影响之差衡量恢复。恢复指数不等于客流已完全回到疫情前水平。"
-    - "回归树中，邻里少数族裔人口占比在前后两期损失模型中的重要性最高，建筑覆盖率在恢复模型中的重要性最高。这是预测关联，不是对族群或环境因素的因果归因。"
-    - "初期客流骤降与居家建议的发布相伴，后续病例高峰并未带来同样的下降。本文据此强调政策情境、邻里差异与站点周边开放空间，但没有直接验证感染和出行变化的底层机制。"
+    - "研究使用 2017 至 2021 年站点月度客流数据，以实际客流相对预测基线的偏差衡量冲击，以前后两个时期相对偏差的变化衡量恢复。"
+    - "回归树模型显示，邻里少数族裔人口占比在两期客流损失模型中的变量重要性均居首位，建筑覆盖率在客流恢复模型中的重要性最高。"
+    - "疫情初期客流急剧下降的时间与居家建议发布的时间接近。此后的病例高峰期未出现同等幅度的客流降幅。"
   highlights_en:
-    - "Monthly station ridership from 2017 to 2021 is compared with a modelled baseline. Recovery is the later-period relative impact minus the earlier-period impact, not evidence that ridership has fully returned to its pre-pandemic level."
-    - "Neighborhood minority share has the highest regression-tree importance in both loss models; building coverage has the highest importance in the recovery model. These are predictive associations, not causal attributions to ethnicity or environmental conditions."
-    - "The sharp early drop coincides with stay-at-home guidance, while later case peaks do not produce the same decline. The discussion emphasizes policy context, neighborhood differences and open space around stations without directly identifying the underlying infection-mobility mechanism."
+    - "Monthly station counts from 2017 to 2021 measure disruption as the relative deviation from expected ridership. Recovery is the change in that deviation between two periods."
+    - "Neighborhood minority population share ranked first in variable importance in the regression trees for ridership loss in both periods. Building coverage ranked first in the recovery model."
+    - "The steep initial decline in ridership coincided with stay-at-home guidance. Later peaks in reported cases were accompanied by smaller declines in ridership."
   visual_reviewed: true
   visual: /images/publications/transit-loss-recovery-2022-v2-reviewed.png
   thumbnail: /images/publications/transit-loss-recovery-2022-v2-reviewed.png
@@ -258,16 +258,16 @@
   doi: 10.1080/00167428.2022.2155519
   summary_reviewed: true
   summary_source: "Supplied publisher PDF, including cover: abstract (p. 2), ZCTA data and DTW/beta-regression methods (pp. 6-7), Table 3 and stage results (pp. 12-14), interpretation and limitations (pp. 15-16)."
-  contribution_zh: "城市形态与疫情脆弱性的关系，不能归结为密度越高风险越大，也不能用一套全时期关系解释。本文把社区类型、疫情阶段与城市形态的多个维度放在一起比较，区分人口密度和高不透水率城市用地。盐湖县案例说明，同一种空间条件的关联随阶段而变，多种紧凑发展条件的组合也可能抵消单一指标的不利关联。"
-  contribution_en: "Urban-form associations with pandemic vulnerability cannot be reduced to higher density meaning higher risk or to one relationship across the entire pandemic. Comparing community types, pandemic stages and multiple form dimensions, the study distinguishes population density from highly impervious urban land use. The Salt Lake County case shows stage-dependent associations, with combinations of compact-development dimensions potentially offsetting adverse associations of individual indicators."
+  contribution_zh: "盐湖县社区脆弱性的空间分布随疫情阶段而变化。研究区分人口密度、地表不透水率、土地利用混合度和街道连通性，比较不同社区类型中各项城市形态指标与报告病例率的阶段性关联。"
+  contribution_en: "The geography of community vulnerability in Salt Lake County varied over the course of the pandemic. The study distinguishes population density, impervious cover, land use mix and street connectivity in examining associations between urban form and reported case rates across stages and community types."
   highlights_zh:
     - "利用 2020 年 3 月至 2021 年 9 月的 34 个居住型邮编统计区数据，结合动态时间规整聚类与分阶段 beta 回归；少数族裔社区在初期和暴发期受到较大冲击，新郊区及偏远郊区社区在暴发期和恢复期更突出。"
-    - "街道连通性与步行性在初期关联较高病例率，土地混合在暴发期成为重要关联因素。恢复期高不透水率城市用地仍呈不利关联，人口密度及其他形态维度并不呈现统一的风险方向。"
-    - "多维度组合的结果支持按阶段和地方情境理解紧凑发展，而非否定或无条件肯定紧凑城市。样本、检测条件和研究时段有限，底层作用机制尚未确定。"
+    - "街道连通性和步行性在初期与较高的报告病例率相关，土地利用混合度的关联在暴发期更为突出。恢复期，高不透水率城市用地仍与较高的报告病例率相关。"
+    - "人口密度与地表不透水率的估计结果存在差异。不同紧凑发展指标的组合及其所处阶段影响城市形态与社区脆弱性之间的统计关系。"
   highlights_en:
     - "The analysis combines dynamic-time-warping clustering and stage-specific beta regression for 34 residential ZCTAs, March 2020-September 2021. Minority communities are especially affected early and during the outbreak; new and remote suburban communities are especially affected during the outbreak and recovery."
-    - "Street connectivity and walkability accompany higher initial case rates; land-use mix becomes prominent during the outbreak. Highly impervious urban land use remains adversely associated during recovery, while population density and other form dimensions do not share a uniform risk direction."
-    - "The multidimensional results support interpreting compact development by stage and local context, not rejecting it or endorsing it unconditionally. Limited samples, testing conditions and time coverage constrain interpretation; underlying mechanisms remain unresolved."
+    - "Street connectivity and walkability were associated with higher reported case rates in the initial stage. Land use mix was more prominent during the outbreak, and highly impervious urban land remained associated with higher rates during recovery."
+    - "Estimates for population density differed from those for impervious cover. Associations between urban form and community vulnerability varied by the combination of compact development indicators and the stage of the pandemic."
   visual_reviewed: true
   visual: /images/publications/urban-form-stage-context-2023-v2-reviewed.png
   thumbnail: /images/publications/urban-form-stage-context-2023-v2-reviewed.png
@@ -279,26 +279,27 @@
   thumbnail_alt_zh: "城市形态与疫情脆弱性的关联随阶段和社区而变。"
   thumbnail_alt_en: "Urban-form associations vary by pandemic stage and community."
 2023-04-01-remote-sensing-watershed-new-paradigm:
+  summary_kind: editorial
   authors: "Wang, J., Wu, Y., Hu, Z., & Zhang, J."
   doi: 10.3390/rs15102569
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: editorial identification (p. 1), nature-human system and synthesis of 14 special-issue papers (p. 2), five proposed research priorities (pp. 2-3), data availability not applicable (p. 4)."
-  contribution_zh: "流域遥感不仅是对某一种自然要素的监测，更需要连接自然过程、人类活动与实际决策。本文作为专题刊的编者述评，归纳流域研究的多尺度、多维度和跨学科特征，提出从多源数据和尺度联系出发，综合理解流域总体环境的研究议程。其贡献是梳理研究范式与未来重点，不是验证新的治理成效。"
-  contribution_en: "Watershed remote sensing needs to connect natural processes, human activities and decision requirements rather than monitor one environmental layer in isolation. This special-issue editorial synthesizes the multiscale, multidimensional and interdisciplinary character of watershed research and proposes an agenda linking multisource data, scale interactions and the total environment. Its contribution is a research perspective and set of priorities, not a newly validated governance outcome."
+  contribution_zh: "这篇专刊编者述评以流域为自然与人类活动相互作用的空间单元，梳理遥感观测在物理、生物与社会经济过程研究中的应用，提出多源数据融合与跨尺度建模的研究议程。"
+  contribution_en: "This editorial reviews remote sensing of watersheds as coupled human and natural systems. It synthesizes applications to physical, biological and socioeconomic processes and outlines priorities for integrating data sources and modeling across scales."
   highlights_zh:
-    - "综合专题刊的 14 篇研究，把流域理解为自然与人类活动相互联系的系统，强调物理、生物与社会经济过程的共同分析。"
+    - "专刊收录的 14 篇研究涵盖多个观测尺度，涉及流域自然环境与人类活动的相互作用。"
     - "提出五项未来重点：多源数据融合、多尺度建模、总体环境分析、克服数据壁垒并推动共享，以及面向行业与决策需求。"
-    - "建议遥感资料与现场观测、社会经济信息及其他地理数据互补，发展可互操作的数据和工具。文章没有新增实证数据，也不声称这些建议已产生可量化的治理收益。"
+    - "在数据与方法方面，述评建议联合使用遥感影像、现场观测和社会经济资料，提高不同数据集及分析工具的互操作性。"
   highlights_en:
-    - "The editorial synthesizes 14 special-issue papers and treats watersheds as interconnected nature-human systems, bringing physical, biological and socioeconomic processes into one research perspective."
+    - "The 14 studies in the special issue examine interactions between environmental processes and human activities across multiple scales of observation."
     - "Five priorities are proposed: multisource integration, multiscale modelling, total-environment analysis, overcoming data barriers and sharing, and addressing industry and decision needs."
-    - "Remote sensing is proposed alongside field observations, socioeconomic information and other geospatial data, supported by interoperable data and tools. The article adds no new empirical dataset or quantified governance-benefit evaluation."
+    - "The editorial recommends combining remote sensing, field observations and socioeconomic records, with greater interoperability across datasets and analytical tools."
   visual_reviewed: true
   visual: /images/publications/watershed-integrated-agenda-2023-v2-reviewed.png
   thumbnail: /images/publications/watershed-integrated-agenda-2023-v2-reviewed.png
   visual_source: "Conceptual synthesis of Wang, Wu, Hu & Zhang (2023), editorial PDF pp. 1-3. Built-in image-generation tool; catchment, streams, land-cover patches and grids are hypothetical, not remote-sensing observations or a validated governance-impact model."
-  visual_caption_zh: "流域遥感的研究议程连接多源数据、多尺度分析、总体环境、决策需求与开放共享。编者述评将这些重点放在同一框架中，推动从单项观测走向流域系统的综合理解（Wang 等，2023）。"
-  visual_caption_en: "The watershed remote-sensing agenda connects multisource data, multiscale analysis, the total environment, decision needs and open sharing. The editorial brings these priorities into a framework for integrated watershed understanding (Wang et al., 2023)."
+  visual_caption_zh: "流域遥感研究的五项重点：数据融合、多尺度建模、流域综合环境分析、数据共享与决策支持（Wang 等，2023）。"
+  visual_caption_en: "Five priorities for watershed remote sensing: data integration, multiscale modeling, integrated environmental analysis, data sharing and decision support (Wang et al., 2023)."
   visual_alt_zh: "流域遥感研究议程：以自然与人类活动相联系的假设流域为中心，连接多源数据、多尺度分析、总体环境、决策需求和开放数据共享五个重点。"
   visual_alt_en: "Watershed remote-sensing research agenda connects a hypothetical nature-human watershed with multisource data, multiscale analysis, the total environment, decision needs and open data sharing."
   thumbnail_alt_zh: "从单层监测走向综合、面向决策的流域研究。"
@@ -308,16 +309,16 @@
   doi: 10.1080/00167428.2021.2021780
   summary_reviewed: true
   summary_source: "Supplied publisher PDF including cover: abstract (p. 2), multiscale inequality and mobility analyses (pp. 12-22), discussion and cross-border/provincial-scale distinctions (pp. 22-24). Online 2022; website retains the final 2023 issue year."
-  contribution_zh: "城市区域整体的趋同，并不意味着省内核心—边缘差距已经消失。本文把区域不平等、空间极化与地方发展位次变化联系起来，追踪长三角 1990—2018 年的演变。研究表明，跨省城市区域有自身的空间结构，不能只靠各省指标的拼接理解；判断一体化是否缓解差距，必须同时辨别所处阶段和地理尺度。"
-  contribution_en: "Convergence across a city-region does not mean that provincial core-periphery divides have disappeared. Linking regional inequality, spatial polarization and changes in places' relative development positions, the study follows the Yangtze River Delta from 1990 to 2018. A cross-border city-region has its own spatial structure rather than simply combining provincial patterns. Assessing integration therefore requires attention to both development stage and geographical scale."
+  contribution_zh: "长三角的区域经济趋同具有尺度依赖性。研究结合区域差距、空间极化与地区经济位次变动，比较 1990 至 2018 年跨省城市区域及各省内部的发展格局。区域整体差距收窄的同时，省内核心区与边缘区的分化持续存在。"
+  contribution_en: "Economic convergence in the Yangtze River Delta varies by spatial scale. Comparing disparities, spatial polarization and changes in economic rank across and within provinces from 1990 to 2018 reveals persistent intraprovincial core–periphery divides despite convergence across the wider region."
   highlights_zh:
-    - "早期增长和向上位次变化较多集中于核心地区；后期外围地区增长加快、向上流动增加，整体不平等及极化程度有所下降。地方流动性指相对经济地位变化，不是人口迁移。"
-    - "外围次中心的发展与更广泛的一体化相伴，但新的集聚和省内核心—边缘结构仍然存在，区域整体指标无法完整代表这些差距。"
-    - "城市区域是跨行政边界的不平等分析尺度。多中心发展和外围支持属于研究的政策含义，不等于已经识别一体化政策的因果效应。"
+    - "研究前期，经济增长与发展位次上升主要集中在核心地区。后期外围地区增长加快，更多地区的相对位次上升，区域整体不平等与极化程度有所下降。"
+    - "伴随区域一体化进程，外围次中心逐步发展，部分省内也出现了新的经济集聚区。"
+    - "跨省与省内分析呈现不同的收敛趋势。研究据此提出培育外围次中心、支持多中心发展的规划建议。"
   highlights_en:
-    - "Early growth and upward place mobility are concentrated in core regions; later peripheral growth and upward movement accompany some decline in overall inequality and polarization. Place mobility concerns relative economic status, not population migration."
-    - "Peripheral subcenters emerge alongside wider integration, while new concentrations and provincial core-periphery structures persist. Aggregate city-region measures do not fully represent those divides."
-    - "City-regions form a cross-border scale for inequality analysis. Polycentric development and peripheral support are policy implications, not identified causal effects of integration policies."
+    - "Growth and upward rank mobility initially concentrated in the core. Peripheral areas grew faster in the later period, with more places moving up the economic hierarchy as overall inequality and polarization declined."
+    - "Peripheral subcenters developed alongside regional integration, and new concentrations of economic activity emerged within provinces."
+    - "Convergence patterns differ between the regional and provincial scales. The study proposes supporting peripheral subcenters as part of a polycentric development strategy."
   visual_reviewed: true
   visual: /images/publications/city-region-provincial-scales-2023-v2-reviewed.png
   thumbnail: /images/publications/city-region-provincial-scales-2023-v2-reviewed.png
@@ -333,16 +334,16 @@
   doi: 10.3390/land12061180
   summary_reviewed: true
   summary_source: "Supplied publisher PDF: sprawl measure and noncausal model scope (p. 5), classification/Table 3 (p. 8), development-type interpretation (pp. 9-10), synthesis and limitations (pp. 13-14)."
-  contribution_zh: "紧凑发展的趋势，不等于城市生活已经获得充分的服务支撑。本文仍以建成区扩张和人口变化的关系衡量蔓延，同时引入设施变化，辨别武汉不同街道的发展类型。研究识别出一种重要情形：传统郊区正在趋向紧凑、人口继续增长，人均设施增长却低于全市平均。这把蔓延分析从形态判断推进到对历史遗产和服务匹配的诊断。"
-  contribution_en: "A compact-development trend does not guarantee adequate urban services. The study measures sprawl through built-up expansion relative to population change, then brings amenity change into the classification of Wuhan subdistricts. One important type combines compact growth, continued population growth and per-capita amenity growth below the city average. The contribution extends morphological diagnosis to inherited development patterns and the fit between growth and service provision."
+  contribution_zh: "武汉部分传统郊区的用地开发趋于紧凑，人口持续增长，人均设施增速却低于全市平均水平。研究以建成区扩张与人口变化的关系测度城市蔓延，再结合设施供给变化，识别用地形态转变与设施配置之间的差异。"
+  contribution_en: "In parts of suburban Wuhan, development became more compact and population continued to grow, yet per capita amenity provision grew more slowly than the city average. The study measures sprawl from changes in built-up area relative to population, then compares this trajectory with changes in local amenities."
   highlights_zh:
-    - "结合 2015—2021 年人口、遥感与设施兴趣点（POI）资料，按蔓延趋势、设施变化和人口变化形成八类发展模式。设施不是蔓延指数的直接组成项。"
-    - "城市更新、郊区化与乡村变化呈现不同组合。部分传统郊区虽趋向紧凑，仍带有过去蔓延发展的服务短板；这不是所有郊区都缺设施的统一判断。"
-    - "空间过滤与地理加权回归用于描述关联和地方差异，并不识别因果效应。POI 及地表覆盖也不能直接代表服务质量、居民实际使用或详细用地功能。"
+    - "研究结合 2015 至 2021 年的人口、遥感及设施兴趣点（POI）数据，依据蔓延趋势、人口变化与设施变化划分出八类街道发展模式。"
+    - "城市更新区、郊区和乡村地区的人口与设施变化组合不同。部分传统郊区仍存在早期分散开发形成的设施供给不足。"
+    - "空间过滤与地理加权回归用于估计相关因素的局部差异。设施供给以兴趣点表征，反映设施分布而非服务质量。"
   highlights_en:
-    - "Population, remote-sensing and POI data for 2015-2021 support eight development types combining sprawl trend, amenity change and demographic change. Amenities are not a direct component of the sprawl-index formula."
-    - "Renewal, suburbanization and rural change produce different combinations. Some traditional suburbs show compact trends while retaining service shortfalls associated with past sprawl, not a universal shortage in every suburb."
-    - "Spatial filtering and geographically weighted regression describe associations and local variation, not causation. POIs and land cover do not directly measure service quality, residents' use or detailed land-use functions."
+    - "Population records, satellite images and points of interest (POIs) from 2015 to 2021 identify eight subdistrict development patterns based on trends in sprawl, population and amenities."
+    - "Population and amenity trajectories differ among urban renewal areas, suburbs and rural areas. Some established suburbs retain service deficits associated with earlier dispersed development."
+    - "Spatial filtering and geographically weighted regression estimate local variation in these associations. Points of interest capture the distribution of amenities rather than service quality."
   visual_reviewed: true
   visual: /images/publications/sprawl-amenity-legacy-2023-v2-reviewed.png
   thumbnail: /images/publications/sprawl-amenity-legacy-2023-v2-reviewed.png
@@ -368,16 +369,16 @@
   thumbnail_alt_en: "Agglomeration externalities differ by type and scale."
   thumbnail_alt_zh: "不同类型的集聚外部性，作用尺度也不同。"
   summary_reviewed: true
-  contribution_en: "Agglomeration economies are not one uniform local advantage. The study distinguishes four forms of agglomeration and their spatial reach, showing why the type of externality and the scale of analysis must be considered together when explaining tech firm births."
-  contribution_zh: "集聚并不是一种作用一致的区位优势。本文区分四类集聚经济及其空间作用范围，说明解释科技企业创生时，必须同时考虑外部性的类型与分析尺度，不能只看单一的集聚程度。"
+  contribution_en: "The association between agglomeration economies and new technology firms varies by the type and spatial reach of the externality. The study compares specialization, related variety, unrelated variety and urbanization economies at neighborhood and city scales."
+  contribution_zh: "科技企业创生与集聚经济的关系取决于外部性的类型及其空间作用范围。研究在邻里与城市尺度比较专业化、相关多样性、非相关多样性和城市化经济，揭示不同集聚外部性的尺度差异。"
   highlights_en:
-    - "Specialization and related variety are associated with firm births at both neighborhood and city-wide scales."
-    - "Specialization is more pronounced at the neighborhood scale and has a broader spatial reach than related variety."
-    - "Unrelated variety has no detected effect across the tested scales; urbanization economies operate negatively only at the city-wide scale."
+    - "Specialization and related variety are associated with new technology firms at both the neighborhood and city scales."
+    - "The association with specialization is stronger at the neighborhood scale and extends over a larger area than the association with related variety."
+    - "Unrelated variety shows no statistically significant association at the scales studied. Urbanization economies are negatively associated with new firm formation only at the city scale."
   highlights_zh:
-    - "专业化和相关多样性在邻里与全市尺度上都有作用。"
-    - "专业化的作用在邻里尺度更突出，作用范围也比相关多样性更广。"
-    - "非相关多样性在所检验的各个尺度上都未显现影响；城市化经济只在全市尺度上呈负向作用。"
+    - "在邻里和全市两个尺度上，专业化与相关多样性均与科技企业创生相关。"
+    - "专业化与科技企业创生的关联在邻里尺度更强，空间范围也比相关多样性更广。"
+    - "非相关多样性的估计系数在各尺度上均不显著，城市化经济仅在全市尺度上与科技企业创生呈负相关。"
 2023-08-01-remote-sensing-of-watershed-book:
   authors: "Wang, J., Hu, Z., Wu, Y., & Zhang, J. (Eds.)"
   doi: 10.3390/books978-3-0365-8131-6
@@ -388,23 +389,23 @@
   visual: /images/publications/green-alternatives-joint-response-2023-v2-reviewed.png
   thumbnail: /images/publications/green-alternatives-joint-response-2023-v2-reviewed.png
   visual_source: "Supplied publisher PDF, Wu et al. (2023), survey design p. 3, joint-response models pp. 6-7 and discussion p. 8. Built-in image-generation tool; illustrative park and trail, not measured geography."
-  visual_caption_zh: "公园与步道的使用变化应联合判断。相对于前一年的自报访问频次形成九类组合，既包括同向变化，也包括异向变化；个人资源、既有可达性和社区条件与这些响应有关（Wu 等，2023）。"
-  visual_caption_en: "Park and trail use changes are assessed jointly. Self-reported visit frequencies relative to the previous year form nine response combinations, including changes in parallel and opposing directions. Personal resources, existing access and neighborhood conditions are associated with these responses (Wu et al., 2023)."
+  visual_caption_zh: "公园与步道访问频次的九种联合变化类型。两类绿地使用频次的同步变化与反向变化反映了居民利用替代性绿地的差异（Wu 等，2023）。"
+  visual_caption_en: "Nine joint patterns of change in park and trail visits. Parallel and opposing changes distinguish reductions in use from shifts between types of green space (Wu et al., 2023)."
   visual_alt_zh: "公园与步道各有减少、不变、增加三种响应，形成九类联合使用变化；个人资源、既有可达性与社区条件影响可选择的替代方案。"
   visual_alt_en: "A three-by-three matrix of less, unchanged and more park and trail visits; opposing responses show why green-space alternatives matter alongside access."
   thumbnail_alt_zh: "绿地公平不只关乎可达性，也关乎不同居民有哪些替代选择。"
   thumbnail_alt_en: "Green-space equity involves alternatives as well as access."
   summary_reviewed: true
-  contribution_zh: "绿色基础设施公平不只是离公园或步道有多近，还涉及居民能否调整使用方式、获得替代选择。本文联合分析疫情期间公园与步道访问频次的九类变化，发现两者可能相互补充，也可能一增一减。个人资源、既有可达性和社区条件与这些不同响应有关，因此把绿地使用简化成单一的增减尺度，会遗漏不平等的重要表现。"
-  contribution_en: "Green-infrastructure equity concerns alternatives as well as proximity. Jointly analyzing nine combinations of pandemic-era park and trail visit changes, the study identifies both complementary and opposing responses. These patterns are associated with personal resources, existing access and neighborhood conditions, showing why a single linear increase-or-decrease measure can miss important dimensions of inequality."
+  contribution_zh: "绿色基础设施的使用公平既涉及空间可达性，也涉及居民在不同类型绿地之间进行替代的能力。研究联合分析疫情期间公园与步道访问频次的变化，识别出与个体资源、既有可达性和社区条件相关的使用差异。"
+  contribution_en: "Equity in green infrastructure use depends on access to alternative spaces as well as proximity. Joint analysis of changes in park and trail visits during the pandemic identifies patterns associated with individual resources, prior accessibility and neighborhood conditions."
   highlights_zh:
-    - "公园与步道的使用变化不能合并成一个简单的增减指标；同时减少与转向另一类绿地，代表不同的处境。"
-    - "较富裕居民拥有更多替代选择；部分老年居民的使用减少，却没有通过增加另一类绿地访问来补偿。"
-    - "使用减少者所在社区的感染水平更高，但问卷没有直接识别需求增加、感染风险或使用变化之间的因果机制。"
+    - "以居民自报的上年访问频次为参照，将公园和步道的使用变化分别划分为增加、不变和减少，得到九种联合变化类型。"
+    - "经济条件较好的居民拥有更多替代选择。部分老年居民减少一类绿地的使用后，未相应增加另一类绿地的访问频次。"
+    - "访问频次下降的居民所在社区的报告感染水平相对较高。"
   highlights_en:
-    - "Joint reductions and shifts toward an alternative green space represent different situations, not positions on one simple ordinal scale."
-    - "Wealthier respondents have more alternatives; some older respondents report fewer visits without a compensating increase in another type of green space."
-    - "Respondents reporting fewer visits live in neighborhoods with higher infection levels; the survey does not causally identify demand, infection or behavioral responses."
+    - "Each respondent reported whether park and trail visits increased, remained stable or declined relative to the previous year. The two measures yield nine joint patterns of use."
+    - "More affluent residents had more alternatives. Some older residents reduced visits to one type of green space without a corresponding increase in visits to the other."
+    - "Respondents who reduced their visits lived in neighborhoods with comparatively high reported infection levels."
 2023-10-01-regional-drinking-water-pakistan:
   authors: "Wu, Y., & Wei, Y. D."
   doi: 10.1080/00330124.2023.2183414
@@ -412,23 +413,23 @@
   visual: /images/publications/water-inequality-spatial-concentration-2023-v2-reviewed.png
   thumbnail: /images/publications/water-inequality-spatial-concentration-2023-v2-reviewed.png
   visual_source: "Supplied publisher PDF, Wu and Wei (2023), source definitions p. 6, coverage comparisons pp. 9-12, discussion pp. 13-14 (including cover). Built-in image-generation tool; category and analytical-dimension diagrams, not empirical maps or numerical charts."
-  visual_caption_zh: "饮水供给的差距大小与空间集中是两个不同维度。巴基斯坦全人口地区比较中，改良水源覆盖比自来水覆盖的非空间不平等更低，空间集中却更强；改良水源包括自来水、手压泵和电动泵（Wu 与 Wei，2023）。"
-  visual_caption_en: "Inequality and spatial concentration capture different dimensions of water provision. In Pakistan's all-population district comparison, improved-source coverage has lower non-spatial inequality but stronger spatial concentration than tap-water coverage. Improved sources include taps, hand pumps and motor pumps (Wu & Wei, 2023)."
+  visual_caption_zh: "巴基斯坦的地区供水差距与空间集中程度。与自来水相比，改良水源的覆盖率在地区间差异较小，空间集中程度较高（Wu 与 Wei，2023）。"
+  visual_caption_en: "Regional disparities and spatial concentration of water coverage in Pakistan. Improved sources show smaller disparities and greater spatial concentration than piped water (Wu and Wei, 2023)."
   visual_alt_zh: "改良水源包含自来水和泵水；较低的地区覆盖差距仍可伴随更强的空间集中，覆盖率也不能证明水质安全或供应可靠。"
   visual_alt_en: "Tap water is nested within improved sources; lower across-district inequality coexists with stronger spatial concentration, and coverage alone does not establish safe, reliable water."
   thumbnail_alt_zh: "饮水供给的差距大小与空间集中并不等价。"
   thumbnail_alt_en: "Water-coverage inequality and spatial concentration are distinct."
   summary_reviewed: true
-  contribution_zh: "饮水覆盖的地区差距缩小，并不意味着空间排斥随之消失。本文将不平等、极化和空间集中结合起来，发现巴基斯坦改良水源覆盖的非空间差距小于自来水覆盖，空间集中却更强。自来水是改良水源的一部分，两种统计口径揭示了不同的区域格局及其相关条件，也说明规划判断不能只依赖一个覆盖率或不平等指标。"
-  contribution_en: "Smaller regional gaps in drinking-water coverage do not necessarily imply less spatial exclusion. Combining inequality, polarization and spatial concentration, the study finds lower non-spatial inequality but stronger spatial concentration for improved-water coverage than for tap-water coverage in Pakistan. Tap water is a subset of improved sources; the two measures reveal different regional patterns and associated conditions, showing why a single coverage or inequality indicator is insufficient."
+  contribution_zh: "饮用水覆盖率的地区差距与空间集中程度反映了供水不平等的不同维度。巴基斯坦改良水源覆盖率的地区差距小于自来水覆盖率的地区差距，但前者的空间集中程度更高。"
+  contribution_en: "Regional disparities in drinking water coverage and the spatial concentration of coverage capture distinct dimensions of inequality. In Pakistan, improved water sources show smaller regional disparities but greater spatial concentration than piped water."
   highlights_zh:
-    - "研究使用 2015 年水源调查覆盖的 112 个地区；改良水源包括自来水、手压泵和电动泵，不是与自来水互斥的另一类系统。"
-    - "自来水覆盖与自然环境的关联更明显，改良水源覆盖对人口条件更敏感；城乡模型的关联也有差异。"
-    - "较低的非空间不平等可以掩盖空间集聚与排斥；水质、可达性和持续供应仍需独立评估，不能由水源类别直接推定。"
+    - "研究基于 2015 年水源调查覆盖的 112 个地区。改良水源包括自来水、手压泵和电动泵等。"
+    - "自来水覆盖率与自然环境条件的关联较强，改良水源覆盖率与人口特征的关联较强。城乡模型的估计结果存在差异。"
+    - "相近的地区差距可能对应不同的空间集聚格局。供水服务评价还需区分水源覆盖、水质、取水便利性与供水连续性。"
   highlights_en:
-    - "The 2015 source survey covers 112 districts. Improved sources include tap water, hand pumps and motor pumps, rather than a mutually exclusive second system."
-    - "Tap-water coverage is more closely associated with environmental conditions; improved-water coverage is more sensitive to demographic conditions, with urban-rural differences."
-    - "Lower non-spatial inequality can conceal spatial clustering and exclusion. Quality, accessibility and availability need separate assessment, not inference from source category alone."
+    - "The analysis covers 112 districts surveyed in 2015. Improved sources include piped water, hand pumps and motorized pumps."
+    - "Piped water coverage is more closely associated with environmental conditions and improved source coverage with population characteristics. The estimates also differ between urban and rural models."
+    - "Similar levels of regional disparity can correspond to different spatial patterns. Assessments of water provision also need to distinguish source coverage from water quality, accessibility and continuity of supply."
 2023-11-01-urban-form-air-pollution-walking:
   authors: "Wei, Y. D., Wu, Y., Xiao, W., Garcia, I., & Wen, M."
   doi: 10.1016/j.jth.2023.101686
@@ -443,16 +444,16 @@
   thumbnail_alt_zh: "步行频次、时长及其空间位置可能给出不同的判断。"
   thumbnail_alt_en: "Walking frequency, duration and spatial position can yield different interpretations."
   summary_reviewed: true
-  contribution_zh: "步行活动多，并不意味着步行时间更长，也不能直接等同于更健康的环境。本文区分起点、终点与潜在路径，分别分析频次和时长，并控制空间效应。结果表明，紧凑用地对步行的关联会随指标和空间位置改变，污染较高的地方也可能出现频繁但较短的步行。研究把单一的步行性判断推进为对活动、空间情境与环境负担的联合分析。"
-  contribution_en: "More walking trips do not necessarily mean longer walks or a healthier environment. Separating origins, destinations and potential paths, the study models frequency and duration with spatial controls. Associations with compact land use vary by outcome and spatial position, while frequent but shorter walks can coincide with higher pollution indicators. The contribution is a joint analysis of activity, spatial context and environmental burden, rather than a single walkability measure."
+  contribution_zh: "步行频次与步行时长对建成环境和空气污染的响应存在差异。研究分别界定出行起点、终点与潜在路径的空间环境，比较不同空间位置的用地结构和颗粒物浓度与两类步行指标的关联。"
+  contribution_en: "Walking frequency and duration have distinct associations with the built environment and air pollution. Spatial models distinguish origins, destinations and potential routes to compare how land use and particulate matter concentrations relate to each measure of walking."
   highlights_zh:
     - "控制空间效应后，紧凑用地不再与更高频次显著相关，并与潜在路径的步行时长呈负关联。"
-    - "就业类型混合与起点、终点的频次和时长呈正关联；职住混合在这些模型中却呈负关联，不能把不同混合方式视作同一种机制。"
-    - "PM 的关联随频次、时长及空间位置而不同；污染估计不是个人剂量，模型也没有测量健康改善或识别因果效应。"
+    - "就业类型混合度与起点、终点的步行频次和时长均呈正相关，职住混合度与这些指标则呈负相关。"
+    - "起点的颗粒物浓度与步行频次呈正相关，与步行时长呈负相关。潜在路径的颗粒物浓度也与步行时长呈负相关。"
   highlights_en:
     - "After spatial controls, compact land use is not significantly associated with higher frequency and is negatively associated with potential-path walking duration."
-    - "Job-type mixture is positively associated with origin and destination frequency and duration, while housing-job mixture has negative associations in these models."
-    - "PM associations differ across frequency, duration and spatial position. Pollution estimates are not personal doses, and the models do not measure health improvements or causal effects."
+    - "A greater mix of employment types is positively associated with walking frequency and duration at origins and destinations. The mix of jobs and housing shows the opposite association."
+    - "Particulate matter concentrations at trip origins are positively associated with walking frequency and negatively associated with duration. Concentrations along potential routes are also negatively associated with walking duration."
 2023-12-01-vulnerable-populations-affordable-housing:
   authors: "Wei, Y. D., Wu, Y., Xiao, W., & Wu, X."
   doi: 10.1061/JUPDDM.UPENG-4271
@@ -467,16 +468,16 @@
   thumbnail_alt_zh: "住房需求与政策可及性并不自动匹配。"
   thumbnail_alt_en: "Housing need and policy access do not automatically align."
   summary_reviewed: true
-  contribution_zh: "保障性住房的难题不只是供应不足，也在于政策是否对接不同人群的居住偏好和申请能力。南京调查发现，新就业毕业生、外来务工人员与本地低收入家庭的需求不同，现有政策却存在明显错配；尤其是住房需求较强的外来务工人员，面临较多制度与行政障碍。本文还区分问题被报告的频率与其同满意度的关联，说明改善住房不能只处理最显眼的供给或区位问题。"
-  contribution_en: "Affordable-housing problems concern policy access and heterogeneous preferences as well as supply. The Nanjing survey identifies mismatches among graduates, migrant workers and local low-income families, particularly barriers facing migrants with strong housing needs. It also distinguishes how often a problem is reported from its association with dissatisfaction, showing why the most visible supply or location concern is not necessarily the most consequential barrier."
+  contribution_zh: "南京保障性住房的供需错配既表现为住房类型与居住偏好的差异，也表现为不同群体申请住房保障的能力差异。研究比较新就业毕业生、外来务工人员和本地低收入家庭，区分政策障碍的报告频率及其与居住满意度的关联。"
+  contribution_en: "In Nanjing, mismatches in affordable housing reflect both differences in housing preferences and unequal access to assistance. The study compares recent graduates entering employment, migrant workers and local low-income households, distinguishing how often residents report barriers from how strongly those barriers relate to satisfaction."
   highlights_zh:
-    - "研究以 2016 年调查和 2018 年追访为基础，最终分析 822 份有效样本，分别比较三类人群。"
-    - "政策信息不足、申请程序复杂和保障范围有限，与满意度的关联不能用房源数量或远近替代解释。"
-    - "外来务工人员的租赁需求与政策可及性存在错配；本文讨论的是调查时期的制度安排，不是对当前政策的判断。"
+    - "研究基于 2016 年调查和 2018 年追访，共分析 822 份有效样本。"
+    - "政策信息不足、申请程序复杂和保障范围有限均与居住满意度相关。居民最常报告的问题与满意度关联最强的问题并不完全一致。"
+    - "调查期间，外来务工人员的租赁住房需求较强，申请资格与行政程序限制了这一群体获得住房保障的机会。"
   highlights_en:
-    - "The 2016 survey and 2018 follow-up yield 822 validated observations for comparisons of three population groups."
-    - "Information, procedures and policy coverage matter to satisfaction; dwelling counts and remoteness do not capture these barriers."
-    - "Migrant rental needs and policy access are mismatched in the historical case, not a statement about current eligibility rules."
+    - "The analysis draws on 822 valid responses from a 2016 survey and a 2018 follow-up."
+    - "Limited policy information, complex application procedures and restricted coverage are associated with satisfaction. The most commonly reported problems differ from those most closely associated with dissatisfaction."
+    - "At the time of the survey, migrant workers reported substantial demand for rental housing but faced eligibility and administrative barriers to assistance."
 2024-01-01-urban-structure-housing-prices-amenity-nanjing:
   authors: "Liu, M., Wei, Y. D., & Wu, Y."
   doi: 10.1007/s12061-023-09536-9
@@ -491,14 +492,14 @@
   thumbnail_alt_zh: "设施的双重角色，不等于普遍一致的房价溢价。"
   thumbnail_alt_en: "Two amenity roles, not one universal price premium."
   summary_reviewed: true
-  contribution_zh: "设施不只是住房价格模型中的邻里属性，也是识别城市空间结构的线索。本文结合自组织映射与空间分区模型，发现住房属性的价格关联在不同空间分区中，方向和显著性会变化。其贡献是把设施的双重角色联系起来，避免把城市结构压缩成到中心的距离，也避免把设施理解为处处相同的价格溢价。"
-  contribution_en: "Amenities are both housing-model attributes and indicators of urban structure. Self-organizing maps and spatial-regime models reveal regime-dependent directions and significance, connecting these two roles beyond distance-to-center measures or a universal premium."
+  contribution_zh: "南京住房价格研究利用城市设施的空间分布识别城市内部结构，并估计各类设施与住房价格的关系。自组织映射与空间分区模型相结合，揭示了住房属性价格效应的空间异质性。"
+  contribution_en: "In Nanjing, the distribution of amenities helps identify urban structure and estimate local relationships between amenities and housing prices. Combining self-organizing maps with spatial regime models reveals spatial heterogeneity in the implicit prices of housing attributes."
   highlights_zh:
-    - "结合遥感与设施兴趣点数据识别空间情境，而不只依靠到中心的距离。"
-    - "住房属性的关联方向和显著性随空间分区变化，设施不能被赋予统一的价格效应。"
+    - "研究结合遥感影像和设施兴趣点数据，依据土地覆盖与设施分布特征识别城市内部的不同空间分区。"
+    - "同一住房属性的估计系数在不同空间分区中的方向和统计显著性存在差异。"
   highlights_en:
-    - "Remote sensing and POIs identify spatial context beyond center distance."
-    - "Hedonic associations vary by regime, rather than a uniform amenity effect."
+    - "Remote sensing and points of interest identify spatial regimes within the city on the basis of land cover and amenity distribution."
+    - "Coefficients for the same housing attribute vary in sign and statistical significance across spatial regimes."
 2024-02-01-producer-services-shanghai:
   authors: "Wei, Y. D., Xiao, W., & Wu, Y."
   doi: 10.1177/0308518X241245322
@@ -513,14 +514,14 @@
   thumbnail_alt_zh: "生产性服务业区位需要行业与地方情境的解释。"
   thumbnail_alt_en: "Producer-service location requires sector- and context-sensitive explanation."
   summary_reviewed: true
-  contribution_zh: "生产性服务业仍向城市中心集中，并不排斥郊区副中心同时成长。本文将城市结构、制度情境与行业差异结合起来，揭示上海不同服务业的区位关联并不一致，尤其是集聚对信息技术、研发与金融、房地产的关联方向相反。因此，中心化或郊区化不是非此即彼的选择，也不能用单一的区位理论解释所有行业。"
-  contribution_en: "Persistent core concentration can coexist with emerging suburban subcentres. Combining spatial structure, institutions and sectoral differences, the Shanghai study finds opposing agglomeration associations across service sectors; neither a binary centring/suburbanization choice nor one location theory is sufficient."
+  contribution_zh: "上海生产性服务业的中心集聚与郊区副中心发展同时存在。研究从都市区空间结构、制度环境和行业差异解释这一格局，比较产业集聚与不同类型服务业中心形成的关系。"
+  contribution_en: "Producer services in Shanghai remain concentrated in the urban core as suburban subcenters emerge. The study relates these patterns to metropolitan structure, institutional context and sectoral differences in the association between agglomeration and service center formation."
   highlights_zh:
     - "集聚与信息技术、研发中心形成呈正关联，与金融、房地产服务的集中呈负关联。"
-    - "公共交通与信息技术、研发服务的发展有关；行业差异是区位解释的一部分，而不是模型之外的例外。"
+    - "公共交通条件与信息技术及研发服务的空间分布密切相关。"
   highlights_en:
     - "Agglomeration associations are positive for IT/research centre emergence and negative for finance/real-estate concentration."
-    - "Transit is associated with IT/research development; sectoral differences belong within the explanation."
+    - "Public transport is closely associated with the spatial distribution of information technology and research and development services."
 2025-05-01-urban-park-equity-wuhan:
   authors: "Yang, Y., Wu, Y., & Jiao, H."
   doi: 10.3390/su17052255
@@ -528,23 +529,23 @@
   visual: /images/publications/park-supply-demand-matching-2025-v2-reviewed.png
   thumbnail: /images/publications/park-supply-demand-matching-2025-v2-reviewed.png
   visual_source: "Conceptual synthesis of Yang, Wu & Jiao (2025), publisher article sections 2.3 and 4-6, DOI 10.3390/su17052255. Built-in image-generation tool; plans are hypothetical, and 28.25% is a supply-demand classification of communities, not a survey response rate or intervention effect."
-  visual_caption_zh: "公园公平取决于供给与需求的匹配。供给结合容量、质量与可达性，需求结合人口年龄结构与开发情境；武汉 28.25% 的社区按相对供需等级被识别为需求未满足，中心城区较高的供给也可能跟不上需求（Yang 等，2025）。"
-  visual_caption_en: "Park equity depends on matching supply with demand. Capacity, quality and accessibility define supply; age composition and development context inform demand. Relative supply-demand grades classify 28.25% of Wuhan communities as having unmet demand, including shortfalls despite high central-area provision (Yang et al., 2025)."
+  visual_caption_zh: "武汉社区公园服务的供需匹配。按公园服务能力、质量、可达性与居民需求划分相对等级，28.25% 的社区需求等级高于供给等级（Yang 等，2025）。"
+  visual_caption_en: "Neighborhood supply and demand for park services in Wuhan. Demand ranked above supply in 28.25% of neighborhoods when provision was assessed by capacity, quality and accessibility (Yang et al., 2025)."
   visual_alt_en: "Park equity as matching quality-adjusted supply to age-sensitive demand. High central-area supply can still fall short of demand; underserved suburbs need context-specific responses. The Wuhan model classifies 28.25 percent of communities as having unmet demand. All plans are hypothetical."
   visual_alt_zh: "公园公平从资源数量转向质量调整后的服务供给与年龄敏感需求的匹配：中心城区高供给仍可能不够，服务不足的郊区需要因地制宜回应。武汉模型将28.25%的社区归为需求未满足，图中规划图均为假想示意。"
   thumbnail_alt_en: "Park equity depends on matching services to differentiated needs."
   thumbnail_alt_zh: "公园公平取决于服务供给是否匹配不同人群的需求。"
   summary_reviewed: true
-  contribution_en: "Park provision is not the same as park equity. By combining quality-adjusted service capacity and accessibility with age-sensitive demand, this study evaluates whether services match residents' needs. This explains why a well-supplied central area can still face a serious shortfall."
-  contribution_zh: "公园资源多，并不等于公园服务公平。本文按公园质量、服务能力和可达性衡量供给，同时考虑不同年龄群体的使用需求，把公平的判断从资源数量转向服务与需求的匹配。这解释了为什么供给充足的中心城区，仍可能存在明显的需求缺口。"
+  contribution_en: "A neighborhood analysis of park equity in Wuhan compares supply, measured through park quality, service capacity and accessibility, with age-specific demand. Relative supply and demand rankings identify service gaps even in central districts with substantial park provision."
+  contribution_zh: "武汉公园服务公平性研究以社区为单元，依据公园质量、服务能力与可达性评估供给，并根据人口年龄结构估计需求。供需等级比较显示，公园资源相对集中的中心城区仍有部分社区存在服务缺口。"
   highlights_en:
-    - "In the Wuhan case, 28.25% of communities are classified as having unmet park demand by relative supply-demand grades."
-    - "Central areas combine high supply with high demand; an apparently favorable resource distribution can conceal a service deficit."
-    - "The assessment supports different responses: upgrading existing parks in constrained central areas and addressing underserved suburban locations."
+    - "Demand for park services ranked above supply in 28.25% of Wuhan’s neighborhoods."
+    - "Central districts have both high provision and high demand. In some neighborhoods, service capacity falls short of relative demand."
+    - "The study recommends expanding the capacity of existing central parks and increasing provision in underserved suburbs."
   highlights_zh:
-    - "武汉案例中，28.25% 的社区按相对供需等级被识别为公园需求未满足。"
-    - "中心城区同时存在较高的供给和较高的需求，只看资源分布会掩盖服务不足。"
-    - "评估结果指向不同的改进方向：中心城区应侧重提升现有公园的服务能力，服务不足的郊区则应补充供给。"
+    - "武汉有 28.25% 的社区对公园服务的需求等级高于供给等级。"
+    - "中心城区的公园供给与居民需求均处于较高水平，部分社区的服务能力仍低于相对需求。"
+    - "研究建议中心城区优先改善现有公园的服务能力，在供给不足的郊区增加公园供给。"
 2025-06-01-park-use-covid-peri-urban:
   authors: "Wu, Y., Wei, Y. D., Liu, M., & García, I."
   doi: 10.1016/j.landurbplan.2024.105269
@@ -552,26 +553,30 @@
   visual: /images/publications/park-equity-experience-v5-reviewed.png
   thumbnail: /images/publications/park-equity-experience-v5-reviewed.png
   visual_source: "Conceptual synthesis of Wu et al. (2025), publisher PDF abstract and discussion/conclusions (pp. 1, 10-11). Built-in image-generation tool, web-readable revision on 2026-10-01. Streets and parks are illustrative, not measured Salt Lake City geography; comparisons do not encode causal effects."
-  visual_caption_zh: "公园公平需要对照客观可达性、居民感知与实际使用。盐湖城南部近郊客观可达性较差，评价却更乐观；西部近郊与中心城区可达性相近，居民的设施改善需求和使用体验仍有差异（Wu 等，2025）。"
-  visual_caption_en: "Park equity brings measured access, residents' perceptions and actual use together. Southern peri-urban Salt Lake City residents report more optimistic perceptions despite poorer access; western communities have access similar to the urban center but different infrastructure needs and use experiences (Wu et al., 2025)."
-  visual_alt_en: "Two park-equity comparisons: southern peri-urban residents report more optimistic perceptions despite poorer measured access; western residents have access similar to the center but greater infrastructure needs and use sensitive to perceived quality. Small illustrative park plans accompany each comparison."
-  visual_alt_zh: "公园公平的两组对照：南部近郊客观可达性较差，居民感知却更乐观；西部近郊与中心城区可达性相近，但设施改善需求更高，使用更易受质量观感影响。两组对照各配有公园规划示意。"
-  thumbnail_alt_en: "Resource measures can miss context-specific park disadvantage in peri-urban communities."
-  thumbnail_alt_zh: "只看公园资源指标，可能遗漏不同近郊社区的不利处境。"
+  visual_caption_zh: "盐湖城近郊的公园使用公平。南部近郊的空间可达性较低，居民对可达性的评价却相对较高。西部近郊与中心城区的空间可达性相近，但西部居民的公园使用变化与设施改善需求联系更为密切（Wu 等，2025）。"
+  visual_caption_en: "Equity in park use on Salt Lake City’s urban fringe. Southern residents perceived relatively good access despite low measured accessibility. In the west, access resembled that of the urban core, but changes in park use were more closely associated with the need for better amenities (Wu et al., 2025)."
+  visual_alt_en: "Two illustrated park plans contrast southern neighborhoods, where perceived access exceeded expectations based on distance, with western neighborhoods, where access resembled the urban core but infrastructure needs were greater and park use was more sensitive to perceived quality."
+  visual_alt_zh: "两幅公园平面示意图对比盐湖城南部与西部近郊。南部近郊居民距公园较远，感知可达性却相对较高。西部近郊与中心城区可达性相近，但基础设施改善需求更高，公园使用对感知质量更敏感。"
+  thumbnail_alt_en: "Measured access, perceived quality and park use in southern and western Salt Lake City."
+  thumbnail_alt_zh: "盐湖城南部与西部近郊的公园可达性、质量感知与使用差异。"
   wu_author_role: first
   authorship_source: "Publisher PDF, p. 1: Yangyi Wu is the first listed author; Yehua Dennis Wei is the corresponding author."
   summary_reviewed: true
-  contribution_zh: "公园公平不能只靠客观可达性和质量指标来判断。本文把资源评价、居民感知、改善需求与疫情期间的使用变化放在一起，在城区与近郊的对照中观察这些维度的差异。研究说明，空间指标反映的资源条件，与居民实际感受到、能够使用的公园服务并不总是一致，近郊社区的脆弱性也因此容易被低估。"
-  contribution_en: "Objective accessibility and quality measures alone cannot fully describe park equity. Comparing urban and peri-urban communities, the study connects resource assessments, residents' perceptions, improvement needs and pandemic-era changes in use. It shows why measured provision can diverge from experienced services, leaving peri-urban vulnerabilities insufficiently understood."
+  summary_source: "Wu et al. (2025), supplied publisher PDF, pp. 2–5 (research gaps, sampling, measures and model reference category), Tables 3–6 and 8–9 (Nei_Invest, Decrease and Increase), pp. 10–11 (discussion and conclusion)."
+  contribution_zh: "研究区分公园资源的分配公平与居民的使用公平，构建了比较中心城区与近郊社区的多维分析框架。公园分布与设施质量反映居民可获得的资源，居民感知和改善需求反映这些资源与日常需要的契合程度。研究进一步比较各区居民的改善需求与到访频率变化之间的关系，揭示了全市平均水平难以反映的近郊社区脆弱性。"
+  contribution_en: "The study distinguishes equity in park provision from equity in park use. Its comparative framework pairs measures of access and park quality with residents’ perceptions and priorities for improvement. Examining how these priorities relate to changes in visits across urban and peri-urban areas reveals vulnerabilities that citywide estimates can obscure."
   highlights_zh:
-    - "在盐湖城案例中，南部近郊居民对可达性的评价，比传统空间指标所显示的更乐观。"
-    - "中心城区与西部近郊的客观可达性相近，但居民感知不同；公园质量也呈现明显的东西差异。"
-    - "西部社区对基础设施改善的需求更高，疫情期间的公园使用也更容易受质量观感问题影响。"
+    - "研究团队实地评估了盐湖城东、西两侧各 10 座公园，发现东部公园的设施配置整体优于西部。居民调查按居住地将 1,786 份有效问卷分为中心城区、西部近郊和南部近郊三组。"
+    - "南部近郊居民距最近公园的平均距离约为 571 米，西部近郊约为 350 米。两地将公园视为方便到达的户外活动场所的受访者比例却十分接近，分别为 85.52% 和 84.59%。"
+    - "西部近郊与中心城区受访者对增加社区公共空间及设施投入的支持率分别为 44.36% 和 45.88%。以到访频率不变为参照，多项 Logit 模型显示，这一诉求与疫情期间到访频率下降的关联在全市和中心城区均为负，在西部近郊则为正。"
+    - "在西部近郊，这一诉求与到访频率上升也呈正相关。分别估计到访增加与减少的可能性，揭示了持相同改善诉求的居民在使用行为上的分化。"
   highlights_en:
-    - "In Salt Lake City, southern peri-urban residents perceive accessibility more positively than conventional spatial measures suggest."
-    - "Urban-center and western peri-urban communities have similar objective accessibility but different perceptions; park quality also shows a marked east-west divide."
-    - "Western communities report greater needs for basic infrastructure improvements, and their pandemic-era park use is more vulnerable to perceived quality problems."
+    - "Field audits of 10 parks on each side of Salt Lake City found better amenities overall in the east than in the west. The analysis groups 1,786 valid survey responses by residence in the urban core or in the western or southern peri-urban areas."
+    - "The nearest park was about 571 meters away on average in the south and 350 meters in the west. Yet similar shares of residents identified parks as accessible places for outdoor activity, at 85.52% and 84.59%, respectively."
+    - "Support for investment in neighborhood public spaces and amenities was similar in the west (44.36%) and the urban core (45.88%). In multinomial logit models with unchanged visit frequency as the reference, support was negatively associated with fewer visits during the pandemic citywide and in the core, but positively associated with fewer visits in the west."
+    - "In the west, support for neighborhood investment was also positively associated with more frequent visits. Modeling increases and decreases separately reveals divergent responses among residents who shared the same priority."
 2025-07-01-multi-scale-geographic-environmental-monitoring:
+  summary_kind: editorial
   authors: "Wang, J., Wu, Y., Zhang, Y., Lizaga, I., & Zhang, Z."
   doi: 10.3390/land14051059
   visual_reviewed: true
@@ -586,16 +591,16 @@
   thumbnail_alt_zh: "多源观测需要尺度兼容、动态模型与不确定性评估，才能支持跨尺度理解。"
   summary_reviewed: true
   summary_source: "Publisher editorial, sections 1-3.5, https://www.mdpi.com/2073-445X/14/5/1059. No new validation dataset or monitoring performance experiment."
-  contribution_zh: "这篇社论综合44篇专题论文，把多尺度环境监测的关键问题从观测数据的增加，推进到不同尺度的过程如何相互联系。文章强调，多源数据融合需要同时处理尺度兼容性、动态耦合和误差传播，不能把更高分辨率等同于对地理环境的更完整理解。这是对未来理论、技术与应用研究的议程梳理，而非已经验证的监测体系。"
-  contribution_en: "This editorial synthesizes 44 topic papers and shifts attention from acquiring more observations to understanding how environmental processes interact across scales. Multi-source integration requires scale compatibility, dynamic coupling and explicit treatment of error propagation; finer resolution alone does not ensure more complete geographic understanding. The contribution is a research agenda for theory, technology and applications, not a validated monitoring system."
+  contribution_zh: "这篇社论综合 44 篇专题论文，梳理多尺度环境监测中的尺度兼容、过程耦合与误差传播问题。文章以自然过程和人类活动的跨尺度联系为主线，提出多源观测、模型开发与决策支持的研究重点。"
+  contribution_en: "This editorial synthesizes 44 papers on multiscale environmental monitoring. It identifies scale compatibility, interactions among processes and error propagation as central challenges in linking observations of natural processes and human activities across scales."
   highlights_zh:
     - "提出动态跨尺度模型与统一分类框架，以连接较大范围的格局与地方过程，回应自然要素和人类活动的尺度不兼容问题。"
-    - "空天地协同观测和尺度转换需要同步处理校准、误差来源与不确定性，不能只追求更密集的数据或更细的像元。"
-    - "五项未来重点涵盖理论建模、协同感知、决策支持、不确定性与验证、跨学科开放研究；相关性能和治理成效仍需具体研究检验。"
+    - "空天地协同观测与尺度转换涉及观测校准、误差来源识别和不确定性评估。"
+    - "社论提出五项研究重点：跨尺度理论与建模、协同感知、决策支持、不确定性分析与验证，以及跨学科开放研究。"
   highlights_en:
     - "Dynamic cross-scale models and compatible classification frameworks are proposed to connect broad patterns with local processes and align natural and human dimensions."
-    - "Space-air-ground sensing and scale conversion require calibration, error attribution and uncertainty assessment alongside denser observations or finer pixels."
-    - "Five future priorities cover theory, collaborative sensing, decision support, uncertainty and validation, and open interdisciplinary research; performance and governance benefits require empirical testing."
+    - "Combining spaceborne, airborne and ground observations across scales requires calibration, identification of error sources and uncertainty assessment."
+    - "The editorial identifies five priorities: cross-scale theory and modeling, integrated sensing, decision support, uncertainty analysis and validation, and open interdisciplinary research."
 2025-08-01-urban-expansion-vegetation-growth:
   authors: "Liu, M., Luo, Q., Huang, R., Wu, Y., & Zhou, J."
   doi: 10.1016/j.landusepol.2025.107541
@@ -611,16 +616,16 @@
   thumbnail_alt_zh: "植被响应阈值随时间和气候情境变化，直接损失与间接响应需要区分。"
   summary_reviewed: true
   summary_source: "Publisher abstract, highlights and introduction at https://www.sciencedirect.com/science/article/abs/pii/S0264837725000754. No full-PDF fitted curves or numerical threshold reconstruction."
-  contribution_zh: "本文把城市扩张与植被增长的关系，从某一时点的城乡梯度对照扩展到扩张强度、植被指数与时间共同构成的动态框架。其关键贡献是识别间接影响的两类阈值及其气候依赖性，说明不同地区、不同阶段不能套用同一个判断标准。土地管理因此需要区分植被用地转换的直接损失，与剩余植被增长增强或减弱的间接响应，而不是把城市增绿等同于生态损失已经得到补偿。"
-  contribution_en: "The study extends a snapshot comparison along urban-rural gradients into a dynamic framework linking expansion intensity, vegetation index and time. Its contribution is identifying two indirect-response threshold dimensions and their climate dependence. Land management must distinguish direct vegetation loss through conversion from enhancement or weakening of remaining vegetation, rather than assuming indirect greening compensates for conversion losses."
+  contribution_zh: "城市扩张对植被的影响包括土地转换导致的直接损失，以及剩余植被生长变化产生的间接效应。研究结合扩张强度、植被指数与时间变化，识别间接效应的两类动态阈值及其在不同气候区的差异。"
+  contribution_en: "Urban expansion directly reduces vegetation through land conversion and indirectly affects the growth of remaining vegetation. The study tracks expansion intensity and vegetation indices over time to identify two dynamic thresholds in the indirect response and compare them across climatic zones."
   highlights_zh:
-    - "研究分析19个城市群的2000-2021年变化，将扩张强度、植被指数与时间共同用于解释动态响应。"
-    - "两类阈值具有气候差异：湿润区的扩张强度阈值较高，半干旱区的植被指数阈值较低；并非一个阈值适用于所有地区。"
-    - "出版方摘要报告，人类活动对阈值变化的解释贡献高于气候变化。分区管理框架是政策建议，不是经过实验验证的恢复成效。"
+    - "研究比较 19 个城市群在 2000 至 2021 年间的城市扩张强度与植被生长变化。"
+    - "湿润区的扩张强度阈值相对较高，半干旱区的植被指数阈值相对较低。"
+    - "在人类活动和气候变化两类因素中，人类活动对阈值变化的相对解释贡献更高。"
   highlights_en:
-    - "The analysis covers 19 urban agglomerations in 2000-2021, combining expansion intensity, vegetation index and time."
-    - "UEI thresholds are higher in humid zones and VI thresholds lower in semi-arid zones; a uniform threshold is inappropriate."
-    - "The publisher abstract reports greater contributions from human activities than climate change to threshold variation. Zoning strategies are recommendations, not experimentally validated restoration outcomes."
+    - "The analysis compares urban expansion intensity and vegetation growth in 19 urban agglomerations from 2000 to 2021."
+    - "Expansion intensity thresholds are higher in humid regions, while vegetation index thresholds are lower in semi-arid regions."
+    - "Human activities account for a larger share of variation in the thresholds than climate change."
 2025-09-01-neighborhood-amenity-housing-prices-urban-china:
   authors: "Qu, Z., Wu, Y., & Liu, M."
   doi: 10.1007/s12061-025-09667-1
@@ -635,16 +640,16 @@
   thumbnail_alt_en: "Amenity value depends on quantity, quality, functional mix and spatial arrangement, not proximity alone."
   thumbnail_alt_zh: "设施的价值取决于数量、质量、功能混合与空间组织，不能只看距离。"
   summary_reviewed: true
-  contribution_zh: "本文对社区设施价值的解释，从距离和数量扩展到设施的组合方式：用数量和质量刻画可达性，用功能混合和空间组织刻画活动条件。这一框架把「能接近哪些设施」和「设施如何共同支撑日常活动」放在一起考虑，说明同样的设施供给，在不同组合和城市情境下可能对应不同的住房价值。"
-  contribution_en: "The study extends the explanation of amenity value beyond proximity and counts to the configuration of neighborhood resources. Quantity and quality describe accessibility, while functional mix and spatial arrangement describe activity conditions. The framework links which amenities are available with how they jointly support daily activities, helping explain why similar provision can have different housing-value associations across configurations and urban contexts."
+  contribution_zh: "社区设施的住房价值与设施可达性及其支持日常活动的方式有关。武汉的研究以设施数量和质量描述可达性，以功能混合和空间组织描述活动条件，分析四类特征与住房价格之间的非线性关系。"
+  contribution_en: "The value of neighborhood amenities in housing markets reflects both access to services and the activities their spatial arrangement supports. In Wuhan, the study characterizes access through quantity and quality and activity patterns through functional mix and spatial arrangement."
   highlights_zh:
     - "武汉案例结合线性回归与 XGBoost-SHAP，分析数量、质量、功能混合和空间组织四类特征。"
-    - "私人服务的房价关联更依赖质量，基本服务则数量与质量都重要，因此不宜用统一的设施评价标准。"
-    - "模型识别出非线性与阈值关系，提示中心区、郊区与外围地区的偏好存在差异；由于是横截面数据，不能据此推断因果关系。"
+    - "私人服务设施的质量与住房价格的关联强于数量。基本服务设施的数量与质量均有较强的解释力。"
+    - "横截面模型识别出设施特征与房价之间的阈值关系，且这种关系在中心城区、郊区和外围地区有所不同。"
   highlights_en:
     - "The Wuhan case combines linear regression and XGBoost-SHAP to examine quantity, quality, functional mix and spatial arrangement."
-    - "Private services rely more on quality in their housing-price associations, while both quantity and quality matter for essential services."
-    - "Nonlinear and threshold patterns suggest different preferences across central, suburban and peripheral contexts. Cross-sectional evidence does not establish causality."
+    - "For private services, quality has a stronger association with housing prices than quantity. For essential services, both quantity and quality help explain prices."
+    - "Cross-sectional models identify threshold relationships between amenity attributes and prices that vary across central, suburban and peripheral areas."
 2025-10-01-urban-amenities-knowledge-intensive-industry-locations:
   authors: "Teng, Y., Wu, Y., & Liu, M."
   doi: 10.1016/j.apgeog.2025.103659
@@ -661,16 +666,16 @@
   wu_author_role: co_corresponding
   authorship_source: "Publisher PDF, p. 1: Yangyi Wu (*) and Meitong Liu (**) are both explicitly identified as corresponding authors."
   summary_reviewed: true
-  contribution_zh: "本文用多尺度框架解释城市设施与知识密集型产业区位之间的关系。都市区尺度的设施分布决定各城市板块的潜在竞争优势，地方尺度的设施供给与多样性则通过地方营造形成具体区位的吸引力。研究把地方营造从环境品质和社会生活的讨论，延伸到对产业集聚的解释，并强调它的作用取决于所在城市板块的功能与条件。"
-  contribution_en: "The study develops a multi-scalar framework linking urban amenities to knowledge-intensive industry location. Metropolitan amenity patterns establish potential competitive advantages across urban sectors, while local provision and diversity contribute to place-based attractiveness. It extends placemaking beyond environmental quality and social life to the explanation of industrial agglomeration, with effects dependent on each sector's functions and conditions."
+  contribution_zh: "知识密集型产业的区位优势具有嵌套的空间尺度。研究将都市区资源可达性与地方营造联系起来，区分城市内部不同片区的潜在竞争优势，以及设施供给和多样性对具体区位吸引力的作用。"
+  contribution_en: "Locational advantages in knowledge-intensive industries operate at nested spatial scales. The study links access to metropolitan resources with placemaking, distinguishing the potential competitive advantages of urban districts from the attractiveness of individual sites associated with local amenity provision and diversity."
   highlights_zh:
-    - "以武汉汽车产业为案例，区分都市区的板块优势与地方的区位吸引力，不把城市内部视为均质空间。"
-    - "地方设施的多样性与产业集聚相关；就供给水平而言，基础设施和公共服务比消费型设施更受重视。"
-    - "中心城区与外围地区的设施需求不同，地方营造应当与该板块的功能和目标产业相匹配，而不是套用统一的建设模式。"
+    - "以武汉汽车产业为例，研究分别描述都市区的资源分布与企业周边的设施组合。"
+    - "地方设施多样性与汽车产业集聚密切相关。在设施供给水平方面，基础设施和公共服务与产业集聚的关联强于消费型设施。"
+    - "中心城区与外围地区的区位条件存在差异。研究据此提出，产业空间规划应结合片区功能与目标产业的设施需求。"
   highlights_en:
-    - "The Wuhan automotive-industry case distinguishes metropolitan sectoral advantages from local attractiveness rather than treating intra-urban space as homogeneous."
-    - "Local amenity diversity is associated with industrial clustering; high provision is especially valued for infrastructure and public services rather than consumer amenities."
-    - "Central and peripheral areas have different amenity needs. Placemaking should fit the functions of each urban sector and the requirements of its target industries."
+    - "The Wuhan automotive industry case distinguishes the distribution of metropolitan resources from the mix of amenities near individual firms."
+    - "Local amenity diversity is closely associated with the clustering of automotive firms. Infrastructure and public service provision have stronger associations with clustering than consumer amenities."
+    - "Locational conditions differ between central and peripheral areas. The study recommends tailoring local amenities to district functions and the needs of target industries."
 2025-11-01-institutions-urban-space-residential-markets-shanghai:
   authors: "Wei, Y. D., Wu, Y., & Li, H."
   doi: 10.1080/07352166.2023.2285465
@@ -678,48 +683,50 @@
   visual: /images/publications/housing-tenure-institutional-reviewed.png
   thumbnail: /images/publications/housing-tenure-institutional-reviewed.png
   visual_source: "Retained conceptual synthesis of Wei, Wu & Li, Journal of Urban Affairs, DOI 10.1080/07352166.2023.2285465. Supplied publisher PDF pp. 2, 16-19 rechecked; online and issue years are distinct. Connectors express shared conceptual context, not coefficient magnitude or causal identification."
-  visual_caption_zh: "住房占有方式对应不同的机会与约束。上海租售市场比较显示，买方相对更重视服务设施，租方相对更重视就业机会；全球化、制度与城市空间共同构成理解这种分化的背景（Wei 等，2025）。"
-  visual_caption_en: "Housing tenure differentiates opportunities and constraints. Shanghai's rent-sale comparison finds relatively greater emphasis on service amenities among buyers and employment among renters, within a shared context of globalization, institutions and urban space (Wei et al., 2025)."
-  visual_alt_en: "Within a shared global, institutional and urban context, buyers place greater emphasis on service amenities and renters on job opportunities. The comparison treats tenure as a dimension of urban inequality, not as an absolute division of preferences."
-  visual_alt_zh: "在同样的全球化、制度与城市空间背景下，买方更看重服务设施，租方更看重就业机会。这项租售比较把住房占有方式视为城市不平等的一个维度，而不是把两类人群的偏好截然分开。"
-  thumbnail_alt_en: "One city, two housing markets: tenure differentiates urban opportunities."
-  thumbnail_alt_zh: "同一座城市里，租与售是两个不同的市场：住房占有方式与城市机会差异相关。"
+  visual_caption_zh: "上海住房租售市场的区位差异。就业机会与租金的关联相对较强，服务设施与售价的关联相对较强（Wei 等，2025）。"
+  visual_caption_en: "Location in Shanghai’s housing markets. Employment opportunities are more closely associated with rents and service amenities with sale prices (Wei et al., 2025)."
+  visual_alt_en: "Comparison of Shanghai’s rental and sales markets in the context of globalization, housing institutions and urban structure. Employment opportunities are more closely associated with rents and service amenities with sale prices."
+  visual_alt_zh: "上海租售市场比较框架。全球化、住房制度与都市区空间结构构成共同背景，就业机会与租金的关联相对较强，服务设施与售价的关联相对较强。"
+  thumbnail_alt_en: "Housing tenure and access to urban opportunities in Shanghai."
+  thumbnail_alt_zh: "上海住房租售市场与城市资源获取的差异。"
   summary_reviewed: true
-  contribution_zh: "本文把住房的租赁与销售放在同一分析框架下，把房价的解释从住宅属性和区位扩展到全球化、制度与都市区空间结构。研究指出，买方和租方面对的机会与约束并不相同，住房占有方式由此成为理解城市不平等与居住分异的一个重要维度；租金和售价不能用同一套住房市场假设来解释。"
-  contribution_en: "By comparing housing sales and rents within one framework, the study extends price explanations beyond dwelling attributes and location to globalization, institutions and metropolitan spatial structure. Buyers and renters face different opportunities and constraints, making tenure an important dimension of urban inequality and residential segregation rather than treating the housing market as uniform."
+  contribution_zh: "上海住房租售市场的比较研究将住房占有方式与城市资源获取联系起来。研究从全球化、住房制度和都市区空间结构三个方面，解释同一区位条件在租金与售价中体现的价值差异及其与居住分异的关系。"
+  contribution_en: "A comparison of Shanghai’s rental and sales markets links housing tenure to access to urban resources. The study examines how globalization, housing institutions and metropolitan structure help explain differences in the capitalization of location in rents and sale prices and their implications for residential segregation."
   highlights_zh:
-    - "上海案例中，租方更看重就业机会，买方更看重服务设施；这并不意味着哪一群人只关心单一因素。"
-    - "在制度与全球化背景下，就业和优质服务向中心城区的集中，与租售群体的空间差异相关，郊区则显得相对更包容。"
-    - "这一比较框架同时关涉全球、都市区和地方三个层面的背景；作者也指出，代理变量和定量数据不足以完整解释全球化与社会排斥的过程。"
+    - "就业机会与租金的关联相对较强，服务设施与售价的关联相对较强。这一结果表明，租购群体的区位偏好可能存在差异。"
+    - "高端就业机会与优质服务向中心城区集聚，租购群体的空间分化在中心城区较为突出。"
+    - "郊区租购群体对城市设施的区位偏好更为相近。研究将这一现象与郊区居民社会经济特征的相似性联系起来。"
   highlights_en:
-    - "In Shanghai, renters place relatively greater emphasis on employment opportunities and buyers on service amenities; neither group is assumed to have exclusive preferences."
-    - "Institutional and globalizing contexts help explain the concentration of opportunities and services in central areas and unequal residential outcomes; suburbs appear relatively more inclusive."
-    - "The framework connects global, metropolitan and local contexts. Proxy variables and quantitative data do not fully capture globalization or the processes of social exclusion."
+    - "Employment opportunities are more closely associated with rents, while service amenities are more closely associated with sale prices. These patterns suggest differences in locational preferences between renters and buyers."
+    - "High-end jobs and services concentrate in central districts, where spatial differences between the rental and sales markets are particularly pronounced."
+    - "In suburban neighborhoods, renters and buyers show more similar amenity preferences. The authors suggest that this pattern may reflect similarities in their socioeconomic profiles."
 2025-12-01-polycentric-urban-development-china:
+  summary_kind: review
   authors: "Wei, Y. D., Xiao, W., & Wu, Y."
   doi: 10.1007/s11769-025-1516-3
   visual_reviewed: true
   visual: /images/publications/polycentric-cartographic-reviewed.png
   thumbnail: /images/publications/polycentric-cartographic-reviewed.png
   visual_source: "Retained conceptual synthesis of Wei, Xiao & Wu (2025), Chinese Geographical Science, supplied publisher PDF pp. 1-2 and 9-10. Five hypothetical centers illustrate morphology versus function; point counts, line widths and arrangements do not encode measured Chinese city data."
-  visual_caption_zh: "多中心的空间形态与功能联系需要分别理解。人口或就业形成多个集聚中心，日常联系仍可能依赖同一核心；判断多中心发展的表现，需要结合尺度、测度和制度背景（Wei 等，2025）。"
-  visual_caption_en: "Polycentric morphology and functional links require separate attention. Several population or employment centers can still depend on one functional hub; assessments of polycentric development depend on scale, measurement and institutional context (Wei et al., 2025)."
+  visual_caption_zh: "多中心性的形态与功能测度。人口和就业的分布用于识别集聚中心，中心间的流动用于刻画功能联系（Wei 等，2025）。"
+  visual_caption_en: "Morphological and functional measures of polycentricity. Population and employment concentrations identify centers, while flows among them describe functional linkages (Wei et al., 2025)."
   visual_alt_en: "The same five schematic urban centers illustrate the distinction between morphological concentration and functional connectivity. Several physical centers can coexist with dependence on a dominant network center; scale, measurement and institutions matter."
   visual_alt_zh: "用同一组五个示意中心对照形态上的集聚与功能上的联系：多个空间中心可能仍然依赖同一个网络核心。理解多中心发展，需要区分尺度、测度和制度背景。"
   thumbnail_alt_en: "Multiple physical centers do not necessarily form a balanced functional network."
   thumbnail_alt_zh: "多个空间中心不一定构成均衡的功能网络。"
   summary_reviewed: true
-  contribution_zh: "这篇综述把多中心发展从一种规划形态目标，转为需要区分尺度、测度和形成机制的研究问题。人口或就业在空间上的集聚，与城市之间、中心之间的功能联系并不是一回事。因此，既不能只凭中心数量判断多中心程度，也不能预设多中心必然带来效率、公平或环境改善。"
-  contribution_en: "This review treats polycentric development not simply as a desired spatial form but as a question of scale, measurement and underlying mechanisms. Spatial concentrations of population or employment are distinct from functional links between centers. Counting centers alone cannot establish the degree of polycentricity or guarantee efficiency, equity or environmental benefits."
+  contribution_zh: "这篇综述区分中国城市多中心发展的形态与功能两个维度。人口和就业的空间集聚反映中心的规模与分布，跨中心的流动网络反映功能联系。分析尺度、中心识别方法与制度环境共同影响多中心性的测度及其规划评价。"
+  contribution_en: "This review distinguishes the morphological and functional dimensions of polycentric development in China. Population and employment concentrations characterize the size and distribution of centers, while flows between centers capture functional relationships. Spatial scale, center identification and institutional context shape how polycentricity is assessed."
   highlights_zh:
     - "已有研究显示，中国不少城市区域仍有较强的单中心特征，同时又在形成新的次中心；形态指标与功能指标识别出的中心并不总是一致。"
     - "多中心发展的形成机制因城市和尺度而异，经济、制度和交通因素共同起作用，其中中央与地方政府的作用尤其重要。"
-    - "文章是对已有文献的综合，并未提供新的全国实测地图；疫情之后多中心结构与韧性之间的长期关系，仍有待检验。"
+    - "多中心结构与效率、公平及环境绩效之间的关系因尺度和指标而异。多中心发展与城市韧性的长期关系仍有待研究。"
   highlights_en:
     - "The reviewed evidence describes many Chinese urban regions as strongly monocentric with emerging subcenters; centers identified through morphological and functional metrics do not always coincide."
     - "Economic, institutional and transportation mechanisms differ across cities and scales, with a significant role for the state."
-    - "This is a literature synthesis, not a new nationwide mapped dataset. Long-term relationships between post-pandemic polycentricity and resilience remain open to investigation."
+    - "The relationship of polycentricity to efficiency, equity and environmental performance varies with the scale and measures used. Its long-term association with urban resilience remains an area for further research."
 2026-01-01-urban-sprawl:
+  summary_kind: entry
   authors: "Wu, Y."
   doi: 10.1007/978-3-031-92524-5_211
   visual_reviewed: true
@@ -734,16 +741,16 @@
   thumbnail_alt_zh: "城市蔓延是具有多项特征的空间格局，不能只看向外增长。"
   summary_reviewed: true
   summary_source: "Publisher public Definition section only, https://link.springer.com/rwe/10.1007/978-3-031-92524-5_211. The full subscription entry was not available."
-  contribution_zh: "这篇百科词条梳理城市蔓延的概念。已核实的公开定义强调，蔓延不仅是城市边界向外增长，更是一种涉及开发密度、用地功能、交通依赖和建设连续性的空间格局。它帮助读者区分城市增长与蔓延，但不应被当作一项新的实证研究或经过验证的治理方案。"
-  contribution_en: "This encyclopedia entry explains urban sprawl as a spatial pattern involving development density, land-use separation, vehicle reliance and discontinuous building. The verified public definition distinguishes the concept from outward growth alone. This is conceptual reference material, not a new empirical study or a validated governance intervention."
+  contribution_zh: "城市蔓延指低密度、功能分离、汽车依赖和开发不连续等特征相互联系的城市发展形态。该词条从土地开发、功能布局和交通组织三个方面界定这一概念。"
+  contribution_en: "Urban sprawl is a pattern of urban development characterized by low density, separated land uses, dependence on cars and discontinuous development. The encyclopedia entry defines the concept in terms of land development, spatial organization and travel."
   highlights_zh:
-    - "公开定义描述了低密度、功能分离、汽车依赖与跳跃式开发等特征，不宜仅凭建设面积扩大判断蔓延。"
-    - "住宅、就业与服务的空间分离，是理解蔓延格局的重要部分；图中的道路联系为示意，不是交通量数据。"
-    - "当前介绍和图片限于出版方可公开读取的定义部分；假想规划对照不代表具体城市，也不表示规划干预的成效。"
+    - "开发密度反映城市建设用地的利用强度，空间连续性反映新增开发与既有建成区的关系。"
+    - "住宅、就业和服务设施在空间上的分离与日常出行对汽车的依赖密切相关。"
+    - "跳跃式开发指新建片区与既有建成区之间保留未开发地块，形成不连续的城市空间格局。"
   highlights_en:
-    - "The public definition links sprawl with sparse development, separated uses, vehicle dependence and leapfrog building, rather than expansion alone."
-    - "Housing, employment and service separation help explain the pattern; illustrated roads do not represent measured traffic volumes."
-    - "This overview is limited to the publicly readable definition. Hypothetical plans do not depict actual cities or intervention outcomes."
+    - "Development density characterizes the intensity of land use, while spatial continuity describes the relationship between new development and existing built-up areas."
+    - "Spatial separation of homes, jobs and services is closely linked to reliance on cars for daily travel."
+    - "Leapfrog development occurs when undeveloped land separates new construction from existing built-up areas, creating a discontinuous urban pattern."
 2026-12-01-urban-form-politico-economic-transition-greater-bay-area:
   authors: "Wang, S., Wu, Y., & Zhang, X."
   doi: 10.1016/j.landusepol.2026.108280
@@ -751,20 +758,20 @@
   authorship_source: "Wang et al. (2026), published article, p. 1: Yangyi Wu and Xianchun Zhang are marked as corresponding authors. DOI: 10.1016/j.landusepol.2026.108280."
   summary_reviewed: true
   summary_source: "Wang et al. (2026), supplied published PDF, pp. 3-13: conceptual framework, methods, results, discussion and conclusions."
-  contribution_zh: "本文将区域化理解为地方政府权力与资本配置在区域尺度上的重组，把分权化、市场化、全球化的“三重过程”拓展为“四重过程”，解释城市形态如何在竞争与协作并存的制度环境中演化。大湾区证据表明，区域协作能够增强斑块连通性和土地利用多样性，但仍受地方政府以土地驱动增长的逻辑约束；空间重组由产业、交通基础设施与房地产共同推动，而非只由房地产开发解释。"
-  contribution_en: "The study conceptualizes regionalization as a rescaling of state power and capital allocation, extending decentralization, marketization and globalization into a quadruple-process framework. It explains urban form through the changing relations between local governments, capital and intercity cooperation. Evidence from the Greater Bay Area shows that cooperation can improve patch connectivity and land-use diversity without fundamentally displacing land-driven local growth. Urban restructuring operates through a compound growth model involving industry, transport infrastructure and real estate, rather than property development alone."
+  contribution_zh: "研究在分权化、市场化与全球化的“三重过程”框架基础上，引入区域化，提出解释城市形态演变的“四重过程”框架。区域化既是对城市间竞争所致区域失衡的回应，也通过权力与资本的尺度重组改变地方政府配置土地和吸引投资的策略。粤港澳大湾区的案例揭示了跨城协作与地方竞争共同塑造城市形态的机制。"
+  contribution_en: "The study develops a quadruple-process framework for explaining changes in urban form by adding regionalization to the triple-process framework of decentralization, marketization and globalization. Regionalization responds to imbalances arising from intercity competition and, in turn, reshapes local land and investment strategies through the rescaling of power and capital. The Guangdong–Hong Kong–Macao Greater Bay Area illustrates how cooperation and competition jointly shape urban form."
   highlights_zh:
-    - "区域化并非独立于其他转型过程的外部因素：它回应城市竞争产生的区域失衡，也反过来调整地方政府的行为和资本的区位选择。"
-    - "区域协作与更高的斑块连通性、土地利用多样性相关，同时也与更高的斑块密度相关。连通与破碎化可以并存，不能把跨城协作等同于紧凑发展。"
-    - "机制分析区分了产业投资的调节作用，以及基础设施和房地产的中介路径。不同部门可能放大或抵消同一转型过程的形态效应。"
-    - "核心与外围城市的反应因形态指标而异。区域协作下，集聚度、形状复杂性和连通性的响应存在差异，但扩张规模、斑块密度与土地利用多样性的响应差异未达到统计显著。"
-    - "研究覆盖大湾区 11 座城市的 2010-2019 年，以 30 米土地覆盖数据构建六维形态指标，结合双向固定效应、调节分析与 PLS-SEM。投资机制分析因统计口径不同仅使用内地 9 市；这些模型不应被解读为政策实验意义上的因果识别。"
+    - "研究基于 2010 至 2019 年大湾区 11 个城市的面板数据，利用 30 米分辨率的土地覆盖数据测算六项城市形态指标，采用双向固定效应模型估计各项转型过程与城市形态的关系。"
+    - "区域协作程度与用地斑块连通性、土地利用多样性及斑块密度均呈正相关。城市用地的连通性与破碎化因而可能同时增强。"
+    - "区域协作与用地集聚度、形状复杂性和连通性的关联因城市所处的核心或外围区位而异。对于扩张规模、斑块密度与土地利用多样性，这种区位差异在统计上不显著。"
+    - "受投资统计口径差异的限制，投资机制分析以大湾区内地 9 市为样本，采用调节效应分析和偏最小二乘结构方程模型（PLS-SEM）。"
+    - "产业投资对转型过程与城市形态之间的关系具有调节作用，交通基础设施和房地产投资则构成中介路径。不同部门的投资可能增强或削弱同一转型过程与城市形态的关联。"
   highlights_en:
-    - "Regionalization is mutually constitutive with the other transition processes: it responds to imbalances generated by intercity competition and reshapes local government strategies and capital location choices."
-    - "Intercity cooperation is associated with higher patch connectivity and land-use diversity, but also higher patch density. Connectivity and fragmentation can coexist; cooperation should not be equated with compact development."
-    - "Mechanism analysis distinguishes industry's moderating role from infrastructure and real estate mediation pathways. Sectoral investment can amplify or offset the morphological effects of the same transition process."
-    - "Core-periphery differences depend on the morphological outcome. Under regionalization, responses differ in aggregation, shape complexity and connectivity, but not significantly in urban area, patch density or land-use diversity."
-    - "The study covers 11 Greater Bay Area cities in 2010-2019, measuring six dimensions of urban form with 30 m land-cover data and using two-way fixed effects, moderation analysis and PLS-SEM. Investment mechanism analysis covers only the nine mainland cities because of statistical differences; these models do not establish policy-experiment causal identification."
+    - "The study uses panel data for 11 Greater Bay Area cities from 2010 to 2019. Six measures of urban form derived from 30 m land cover data are related to the four transition processes using two-way fixed effects models."
+    - "Regional cooperation is positively associated with patch connectivity, land use diversity and patch density. Greater connectivity can therefore coexist with greater fragmentation."
+    - "Associations with regional cooperation differ between core and peripheral cities for aggregation, shape complexity and connectivity. Differences in the associations for urban area, patch density and land use diversity are not statistically significant."
+    - "Differences in investment reporting limit the analysis of investment mechanisms to the nine mainland cities. The study uses moderation analysis and partial least squares structural equation modeling (PLS-SEM)."
+    - "Industrial investment moderates the relationship between transition processes and urban form, while transport infrastructure and real estate investment act as mediators. Investment in different sectors can strengthen or weaken the association for a given process."
   visual_reviewed: true
   visual: /images/publications/urban-form-power-capital-2026-v3-reviewed.png
   thumbnail: /images/publications/urban-form-power-capital-2026-v3-reviewed.png

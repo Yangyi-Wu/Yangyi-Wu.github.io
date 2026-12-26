@@ -35,7 +35,7 @@
     zoomIn.disabled = zoomOut.disabled = fit.disabled = true;
     status.textContent = status.dataset.loading;
     status.hidden = false;
-    image.alt = opener.closest('figure').querySelector('img').alt;
+    image.alt = opener.dataset.figureAlt || opener.closest('figure').querySelector('img').alt;
     image.src = opener.href;
     viewer.showModal();
     document.documentElement.classList.add('figure-viewer-open');

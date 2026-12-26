@@ -1,6 +1,8 @@
 {
 	"name": "UTSI Research Group",
 	"short_name": "UTSI",
+	"theme_color": "#002554",
+	"background_color": "#fafaf8",
 	"icons": [
 		{
 			"src": "favicon-192x192.png?v=utsi-20260927",

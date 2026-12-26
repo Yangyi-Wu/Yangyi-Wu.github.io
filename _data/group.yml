@@ -4,6 +4,19 @@ pages:
   people: {en: People, zh: 团队成员}
   news: {en: News, zh: 学术动态}
   join: {en: Join Us, zh: 学术交流与招生}
+publication_headings:
+  study:
+    zh: {overview: 研究贡献, detail: 主要发现与方法}
+    en: {overview: Contribution, detail: Findings and approach}
+  review:
+    zh: {overview: 综述范围, detail: 研究进展与展望}
+    en: {overview: Scope of the review, detail: Findings and research directions}
+  editorial:
+    zh: {overview: 专题概述, detail: 研究议程}
+    en: {overview: Special issue overview, detail: Research agenda}
+  entry:
+    zh: {overview: 概念界定, detail: 主要特征}
+    en: {overview: Definition, detail: Key characteristics}
 source: https://sud.whu.edu.cn/info/1611/49111.htm
 source_checked: '2026-09-25'
 en:
@@ -13,90 +26,90 @@ en:
   about: >-
     The Urban Transformation and Spatial Inequality (UTSI) Research Group is based at Wuhan University’s School of Urban Design. Led by Associate Professor Yangyi Wu, the group conducts empirical research in urban and economic geography.
   agenda: >-
-    New jobs can draw firms to a district without making it easier for workers to live nearby. A park may be close to home but lack the facilities that residents need. We compare the geography of urban development with people’s daily experiences to understand how such gaps arise and why they persist.
-  work_title: Questions and evidence
+    Our research examines how industrial and institutional change affects the location of firms, the structure of housing markets and the provision of public resources. Across regions, metropolitan areas and neighborhoods, we compare the distribution of jobs, housing and public services with the opportunities available to different social groups.
+  work_title: Research perspective
   work_intro: >-
-    Our NSFC Young Scientists Fund project asks how skilled workers choose where to live in Wuhan. We compare the location and range of nearby amenities with residents’ own accounts of what they value when choosing a neighborhood.
-  students_title: Students in research
+    A map of amenities shows what a neighborhood offers, but not how residents value those amenities or whether they influence where people live. In Wuhan, we compare the distribution of amenities with interviews and surveys of skilled workers to explain how residential preferences vary across groups.
+  students_title: Faculty–student research
   students_intro: >-
-    Student collaborations have produced publications on urban sprawl, industrial location and housing markets. These studies connect specific planning questions with spatial analysis. Members share their experiences of developing research questions, working with data and revising papers on the People page.
+    Faculty and students collaborate on studies of urban sprawl, industrial location and housing prices. The following publications draw on spatial data from multiple sources and quantitative analysis.
   methods_title: Data and methods
   methods: >-
-    Two relationships deserve particular attention: proximity becomes real connection only through daily flows between centers, and provision becomes actual use only through residents' experience. Park accessibility metrics and residents' own assessments sometimes point in opposite directions.
-  practice_title: Research and planning
+    Surveys and interviews document residents’ choices and experiences. In Salt Lake City, we combined spatial measures of park access, field audits of park quality and a resident survey. Separate models for the urban core and two peri-urban areas allowed us to compare how residents’ priorities for park improvements related to changes in visit frequency.
+  practice_title: Planning applications
   practice: >-
-    Our work informs questions about industrial location, housing and public resource provision. We distinguish findings that depend on local conditions from those that may inform planning elsewhere, and consider whose needs are met by different spatial arrangements.
+    Our research informs industrial location planning, housing provision and the allocation of public facilities. Industrial planning draws on evidence about both metropolitan resources and the local amenities firms need. Assessments of park provision combine neighborhood age profiles with park quality and service capacity to identify gaps between supply and demand.
   pi_title: Principal investigator
   member_names_note: Members are listed using their preferred public names.
   pi_name: Yangyi Wu
   pi_role: Associate Professor, Department of Urban Planning
-  pi_bio: Yangyi Wu studies how the location of firms, housing and public amenities shapes access to jobs and services. His work combines spatial econometrics and network analysis with surveys and interviews.
+  pi_bio: Yangyi Wu is an urban and economic geographer whose research focuses on industrial location, housing market differentiation and spatial equity in public services. He combines spatial econometrics and network analysis with surveys and interviews to study residential choice and the use of public facilities.
   appointments: He joined the School of Urban Design at Wuhan University in 2022 after postdoctoral research at the University of Utah. He is now an associate professor in the Department of Urban Planning.
   education_title: Education
   faculty: Faculty profile
   cv: Full CV
-  project_intro: Projects led by the group and those we contribute to.
+  project_intro: The group leads and contributes to projects on urban amenities, residential environments, health and regional disparities.
   led: Principal investigator
   collaborative: Participation and collaboration
   source_label: Project information from the faculty profile
-  join_intro: We welcome students interested in urban and economic geography, planning and spatial inequality. A background in human geography, planning, geospatial science, computing or economics can offer a useful starting point.
-  growth_title: Research and growth
-  contact_title: Get in touch
-  contact: Please email Yangyi Wu with your academic background, research interests and a question you would like to explore. A CV and an example of relevant work are helpful. Admissions follow the university’s official procedures.
+  join_intro: We welcome applications from students interested in urban transformation and spatial inequality, including those with backgrounds in human geography, urban planning, geographic information science, computer science or economics.
+  growth_title: Research training
+  contact_title: Contact
+  contact: Prospective students may email Yangyi Wu with a brief account of their academic background, research interests and proposed topic. A CV and samples of relevant work are welcome. Formal applications must follow Wuhan University’s admissions procedures.
   recruitment_title: Admissions
   recruitment_note: Programs, available places and application arrangements are subject to Wuhan University's annual admissions announcements.
   assistant_title: Research assistants
   assistant: >-
-    Undergraduate and master’s students interested in the group’s research are welcome to join ongoing work as research assistants; please get in touch by email.
+    The group welcomes undergraduate and master’s students as research assistants on current projects. Please contact Yangyi Wu by email to express interest.
   exchange_title: Academic exchange
   exchange: >-
-    Visiting students and scholars are welcome to spend time with the group, and colleagues interested in collaboration are welcome to get in touch by email.
+    We welcome visiting students and scholars, as well as inquiries from colleagues interested in collaborative research.
   news_intro: Publications and academic activities involving Yangyi Wu and collaborators.
 zh:
   name: 城市转型与空间不平等
   type: UTSI课题组
   affiliation: 武汉大学城市设计学院
   about: >-
-    城市转型与空间不平等课题组（UTSI）依托武汉大学城市设计学院，由伍杨屹副教授牵头，主要从事城市与经济地理的实证研究。
+    城市转型与空间不平等课题组（UTSI）依托武汉大学城市设计学院，由伍杨屹副教授负责，主要从事城市地理与经济地理研究。
   agenda: >-
-    一个片区集聚了企业和岗位，在这里工作的人却未必能在附近安家。家门口有公园，园内设施也未必合用。我们把城市发展在地图上留下的变化与居民的日常经历相互对照，研究这些落差从何而来、为何持续。
-  work_title: 问题与证据
+    课题组以城市空间重构为研究主线，分析产业转型与制度变迁对企业区位、住房市场和公共资源配置的影响。研究从区域和都市区延伸至社区与个体，关注就业、住房及公共服务的空间分布与不同群体实际获得的机会之间的差异。
+  work_title: 研究视角
   work_intro: >-
-    在武汉，人才选择居住地时看重哪些条件？课题组主持的国家自然科学基金青年项目，将周边设施的分布和种类与问卷、访谈中的个人评价相互对照，分析居住偏好为何因人而异。
-  students_title: 学生参与研究
+    设施的空间分布反映了社区的供给条件，却难以直接解释居民的区位选择。以武汉的人才居住研究为例，课题组将设施分布与问卷、访谈资料相对照，分析不同群体对同类设施的评价差异及其与居住偏好的关系。
+  students_title: 师生合作研究
   students_intro: >-
-    与学生合作的研究已在城市蔓延、产业区位和住房市场等议题上形成论文成果。这些研究从具体的规划问题出发，结合空间分析寻找解释。成员在团队页面分享了选题、数据处理和论文修改过程中的收获。
+    课题组师生利用多源空间数据开展合作研究，已在城市蔓延、产业区位和住房市场等领域发表以下论文。
   methods_title: 数据与方法
   methods: >-
-    两组关系尤其值得关注：从地理邻近到实际联系，需要中心之间的日常流动来验证；从资源供给到实际使用，中间隔着居民的体验。公园的可达性指标和居民自己的评价，有时指向相反的方向。
-  practice_title: 研究与规划
+    在个体尺度上，问卷调查与访谈用于分析居民的区位选择、服务需求和设施使用行为。以盐湖城公园研究为例，课题组结合空间可达性测度、公园质量实地评估与居民问卷，分别对中心城区、西部近郊和南部近郊建模，比较各区居民的改善需求与公园到访频率变化之间的关系。
+  practice_title: 规划应用
   practice: >-
-    研究回应产业区位、住房和公共资源配置中的实际问题。我们关注不同空间安排满足了谁的需要，也分清哪些结论依赖地方情境、哪些可以为其他城市的规划提供参考。
+    课题组关注产业空间布局、住房供给与公共设施配置的规划依据。例如，产业空间规划需要区分都市区的资源条件与企业周边的设施需求；公园布局评估则需结合人口年龄结构、设施质量与服务能力，识别供需失衡的社区。
   pi_title: 课题组负责人
   member_names_note: 成员姓名按本人公开偏好显示。
   pi_name: 伍杨屹
   pi_role: 副教授 · 城市规划系
-  pi_bio: 伍杨屹从事城市与经济地理研究，关注企业、住房与公共设施的空间分布如何影响居民的就业机会与服务获取。研究结合空间计量、网络分析、问卷调查与访谈。
+  pi_bio: 伍杨屹主要从事城市地理与经济地理研究，关注产业区位、住房市场分化与公共服务的空间公平。研究综合运用空间计量与网络分析方法，并结合问卷调查和访谈分析居民的区位选择与设施使用行为。
   appointments: 曾在美国犹他大学从事博士后研究，2022 年加入武汉大学城市设计学院，现任城市规划系副教授。
   education_title: 教育经历
   faculty: 学院个人主页
   cv: 完整简历
-  project_intro: 以下为课题组主持与参与的科研项目。
+  project_intro: 课题组主持和参与的项目涉及城市舒适性、居住环境、健康与区域发展差距等议题。
   led: 主持项目
   collaborative: 参与及合作项目
   source_label: 项目信息来源：学院个人主页
-  join_intro: 欢迎对城市与经济地理、城乡规划和空间不平等感兴趣的同学。人文地理、城乡规划、地理信息、计算机、经济学等不同背景，都能为这些问题提供新的切入角度。
-  growth_title: 研究与成长
+  join_intro: 欢迎有意从事城市转型与空间不平等研究的学生申请。相关学科包括人文地理、城乡规划、地理信息科学、计算机科学和经济学等。
+  growth_title: 学术训练
   contact_title: 联系方式
-  contact: 请通过邮件介绍你的学习背景、研究兴趣，以及想深入探讨的问题，可以附上简历和相关研究成果。正式申请请按学校招生程序办理。
+  contact: 有意申请者可通过电子邮件联系伍杨屹副教授，简述学习经历、研究兴趣与拟研究的议题，并可附个人简历和代表性成果。正式申请须按学校招生程序办理。
   recruitment_title: 招生安排
   recruitment_note: 招生专业、名额与申请安排，以武汉大学当年度招生通知为准。
   assistant_title: 科研助理
   assistant: >-
-    长期欢迎对课题组研究方向感兴趣的本科生、硕士生以科研助理身份参与研究，有意者请邮件联系。
+    欢迎对相关研究感兴趣的本科生和硕士研究生以科研助理身份参与在研项目。有意者请通过电子邮件联系。
   exchange_title: 学术交流
   exchange: >-
-    欢迎访问学生、访问学者来组交流，也欢迎有意开展合作研究的同行邮件联系。
+    欢迎学生和学者来访交流，也欢迎相关领域的同行联系课题组开展合作研究。
   news_intro: 伍杨屹及合作者的论文发表与学术活动。
 education:
   - year: 2020
@@ -122,23 +135,23 @@ research_values:
   - word: Understand
     label_zh: 理解问题
     label_en: Context and questions
-    description_zh: 从真实的城市现象出发，厘清问题的背景、对象与尺度。
-    description_en: Start with real urban situations and clarify the context, people and spatial scales involved.
+    description_zh: 从城市发展中的具体现象提炼研究问题，界定研究对象及其时空尺度。
+    description_en: Formulate research questions from observed urban processes and define the relevant spatial and temporal scales.
   - word: Think
     label_zh: 独立思考
     label_en: Independent thinking
-    description_zh: 结合理论审视经验观察，提出有依据、可讨论的解释。
-    description_en: Use theory to question observations and develop explanations that can be debated and tested.
+    description_zh: 依据已有理论提出可检验的解释，辨析不同解释的适用条件。
+    description_en: Develop testable explanations grounded in theory and distinguish the conditions under which each applies.
   - word: Study
     label_zh: 严谨求知
     label_en: Rigorous inquiry
-    description_zh: 用合适的方法分析可靠的证据，如实说明结论及其局限。
-    description_en: Match methods to questions, work carefully with evidence and be clear about the limits of each finding.
+    description_zh: 依据研究问题选择数据与方法，检验结果的稳健性，明确结论的适用范围。
+    description_en: Select data and methods suited to the research question, assess robustness and establish the scope of the findings.
   - word: Inspire
     label_zh: 相互启发
     label_en: Learning from one another
-    description_zh: 在讨论、合作与反馈中拓展思路，也帮助彼此成长。
-    description_en: Share ideas, collaborate and offer thoughtful feedback to help one another grow.
+    description_zh: 通过文献研讨、合作研究与同行评议，完善研究设计和学术论证。
+    description_en: Refine research designs and arguments through literature seminars, collaboration and peer review.
 projects:
   - id: talent-amenities
     lead: true
@@ -149,8 +162,8 @@ projects:
     funder_en: NSFC Young Scientists Fund
     title_zh: 主客观舒适性视角下人才城市生活空间选择偏好与分异机制研究：以武汉市为例
     title_en: Talent’s urban living-space preferences and differentiation through subjective and objective amenities in Wuhan
-    question_zh: 城市设施的客观条件与个人感知，如何共同塑造人才对生活空间的选择与分化？
-    question_en: How do objective amenity conditions and subjective perceptions help explain talent’s living-space choices and differentiation?
+    question_zh: 项目以武汉市为例，分析城市设施的客观供给与个体感知在人才居住区位选择中的作用，解释不同群体生活空间偏好的分异机制。
+    question_en: The project examines how the provision and perception of urban amenities shape residential location choices and differences in neighborhood preferences among skilled workers in Wuhan.
   - id: residential-wellbeing
     period: '2024–2027'
     role_zh: 参与
@@ -159,6 +172,8 @@ projects:
     funder_en: NSFC General Program
     title_zh: 立体化居住环境对幸福感的结构化影响及时空效应研究
     title_en: Structural influences and spatiotemporal effects of three-dimensional residential environments on well-being
+    question_zh: 从居住环境的三维空间结构出发，分析居住环境与居民幸福感之间的关系及其时空差异。
+    question_en: This project relates the three-dimensional structure of residential environments to well-being, with attention to variation across places and over time.
   - id: health-place
     period: '2023–2027'
     role_zh: 合作
@@ -167,6 +182,8 @@ projects:
     funder_en: National Institutes of Health
     title_zh: 地区社会经济条件与个体健康及死亡风险：地方机制与个体心理社会过程
     title_en: 'Area-level Socioeconomic Conditions and Individual level Health and Mortality: Exploring Place-Based Mechanisms and Individual level Psychosocial Processes'
+    question_zh: 将地区社会经济条件与个体的心理社会过程相联系，研究地方环境影响健康与死亡风险的途径。
+    question_en: The study links the socioeconomic conditions of places to individual psychosocial processes to investigate pathways to health and mortality risk.
   - id: comparative-inequality
     period: '2018–2023'
     role_zh: 参与
@@ -175,6 +192,8 @@ projects:
     funder_en: National Science Foundation
     title_zh: 区域不平等动态比较：多尺度与跨国视角
     title_en: 'Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives'
+    question_zh: 比较不同国家区域差距的演变轨迹，分析空间尺度的选择对区域不平等趋势判断的影响。
+    question_en: The project compares trends in regional disparities across countries and examines how those trends vary with the geographic scale of analysis.
 admissions:
   - year: '2027'
     zh: 硕士研究生招生，专业方向：设计学、城乡规划学。
@@ -218,8 +237,8 @@ news:
     title_en: Co-chaired the conference session on urban sensing and computing
     url: /talks/#event-2025-04-28
   - date: '2025'
-    title_zh: 公园使用公平研究发表于 Landscape and Urban Planning
-    title_en: Park-use equity study published in Landscape and Urban Planning
+    title_zh: 盐湖城中心城区与近郊公园使用公平的比较研究发表于 Landscape and Urban Planning
+    title_en: Comparative study of equity in urban and peri-urban park use in Salt Lake City published in Landscape and Urban Planning
     url: /publication/2025-park-use-covid-peri-urban
   - date: '2025'
     title_zh: 城市设施与知识密集型产业区位研究发表于 Applied Geography

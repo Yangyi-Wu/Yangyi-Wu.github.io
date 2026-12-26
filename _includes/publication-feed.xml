@@ -1,0 +1,23 @@
+{%- assign papers = site.publications | sort: 'date' | reverse -%}
+{%- assign summary = 'contribution_' | append: page.lang -%}
+{%- assign prefix = '' -%}
+{%- if page.lang == 'zh' -%}{%- assign prefix = '/zh' -%}{%- endif -%}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ page.lang }}">
+  <title>UTSI · {% if page.lang == 'zh' %}论文成果{% else %}Publications{% endif %}</title>
+  <id>{{ page.url | absolute_url }}</id>
+  <link href="{{ page.url | absolute_url }}" rel="self"/>
+  <link href="{{ prefix | append: '/publications/' | absolute_url }}"/>
+  <author><name>{{ site.data.group[page.lang].type }}</name></author>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  {% for paper in papers %}
+  {% assign url = prefix | append: paper.url | absolute_url %}
+  <entry>
+    <title>{{ paper.title | xml_escape }}</title>
+    <id>{{ url }}</id>
+    <link href="{{ url }}"/>
+    <published>{{ paper.date | date_to_xmlschema }}</published>
+    <updated>{{ paper.date | date_to_xmlschema }}</updated>
+    <summary>{{ paper.venue | xml_escape }}{% if paper.summary_reviewed %} · {{ paper[summary] | xml_escape }}{% endif %}</summary>
+  </entry>
+  {% endfor %}
+</feed>

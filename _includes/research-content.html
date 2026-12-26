@@ -5,14 +5,7 @@
 {% assign funder_key = 'funder_' | append: page.lang %}
 {% assign focus_key = 'focus_' | append: page.lang %}
 {% assign paragraphs_key = 'paragraphs_' | append: page.lang %}
-<nav class="section-links research-sections" aria-label="{% if page.lang == 'zh' %}研究页目录{% else %}Research sections{% endif %}">
-  <div>{% for theme in site.data.research %}<a href="#{{ theme.id }}">{{ theme[title_key] }}</a>{% endfor %}</div>
-  <div>
-    <a href="#research-methods">{{ g.methods_title }}</a>
-    <a href="#research-projects">{% if page.lang == 'zh' %}科研项目{% else %}Projects{% endif %}</a>
-  </div>
-</nav>
-<p>{{ site.data.homepage[page.lang].research_intro }}</p>
+<p class="group-intro">{{ site.data.homepage[page.lang].research_intro }}</p>
 {% for theme in site.data.research %}
 <section class="research-theme" id="{{ theme.id }}">
   <span id="{{ theme.legacy_id }}" aria-hidden="true"></span>

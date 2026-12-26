@@ -1,37 +1,19 @@
-{% include base_path %}
+{% assign footer_prefix = '' %}{% if page.lang == 'zh' %}{% assign footer_prefix = '/zh' %}{% endif %}
 <div class="footer-identity">
   <p><strong>{% if page.lang == 'zh' %}UTSI · 城市转型与空间不平等课题组{% else %}UTSI · Urban Transformation and Spatial Inequality{% endif %}</strong><br>{% if page.lang == 'zh' %}武汉大学城市设计学院{% else %}School of Urban Design, Wuhan University{% endif %}</p>
-  <p><a href="mailto:yangyi.wu@whu.edu.cn">yangyi.wu@whu.edu.cn</a></p>
+  <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
 </div>
 <div class="footer-utility">
 <nav class="footer-archive" aria-label="{% if page.lang == 'zh' %}动态归档{% else %}News archive{% endif %}"><a href="{% if page.lang == 'zh' %}{{ '/zh/news/' | relative_url }}{% else %}{{ '/news/' | relative_url }}{% endif %}">{% if page.lang == 'zh' %}全部动态{% else %}All news{% endif %}</a></nav>
-{% assign feed_label = site.data.ui-text[site.locale].feed_label | default: "Feed" %}
-{% assign last_updated_label = "Site last updated" %}
-{% if page.lang == "zh" %}
-  {% assign feed_label = "订阅" %}
-  {% assign last_updated_label = "网站最后更新" %}
-{% endif %}
-
-{% if site.author.github or site.author.bitbucket or site.atom_feed.hide != true %}
 <div class="page__footer-follow">
   <ul class="social-icons">
-    {% if site.author.github %}
-      <li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
-    {% endif %}
-    <li><a href="{{ '/sitemap/' | relative_url }}">{% if page.lang == 'zh' %}站点地图{% else %}Sitemap{% endif %}</a></li>
-    {% if site.author.bitbucket %}
-      <li><a href="http://bitbucket.org/{{ site.author.bitbucket }}"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
-    {% endif %}
-    {% if site.atom_feed.hide != true %}
-    <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> {{ feed_label }}</a></li>
-    {% endif %}
+    <li><a href="{{ footer_prefix | append: '/sitemap/' | relative_url }}">{% if page.lang == 'zh' %}站点地图{% else %}Sitemap{% endif %}</a></li>
+    <li><a href="{{ footer_prefix | append: '/feed.xml' | relative_url }}"><i class="fa-solid fa-rss" aria-hidden="true"></i> {% if page.lang == 'zh' %}订阅论文{% else %}Publication feed{% endif %}</a></li>
+    {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>{% endif %}
   </ul>
 </div>
-{% endif %}
 </div>
-
 <div class="page__footer-copyright">
   <span>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</span>
-  <span class="footer-colophon">{% if page.lang == 'zh' %}基于{% else %}Built with{% endif %} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> · <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a> · <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a></span>
-  <span>{{ last_updated_label }} <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: '%Y-%m-%d' }}</time></span>
+  <span>{% if page.lang == 'zh' %}最后更新{% else %}Last updated{% endif %} <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: '%Y-%m-%d' }}</time></span>
 </div>

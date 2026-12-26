@@ -2,10 +2,32 @@
 layout: default
 ---
 <main id="main" tabindex="-1" class="group-main{% if page.group_home %} group-main--home{% endif %}">
-  <article class="group-page page__content{% unless page.group_home %} group-page--inner{% endunless %}{% if page.group_section == 'people' %} group-page--people{% endif %}">
+  {% assign section_id = page.url | split: '/' | last %}
+  {% assign indexed = 'research,people,about,publications,join' | split: ',' %}
+  {% assign archives = 'projects,news,talks' | split: ',' %}
+  <article class="group-page page__content{% unless page.group_home %} group-page--inner group-page--{{ section_id | escape }}{% if indexed contains section_id or archives contains section_id %} group-page--indexed{% endif %}{% endunless %}">
     {% unless page.group_home %}
     <header class="group-page-heading">
       <h1 class="page__title">{{ page.title }}</h1>
+      {% if section_id == 'publications' %}
+        {% include publication-filters.html %}
+      {% elsif indexed contains section_id %}
+        {% include group-index.html section=section_id %}
+      {% elsif archives contains section_id %}
+        {% assign prefix = '' %}{% if page.lang == 'zh' %}{% assign prefix = '/zh' %}{% endif %}
+        {% case section_id %}
+        {% when 'projects' %}
+          {% assign back_url = prefix | append: '/research/#research-projects' %}
+          {% capture back_label %}{% if page.lang == 'zh' %}研究方向{% else %}Research{% endif %}{% endcapture %}
+        {% when 'news' %}
+          {% assign back_url = '/en/#home-news-title' %}{% if page.lang == 'zh' %}{% assign back_url = '/zh/#home-news-title' %}{% endif %}
+          {% capture back_label %}{% if page.lang == 'zh' %}首页{% else %}Home{% endif %}{% endcapture %}
+        {% when 'talks' %}
+          {% assign back_url = prefix | append: '/news/' %}
+          {% assign back_label = site.data.group.pages.news[page.lang] %}
+        {% endcase %}
+        <p class="section-back"><a href="{{ back_url | relative_url }}"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> {{ back_label }}</a></p>
+      {% endif %}
       {% if page.group_section == 'cv' %}
       <button class="cv-print" type="button" hidden><i class="fa-solid fa-print" aria-hidden="true"></i> {% if page.lang == 'zh' %}打印简历{% else %}Print CV{% endif %}</button>
       <script>
@@ -19,3 +41,8 @@ layout: default
     <div class="group-page-body">{{ content }}</div>
   </article>
 </main>
+{% if indexed contains section_id %}
+{% capture return_label %}{% if section_id == 'publications' %}{% if page.lang == 'zh' %}返回论文检索{% else %}Back to search{% endif %}{% elsif page.lang == 'zh' %}返回页内目录{% else %}Back to sections{% endif %}{% endcapture %}
+<button class="return-index" type="button" hidden aria-label="{{ return_label }}" title="{{ return_label }}"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+<script src="{{ '/assets/js/group-index.js' | relative_url }}?v=2" defer></script>
+{% endif %}
