@@ -5,6 +5,7 @@
 {% assign funder_key = 'funder_' | append: page.lang %}
 {% assign focus_key = 'focus_' | append: page.lang %}
 {% assign paragraphs_key = 'paragraphs_' | append: page.lang %}
+{% assign arguments_key = 'arguments_' | append: page.lang %}
 <p class="group-intro">{{ site.data.homepage[page.lang].research_intro }}</p>
 {% for theme in site.data.research %}
 <section class="research-theme" id="{{ theme.id }}">
@@ -17,7 +18,10 @@
   {% for paragraph in theme[paragraphs_key] %}
   {% assign studies = theme.papers | where: 'paragraph', forloop.index %}
   <div class="research-theme-body research-discussion">
-    <p>{{ paragraph }}</p>
+    <div>
+      <h3 class="research-argument">{{ theme[arguments_key][forloop.index0] }}</h3>
+      <p>{{ paragraph }}</p>
+    </div>
     <aside class="research-related" aria-labelledby="{{ theme.id }}-papers-title">
       <ul class="research-papers">
         {% for reading in studies %}

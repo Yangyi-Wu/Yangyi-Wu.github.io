@@ -1,13 +1,15 @@
 - id: transformation
+  arguments_zh: [区域化与地方政府的土地开发策略, 都市区资源与地方设施的区位效应, 设施区位效应的产业差异]
+  arguments_en: [Regionalization and local land development, Metropolitan access and local amenities, Sectoral differences in the role of amenities]
   legacy_id: innovation
   title_zh: 城市转型
   title_en: Urban Transformation
   overview_zh: 从制度变迁、资本配置与企业区位选择三个方面分析城市经济转型的空间机制。
   overview_en: We examine the spatial mechanisms of urban economic transformation through institutional change, capital allocation and firm location.
-  home_context_zh: 武汉汽车产业的区位优势既取决于都市区范围内的资源可达性，也与企业周边的设施多样性相关。与消费型设施相比，基础设施和公共服务的供给水平与产业集聚的关联更强。
-  home_context_en: In Wuhan’s automotive industry, locational advantages reflect both access to metropolitan resources and the diversity of local amenities. Firm clustering is more closely associated with infrastructure and public services than with consumer amenities.
-  home_question_zh: 产业区位的多尺度机制
-  home_question_en: Industrial location across spatial scales
+  home_context_zh: 武汉汽车企业的区位选择既与都市区资源可达性有关，也与街区设施的多样性有关。前者体现片区的竞争优势，后者体现地方营造对企业的吸引力。
+  home_context_en: In Wuhan’s automotive industry, access to metropolitan resources helps explain why some districts attract firms. Within districts, the mix of nearby amenities helps distinguish individual sites.
+  home_question_zh: 产业区位优势的尺度嵌套
+  home_question_en: Locational advantage across scales
   focus_zh: ['区域化与制度变迁', '权力与资本的尺度重组', '企业区位与地方优势', '产业差异与城市发展路径']
   focus_en: ['Regionalization and institutional change', 'Rescaling power and capital', 'Firm location and place advantage', 'Sectoral differences and urban trajectories']
   question_zh: 制度变迁、资本配置与产业区位选择
@@ -39,15 +41,17 @@
       title_zh: 企业郊区化的产业差异
       title_en: Sectoral differences in suburbanization
 - id: restructuring
+  arguments_zh: [多中心性的形态与功能测度, 就业中心在出行网络中的作用, 住宅可替代性与子市场边界]
+  arguments_en: [Measuring morphological and functional polycentricity, Employment centers in travel networks, Housing substitutability and submarket boundaries]
   legacy_id: structure
   title_zh: 空间重构
   title_en: Spatial Restructuring
   overview_zh: 从人口与就业分布、居民出行网络和住房子市场识别都市区空间结构及其功能联系。
   overview_en: We examine metropolitan structure through the distribution of residents and jobs, daily travel networks and housing submarkets.
-  home_context_zh: 美国犹他州瓦萨奇山前地区的就业分布呈多中心格局。居民出行链分析显示，盐湖城市中心仍是区域出行网络的主导核心，其他就业中心之间的功能联系相对较弱。
-  home_context_en: Employment in Utah’s Wasatch Front is distributed across multiple centers. Household trip chains reveal a dominant functional core in downtown Salt Lake City and relatively weak links among the other employment centers.
-  home_question_zh: 都市区的形态多中心性与功能多中心性
-  home_question_en: Morphological and functional polycentricity
+  home_context_zh: 犹他州瓦萨奇山前地区形成了多个就业中心，但居民出行链仍以盐湖城市中心为核心，次中心之间的日常联系较弱。
+  home_context_en: In Utah’s Wasatch Front, jobs cluster in several centers. Residents’ daily trips still converge on downtown Salt Lake City, with relatively few links between secondary centers.
+  home_question_zh: 形态多中心与功能集中的并存
+  home_question_en: Multiple job centers, one travel hub
   focus_zh: ['都市空间结构', '多中心发展', '就业与居住空间关系', '城市功能重组']
   focus_en: ['Metropolitan spatial structure', 'Polycentric development', 'Jobs-housing relationships', 'Reorganization of urban functions']
   question_zh: 都市区的空间形态、功能联系与住房市场分区
@@ -79,15 +83,17 @@
       title_zh: 住房子市场的空间识别
       title_en: Identifying housing submarkets
 - id: inequality
+  arguments_zh: [从公园资源配置到使用公平, 住房占有方式与区位差异, 区域差距与空间集聚的不同演变轨迹]
+  arguments_en: [From park provision to equity in use, Housing tenure and location, Regional disparities and persistent spatial clusters]
   legacy_id: equity
   title_zh: 空间不平等
   title_en: Spatial Inequality
   overview_zh: 比较不同地区和社会群体在就业、居住和公共服务方面的机会差异，分析住房制度、设施供给与区域发展格局的作用。
   overview_en: We examine how housing institutions, public amenities and regional development patterns shape inequalities in access to jobs, housing and services.
-  home_context_zh: 上海住房市场研究显示，租金与就业机会的关联更为密切，售价则与周边服务设施的关联更强。这种差异在就业机会和优质服务集中的中心城区尤为突出。
-  home_context_en: In Shanghai, rents are more closely associated with employment opportunities and sale prices with local service amenities. The differences are most pronounced in central districts, where jobs and high-quality services are concentrated.
-  home_question_zh: 住房租售价格的区位差异
-  home_question_en: Locational differences in rents and sale prices
+  home_context_zh: 上海住房租金与就业机会的关联更强，售价与服务设施的关联更强。租购群体的区位分化在优质资源集中的中心城区尤为突出。
+  home_context_en: In Shanghai, rents are more closely tied to jobs and sale prices to local services. The spatial divide between renters and buyers is most pronounced in the urban core.
+  home_question_zh: 区位优势在租售市场中的差异化资本化
+  home_question_en: How location shapes rents and prices
   focus_zh: ['公共资源可达性', '城市设施公平', '住房市场分化', '社会空间差异']
   focus_en: ['Access to public resources', 'Equity in urban amenities', 'Housing market differentiation', 'Socio-spatial disparities']
   question_zh: 公共服务可达性、住房占有方式与区域发展差距

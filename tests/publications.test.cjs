@@ -4,12 +4,16 @@ const vm = require('node:vm');
 const fs = require('node:fs');
 const code = fs.readFileSync('assets/js/publications.js', 'utf8');
 
-function setup(lang = 'en', path = '/publications/') {
+function setup(lang = 'en', path = '/publications/', sessionStorage) {
   const control = () => ({ value: '', handlers: {}, focus() { this.focused = true; }, addEventListener(event, fn) { this.handlers[event] = fn; } });
   const input = control();
   const select = control();
   select.options = ['', 'inequality', 'restructuring', 'transformation'].map(value => ({ value }));
   const reset = control();
+  const list = { classList: { toggle(key, value) { list[key] = value; } } };
+  const density = Object.assign(control(), {
+    hidden: true, getAttribute(key) { return this[key]; }, setAttribute(key, value) { this[key] = value; }
+  });
   const location = new URL(path, 'https://example.com');
   const windowHandlers = {};
   const events = [];
@@ -24,18 +28,42 @@ function setup(lang = 'en', path = '/publications/') {
   const count = { textContent: '' };
   const paperLinks = Array.from({ length: 2 }, () => ({ href: 'https://example.com/publication/park' }));
   const search = { hidden: true, querySelector: selector => ({ input, select, '[data-publication-reset]': reset })[selector] };
-  vm.runInNewContext(code, { URL, URLSearchParams, Event,
+  vm.runInNewContext(code, { URL, URLSearchParams, Event, sessionStorage,
     window: { location, addEventListener(event, fn) { windowHandlers[event] = fn; } },
     history: { state: null, replaceState(a, b, path) { location.href = new URL(path, location.origin).href; } },
     document: {
     documentElement: { lang },
-    querySelector: selector => ({ '[data-publication-search]': search, '[data-publication-empty]': empty, '[data-publication-count]': count, '[data-publication-years]': yearNav })[selector],
+    querySelector: selector => ({ '.publication-density': density, '.group-page--publications': list,
+      '[data-publication-search]': search, '[data-publication-empty]': empty, '[data-publication-count]': count, '[data-publication-years]': yearNav })[selector],
     querySelectorAll: selector => ({ '.publication-group': groups, '[data-paper-link]': paperLinks, '[data-publication-year-group]': years })[selector] || [],
     getElementById: id => years.find(year => year.id === id),
     dispatchEvent(event) { events.push(event.type); }
   } });
-  return { input, select, reset, entries, groups, years, yearLinks, yearNav, empty, count, search, location, windowHandlers, events, paperLinks };
+  return { input, select, reset, density, list, entries, groups, years, yearLinks, yearNav, empty, count, search, location, windowHandlers, events, paperLinks };
 }
+
+test('compact display survives a language change without changing search or the shared URL', () => {
+  const storage = { getItem(key) { return this[key]; }, setItem(key, value) { this[key] = value; } };
+  const zh = setup('zh', '/zh/publications/?q=park', storage);
+  assert.equal(zh.density.hidden, false);
+  assert.equal(zh.density['aria-pressed'], 'false');
+  zh.density.handlers.click();
+  assert.equal(zh.location.search, '?q=park');
+  const en = setup('en', '/publications/?q=park', storage);
+  assert.equal(en.list['compact-publications'], true);
+  assert.equal(en.density['aria-pressed'], 'true');
+  en.density.handlers.click();
+  assert.equal(en.list['compact-publications'], false);
+  assert.equal(en.count.textContent, '1 publication');
+});
+
+test('compact mode is still usable when session storage is unavailable', () => {
+  const state = setup();
+  state.density.handlers.click();
+  assert.equal(state.list['compact-publications'], true);
+  state.density.handlers.click();
+  assert.equal(state.density['aria-pressed'], 'false');
+});
 
 test('both paper links carry only the active filters, including on reset', () => {
   const state = setup('zh', '/zh/publications/?q=公园&theme=inequality&ref=news#paper-park');

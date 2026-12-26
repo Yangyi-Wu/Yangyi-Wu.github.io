@@ -73,9 +73,9 @@ a:focus-visible, input:focus-visible, button:focus-visible, select:focus-visible
 .masthead .greedy-nav .visible-links > li > a:hover { color: var(--global-link-color); }
 .masthead .greedy-nav .visible-links > .masthead__menu-item--lg > a { display: flex; align-items: center; gap: 14px; margin-left: 0; padding: 0; }
 .masthead__menu-item--lg { margin-right: auto; padding-right: 28px; }
-.group-brand-name { display: inline-flex; align-items: center; gap: 9px; font: 700 34px/1 Arial, sans-serif; }
+.group-brand-name { display: inline-flex; align-items: center; gap: 10px; font: 700 32px/1 Arial, sans-serif; }
 .group-brand-name img { display: block; width: 1em; height: 1em; }
-.group-brand-label { font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--global-text-color-light); }
+.group-brand-label { font-size: 13px; font-weight: 500; line-height: 1.5; color: var(--global-text-color-light); }
 .group-brand-label > span { display: block; color: var(--heading-ink); }
 .masthead .greedy-nav button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border-radius: 0; background: transparent; color: var(--heading-ink); font-size: 18px; }
 .masthead .greedy-nav button:hover { background: var(--site-band); }
@@ -310,7 +310,12 @@ a:focus-visible, input:focus-visible, button:focus-visible, select:focus-visible
 .publication-viewer-toolbar button { display: grid; place-items: center; width: 44px; height: 44px; margin: 0; padding: 0; border: 0; border-radius: 2px; background: transparent; color: var(--heading-ink); font-size: 16px; cursor: pointer; }
 .publication-viewer-toolbar button:enabled:hover, .publication-viewer-toolbar button:focus-visible { color: var(--global-link-color); background: var(--site-band); }
 .publication-viewer-toolbar button:disabled { color: var(--global-dark-border-color); cursor: default; }
-.publication-viewer-stage { display: flex; height: calc(100% - 56px); overflow: auto; padding: 12px; overscroll-behavior: contain; }
+.publication-viewer-stage { display: flex; height: calc(100% - 56px); overflow: auto; padding: 12px; overscroll-behavior: contain; overflow-anchor: none; }
+@media (max-width: 767px) {
+  .publication-image-viewer { width: calc(100% - 12px); height: fit-content; margin: auto; }
+  .publication-viewer-stage { height: auto; max-height: calc(92dvh - 58px); padding: 0; }
+  .publication-viewer-stage [role="status"] { margin: auto; padding: 36px; }
+}
 .publication-image-viewer .publication-viewer-stage img { display: block; flex-shrink: 0; width: auto; height: auto; max-width: none; max-height: none; margin: auto; background: #fff; }
 .publication-image-viewer .publication-viewer-stage img[hidden] { display: none; }
 .group-page .publication-back { font-size: 14px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; }
@@ -332,14 +337,14 @@ a:focus-visible, input:focus-visible, button:focus-visible, select:focus-visible
   border: none;
 }
 .page__footer footer { max-width: 1280px; margin-top: 0; padding: 28px 40px 22px; font-size: 12px; }
-.footer-identity { display: flex; align-items: baseline; justify-content: space-between; gap: 32px; margin-bottom: 8px; font-size: 15px; line-height: 1.8; }
+.footer-identity { display: flex; align-items: center; justify-content: space-between; gap: 8px 32px; flex-wrap: wrap; margin-bottom: 18px; font-size: 15px; line-height: 1.8; }
 .footer-identity p { margin: 0; }
 .footer-identity strong { color: var(--global-text-color); font-weight: 600; }
 .page__footer a:focus-visible { outline-color: var(--global-text-color); }
 .page__footer a:hover { color: var(--global-text-color); }
 .page__footer .social-icons .fa-rss { color: var(--on-blue-accent); }
 .footer-identity a { color: var(--global-text-color); }
-.footer-utility { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; margin-bottom: 8px; }
+.footer-utility { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; }
 .footer-archive { font-size: 13px; }
 .footer-archive a { display: inline-flex; align-items: center; min-height: 44px; }
 .page__footer-follow ul { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; margin: 0; }
@@ -381,7 +386,7 @@ a:focus-visible, input:focus-visible, button:focus-visible, select:focus-visible
     content: ""; width: 24px; height: 2px; background: currentColor;
   }
   .group-brand-name { font-size: 30px; }
-  .group-brand-label { display: block; max-width: 64px; line-height: 1.25; white-space: normal; }
+  .group-brand-label { display: block; font-size: 12px; max-width: 64px; line-height: 1.25; white-space: normal; }
   .group-brand-label > span { display: none; }
   .masthead .greedy-nav .visible-links > .masthead__menu-item--lg > a { gap: 10px; margin-right: 0; }
   .masthead__menu-item--lg { padding-right: 14px; }

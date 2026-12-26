@@ -21,6 +21,22 @@
   var search = document.querySelector("[data-publication-search]");
   if (!search) return;
   search.hidden = false;
+  var density = document.querySelector('.publication-density');
+  if (density) {
+    var list = document.querySelector('.group-page--publications');
+    var key = 'utsi.compactPublications';
+    function setCompact(compact) {
+      list.classList.toggle('compact-publications', compact);
+      density.setAttribute('aria-pressed', String(compact));
+    }
+    density.hidden = false;
+    try { setCompact(sessionStorage.getItem(key) === 'true'); } catch (error) { /* Session storage is optional. */ }
+    density.addEventListener('click', function () {
+      var compact = density.getAttribute('aria-pressed') !== 'true';
+      setCompact(compact);
+      try { sessionStorage.setItem(key, String(compact)); } catch (error) { /* Keep the current view. */ }
+    });
+  }
   var input = search.querySelector("input");
   var theme = search.querySelector("select");
   var groups = Array.from(document.querySelectorAll(".publication-group"));

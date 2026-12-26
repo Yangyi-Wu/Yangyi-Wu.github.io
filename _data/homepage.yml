@@ -44,12 +44,29 @@ selection:
     - Land Use Policy
 highlights:
   - paper: /publication/2026-urban-form-politico-economic-transition-greater-bay-area
-    title_zh: 提出城市形态演变的“四重过程”解释框架
-    title_en: A quadruple-process framework for explaining changes in urban form
-    summary_zh: 在分权化、市场化与全球化的基础上引入区域化，从权力与资本的尺度重组解释地方政府的土地开发策略。粤港澳大湾区 11 市的区域协作程度与用地斑块的连通性和密度均呈正相关。
-    summary_en: Adding regionalization to decentralization, marketization and globalization explains how shifts in power and capital across scales shape local land development. Across 11 Greater Bay Area cities, stronger regional cooperation was associated with both greater patch connectivity and higher patch density.
+    title_zh: 城市形态演变的“四重过程”解释框架
+    title_en: A four-process framework for explaining changes in urban form
+    summary_zh: 将区域化引入分权化、市场化与全球化的“三重过程”框架，解释跨城协作与地方竞争如何通过权力和资本的尺度重组，共同塑造城市形态。
+    summary_en: Adding regionalization to decentralization, marketization and globalization explains how intercity cooperation and local competition reshape urban form as power and capital shift across scales.
+    place_zh: 粤港澳大湾区
+    place_en: Greater Bay Area
+    finding_zh: 11 市的面板数据表明，区域协作程度越高，城市用地斑块的连通性和密度往往越高。连通性增强与空间破碎化可以并存。
+    finding_en: Across 11 cities, stronger regional cooperation was associated with both greater patch connectivity and higher patch density. Urban land can become more connected yet more fragmented.
   - paper: /publication/2025-park-use-covid-peri-urban
-    title_zh: 构建公园使用公平的多维比较框架
-    title_en: A multidimensional framework for comparing equity in park use
-    summary_zh: 区分公园资源的分配公平与居民的使用公平，结合可达性、设施质量和居民感知开展跨区比较。盐湖城研究发现，支持增加社区公共空间投入的居民，其疫情期间到访减少的相对概率在中心城区较低，在西部近郊则较高。
-    summary_en: The framework distinguishes equity in park provision from equity in use by comparing access, quality and residents’ perceptions. In Salt Lake City’s urban core, residents who favored more investment in public spaces had lower odds of reporting fewer rather than unchanged visits during the pandemic. The reverse held in the western peri-urban area.
+    title_zh: 从资源分配到实际使用：公园公平的多维框架
+    title_en: "Park equity beyond provision: a framework for comparing use"
+    summary_zh: 区分公园资源的分配公平与居民的使用公平，将空间可达性、设施质量与居民感知、改善需求和到访变化相对照，识别城市平均值掩盖的近郊差异。
+    summary_en: The framework distinguishes equity in park provision from equity in use. It compares access and park quality with residents’ perceptions, priorities for improvement and changes in visits.
+    place_zh: 盐湖城
+    place_en: Salt Lake City
+    finding_zh: 南部和西部近郊居民距最近公园平均约 571 米和 350 米，但两地均有约 85% 的受访者认为前往公园很方便。
+    finding_en: The nearest park was about 571 m away on average in the southern peri-urban area and 350 m in the west. Yet roughly 85% of respondents in both areas considered parks easy to reach.
+  - paper: /publication/2025-urban-amenities-knowledge-intensive-industry-locations
+    title_zh: 知识密集型产业区位的双尺度框架
+    title_en: Two scales of locational advantage for knowledge-intensive firms
+    summary_zh: 将都市区资源可达性与街区尺度的地方营造联系起来，区分片区的潜在竞争优势与具体区位对企业的吸引力。
+    summary_en: The framework links metropolitan access to resources with neighborhood placemaking, distinguishing a district’s competitive advantage from the appeal of a particular site.
+    place_zh: 武汉
+    place_en: Wuhan
+    finding_zh: 汽车企业集聚与基础设施、公共服务的关联比与消费型设施的关联更强。
+    finding_en: Automotive firms clustered more closely around infrastructure and public services than around consumer amenities.
